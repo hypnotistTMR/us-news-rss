@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:sba</id>
   <title>SBA Newsroom (scrape)</title>
-  <updated>2026-11-29T18:25:00.289762+00:00</updated>
+  <updated>2026-11-30T00:34:48.860710+00:00</updated>
   <link href="file:///feeds/sba.xml" rel="self"/>
   <link href="https://www.sba.gov/sba-newsroom/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -10,33 +10,33 @@
   <entry>
     <id>https://www.sba.gov/sba-news-release-updates/</id>
     <title>Sign up to receive email updates about SBA news releases.</title>
-    <updated>2026-11-29T18:25:00.289789+00:00</updated>
+    <updated>2026-11-30T00:34:48.860757+00:00</updated>
     <link href="https://www.sba.gov/sba-news-release-updates/"/>
     <summary>SBA</summary>
-    <published>2026-11-29T18:25:00.289788+00:00</published>
+    <published>2026-11-30T00:34:48.860755+00:00</published>
   </entry>
   <entry>
     <id>https://legacy.sba.gov/article/2026/11/02/sba-fuels-main-street-growth-100-billion-delivered-fy26</id>
     <title>SBA Fuels Main Street Growth with $100 Billion Delivered in FY26</title>
-    <updated>2026-11-29T18:25:00.289785+00:00</updated>
+    <updated>2026-11-30T00:34:48.860748+00:00</updated>
     <link href="https://legacy.sba.gov/article/2026/11/02/sba-fuels-main-street-growth-100-billion-delivered-fy26"/>
     <summary>SBA</summary>
-    <published>2026-11-29T18:25:00.289784+00:00</published>
+    <published>2026-11-30T00:34:48.860746+00:00</published>
   </entry>
   <entry>
     <id>https://legacy.sba.gov/article/2026/11/05/sba-launches-icap-modernize-7a-loan-origination-streamline-workflows-accelerate-small-business</id>
     <title>SBA Launches iCAP to Modernize 7(a) Loan Origination, Streamline Workflows, and Accelerate Small Business Lending</title>
-    <updated>2026-11-29T18:25:00.289780+00:00</updated>
+    <updated>2026-11-30T00:34:48.860737+00:00</updated>
     <link href="https://legacy.sba.gov/article/2026/11/05/sba-launches-icap-modernize-7a-loan-origination-streamline-workflows-accelerate-small-business"/>
     <summary>SBA</summary>
-    <published>2026-11-29T18:25:00.289779+00:00</published>
+    <published>2026-11-30T00:34:48.860734+00:00</published>
   </entry>
   <entry>
     <id>https://legacy.sba.gov/article/2026/11/09/sba-doubles-federal-contracting-goal-expand-opportunity-veteran-owned-small-businesses</id>
     <title>SBA Doubles Federal Contracting Goal to Expand Opportunity for Veteran-Owned Small Businesses</title>
-    <updated>2026-11-29T18:25:00.289770+00:00</updated>
+    <updated>2026-11-30T00:34:48.860719+00:00</updated>
     <link href="https://legacy.sba.gov/article/2026/11/09/sba-doubles-federal-contracting-goal-expand-opportunity-veteran-owned-small-businesses"/>
     <summary>SBA</summary>
-    <published>2026-11-29T18:25:00.289766+00:00</published>
+    <published>2026-11-30T00:34:48.860714+00:00</published>
   </entry>
 </feed>

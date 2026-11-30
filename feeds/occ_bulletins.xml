@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:occ_bulletins</id>
   <title>OCC Bulletins (scrape)</title>
-  <updated>2026-11-29T18:24:39.857973+00:00</updated>
+  <updated>2026-11-30T00:34:30.730837+00:00</updated>
   <link href="file:///feeds/occ_bulletins.xml" rel="self"/>
   <link href="https://www.occ.gov/news-events/index-news-events.html" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -10,33 +10,33 @@
   <entry>
     <id>https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-57.html</id>
     <title>Third-Party Risk Management: Proposed Guidance and Request for Comment; Extension of Comment Period</title>
-    <updated>2026-11-29T18:24:39.858007+00:00</updated>
+    <updated>2026-11-30T00:34:30.730892+00:00</updated>
     <link href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-57.html"/>
     <summary>OCC Bulletin</summary>
-    <published>2026-11-29T18:24:39.858006+00:00</published>
+    <published>2026-11-30T00:34:30.730890+00:00</published>
   </entry>
   <entry>
     <id>https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-58.html</id>
     <title>Civil Money Penalties: Notice of Inflation Adjustments for Civil Money Penalties for 2026</title>
-    <updated>2026-11-29T18:24:39.858002+00:00</updated>
+    <updated>2026-11-30T00:34:30.730880+00:00</updated>
     <link href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-58.html"/>
     <summary>OCC Bulletin</summary>
-    <published>2026-11-29T18:24:39.858001+00:00</published>
+    <published>2026-11-30T00:34:30.730878+00:00</published>
   </entry>
   <entry>
     <id>https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-59.html</id>
     <title>Notification: Joint Statement of Supervisory Policy for Bank Secrecy Act Reporting in Response to a Service Disruption</title>
-    <updated>2026-11-29T18:24:39.857995+00:00</updated>
+    <updated>2026-11-30T00:34:30.730866+00:00</updated>
     <link href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-59.html"/>
     <summary>OCC Bulletin</summary>
-    <published>2026-11-29T18:24:39.857994+00:00</published>
+    <published>2026-11-30T00:34:30.730864+00:00</published>
   </entry>
   <entry>
     <id>https://www.occ.gov/news-issuances/bulletins/2023/bulletin-2023-17.html</id>
     <title>Third-Party Relationships: Interagency Guidance on Risk Management</title>
-    <updated>2026-11-29T18:24:39.857982+00:00</updated>
+    <updated>2026-11-30T00:34:30.730848+00:00</updated>
     <link href="https://www.occ.gov/news-issuances/bulletins/2023/bulletin-2023-17.html"/>
     <summary>OCC Bulletin</summary>
-    <published>2026-11-29T18:24:39.857978+00:00</published>
+    <published>2026-11-30T00:34:30.730843+00:00</published>
   </entry>
 </feed>
