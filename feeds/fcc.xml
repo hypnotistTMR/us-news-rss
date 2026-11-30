@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:fcc</id>
   <title>FCC Recent Releases (Combined)</title>
-  <updated>2026-11-30T00:34:45.724709+00:00</updated>
+  <updated>2026-11-30T09:16:37.610859+00:00</updated>
   <link href="file:///feeds/fcc.xml" rel="self"/>
   <link href="https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -10,49 +10,49 @@
   <entry>
     <id>427580</id>
     <title>Actions</title>
-    <updated>2026-11-30T00:34:45.724786+00:00</updated>
+    <updated>2026-11-30T09:16:37.610927+00:00</updated>
     <link href="https://www.fcc.gov/edoc/427580"/>
     <summary>.</summary>
-    <published>2026-11-30T00:34:45.724784+00:00</published>
+    <published>2026-11-30T09:16:37.610926+00:00</published>
   </entry>
   <entry>
     <id>427581</id>
     <title>Pleadings</title>
-    <updated>2026-11-30T00:34:45.724774+00:00</updated>
+    <updated>2026-11-30T09:16:37.610919+00:00</updated>
     <link href="https://www.fcc.gov/edoc/427581"/>
     <summary>.</summary>
-    <published>2026-11-30T00:34:45.724772+00:00</published>
+    <published>2026-11-30T09:16:37.610917+00:00</published>
   </entry>
   <entry>
     <id>427575</id>
     <title>Satellite Licensing Division and Satellite Programs and Policy Division Information - SAT - Actions Taken</title>
-    <updated>2026-11-30T00:34:45.724763+00:00</updated>
+    <updated>2026-11-30T09:16:37.610910+00:00</updated>
     <link href="https://www.fcc.gov/edoc/427575"/>
     <summary>.</summary>
-    <published>2026-11-30T00:34:45.724761+00:00</published>
+    <published>2026-11-30T09:16:37.610908+00:00</published>
   </entry>
   <entry>
     <id>427574</id>
     <title>Satellite Licensing Division and Satellite Programs and Policy Division Information - SAT - Accepted for Filing</title>
-    <updated>2026-11-30T00:34:45.724752+00:00</updated>
+    <updated>2026-11-30T09:16:37.610901+00:00</updated>
     <link href="https://www.fcc.gov/edoc/427574"/>
     <summary>.</summary>
-    <published>2026-11-30T00:34:45.724750+00:00</published>
+    <published>2026-11-30T09:16:37.610899+00:00</published>
   </entry>
   <entry>
     <id>427573</id>
     <title>Gomez on Ruling Halting FCC Campaign Against ABC</title>
-    <updated>2026-11-30T00:34:45.724739+00:00</updated>
+    <updated>2026-11-30T09:16:37.610888+00:00</updated>
     <link href="https://www.fcc.gov/edoc/427573"/>
     <summary>.</summary>
-    <published>2026-11-30T00:34:45.724736+00:00</published>
+    <published>2026-11-30T09:16:37.610885+00:00</published>
   </entry>
   <entry>
     <id>427579</id>
     <title>Applications</title>
-    <updated>2026-11-30T00:34:45.724716+00:00</updated>
+    <updated>2026-11-30T09:16:37.610869+00:00</updated>
     <link href="https://www.fcc.gov/edoc/427579"/>
     <summary>.</summary>
-    <published>2026-11-30T00:34:45.724713+00:00</published>
+    <published>2026-11-30T09:16:37.610864+00:00</published>
   </entry>
 </feed>
