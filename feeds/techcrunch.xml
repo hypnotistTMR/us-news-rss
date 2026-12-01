@@ -2,55 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:techcrunch</id>
   <title>TechCrunch - All</title>
-  <updated>2026-11-30T22:47:16.334366+00:00</updated>
+  <updated>2026-12-01T11:23:52.250899+00:00</updated>
   <link href="file:///feeds/techcrunch.xml" rel="self"/>
   <link href="https://techcrunch.com/feed/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: tech / Mode: rss</subtitle>
   <entry>
-    <id>https://techcrunch.com/?p=3192846</id>
-    <title>India’s Astrobase raises $75M to build SpaceX-style reusable rockets</title>
-    <updated>2026-11-30T22:47:16.335607+00:00</updated>
-    <link href="https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"/>
-    <summary>The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.</summary>
-    <published>2026-11-30T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3192935</id>
-    <title>Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google</title>
-    <updated>2026-11-30T22:47:16.335556+00:00</updated>
-    <link href="https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"/>
-    <summary>AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.</summary>
-    <published>2026-11-30T13:47:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3192925</id>
-    <title>Google to roll out SMS verification to resolve automated account locks</title>
-    <updated>2026-11-30T22:47:16.335506+00:00</updated>
-    <link href="https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/"/>
-    <summary>Google said it is expanding SMS-based verification to resolve automated account suspensions.</summary>
-    <published>2026-11-30T14:07:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3192931</id>
-    <title>Next-gen CPU startup Nuvacore hits $2.2B valuation</title>
-    <updated>2026-11-30T22:47:16.335455+00:00</updated>
-    <link href="https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"/>
-    <summary>The eight-month-old startup raised a $200 million Series A led by Coatue.</summary>
-    <published>2026-11-30T14:11:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3192916</id>
-    <title>This startup uses AI to predict building and bridge collapses from space</title>
-    <updated>2026-11-30T22:47:16.335405+00:00</updated>
-    <link href="https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"/>
-    <summary>Caelus Space uses AI and satellite images to detect tiny structural shifts.</summary>
-    <published>2026-11-30T14:23:06+00:00</published>
-  </entry>
-  <entry>
     <id>https://techcrunch.com/?p=3193051</id>
     <title>Apple strikes deals with news publishers to make Siri AI more useful</title>
-    <updated>2026-11-30T22:47:16.335354+00:00</updated>
+    <updated>2026-12-01T11:23:52.252232+00:00</updated>
     <link href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"/>
     <summary>As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.</summary>
     <published>2026-11-30T15:05:53+00:00</published>
@@ -58,7 +18,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3192334</id>
     <title>Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard</title>
-    <updated>2026-11-30T22:47:16.335301+00:00</updated>
+    <updated>2026-12-01T11:23:52.252180+00:00</updated>
     <link href="https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/"/>
     <summary>Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature.</summary>
     <published>2026-11-30T15:30:00+00:00</published>
@@ -66,7 +26,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3193074</id>
     <title>Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia</title>
-    <updated>2026-11-30T22:47:16.335251+00:00</updated>
+    <updated>2026-12-01T11:23:52.252129+00:00</updated>
     <link href="https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/"/>
     <summary>Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.</summary>
     <published>2026-11-30T15:45:19+00:00</published>
@@ -74,15 +34,15 @@
   <entry>
     <id>https://techcrunch.com/?p=3193085</id>
     <title>Most adults would rather quit social media than comply with digital ID age checks</title>
-    <updated>2026-11-30T22:47:16.335200+00:00</updated>
+    <updated>2026-12-01T11:23:52.252078+00:00</updated>
     <link href="https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/"/>
-    <summary>A new survey found adults would rather give up their social media accounts than have to provide their driver's license or passport under new age checking rules.</summary>
+    <summary>A new survey found adults would rather give up their social media accounts than have to provide their driver's license or passport under new age-checking rules.</summary>
     <published>2026-11-30T15:57:46+00:00</published>
   </entry>
   <entry>
     <id>https://techcrunch.com/?p=3193075</id>
     <title>Anthropic delays its next AI model as Amodei calls for laws to slow the frontier</title>
-    <updated>2026-11-30T22:47:16.335145+00:00</updated>
+    <updated>2026-12-01T11:23:52.252026+00:00</updated>
     <link href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"/>
     <summary>Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.</summary>
     <published>2026-11-30T15:59:45+00:00</published>
@@ -90,7 +50,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3192510</id>
     <title>I love my Kindle. I hate Amazon. Can I switch to Kobo?</title>
-    <updated>2026-11-30T22:47:16.335069+00:00</updated>
+    <updated>2026-12-01T11:23:52.251974+00:00</updated>
     <link href="https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/"/>
     <summary>After a few months with the Kobo Libra Colour, I can finally depart the Amazon ecosystem -- with a few exceptions.</summary>
     <published>2026-11-30T16:05:58+00:00</published>
@@ -98,7 +58,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3193077</id>
     <title>Nvidia tightens chip controls with new hires and tracking requirements</title>
-    <updated>2026-11-30T22:47:16.335015+00:00</updated>
+    <updated>2026-12-01T11:23:52.251921+00:00</updated>
     <link href="https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"/>
     <summary>"We look forward to working with Congress and the Administration to combat smuggling and diversion," the company said.</summary>
     <published>2026-11-30T16:15:45+00:00</published>
@@ -106,7 +66,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3193146</id>
     <title>Google backtracks on controversial AI training policy</title>
-    <updated>2026-11-30T22:47:16.334959+00:00</updated>
+    <updated>2026-12-01T11:23:52.251871+00:00</updated>
     <link href="https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"/>
     <summary>The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.</summary>
     <published>2026-11-30T16:44:41+00:00</published>
@@ -114,7 +74,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3192989</id>
     <title>New AI-driven chemistry discovery points the way to ‘alien science’</title>
-    <updated>2026-11-30T22:47:16.334903+00:00</updated>
+    <updated>2026-12-01T11:23:52.251819+00:00</updated>
     <link href="https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"/>
     <summary>Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.</summary>
     <published>2026-11-30T17:00:00+00:00</published>
@@ -122,7 +82,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3193195</id>
     <title>UK says cyberattack on pensions department was ‘AI-enabled’</title>
-    <updated>2026-11-30T22:47:16.334847+00:00</updated>
+    <updated>2026-12-01T11:23:52.251766+00:00</updated>
     <link href="https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"/>
     <summary>British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a "serious incident."</summary>
     <published>2026-11-30T17:28:24+00:00</published>
@@ -130,7 +90,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3193243</id>
     <title>Automattic’s troubles continue with more layoffs, sources say</title>
-    <updated>2026-11-30T22:47:16.334791+00:00</updated>
+    <updated>2026-12-01T11:23:52.251713+00:00</updated>
     <link href="https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/"/>
     <summary>Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.</summary>
     <published>2026-11-30T19:14:57+00:00</published>
@@ -138,7 +98,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3192448</id>
     <title>OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.</title>
-    <updated>2026-11-30T22:47:16.334735+00:00</updated>
+    <updated>2026-12-01T11:23:52.251657+00:00</updated>
     <link href="https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"/>
     <summary>OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.</summary>
     <published>2026-11-30T20:09:28+00:00</published>
@@ -146,7 +106,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3193235</id>
     <title>Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis</title>
-    <updated>2026-11-30T22:47:16.334677+00:00</updated>
+    <updated>2026-12-01T11:23:52.251593+00:00</updated>
     <link href="https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/"/>
     <summary>The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.</summary>
     <published>2026-11-30T20:59:55+00:00</published>
@@ -154,7 +114,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3193488</id>
     <title>OpenAI echoes Anthropic’s call to pace AI, minus the details</title>
-    <updated>2026-11-30T22:47:16.334612+00:00</updated>
+    <updated>2026-12-01T11:23:52.251512+00:00</updated>
     <link href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"/>
     <summary>A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.</summary>
     <published>2026-11-30T21:17:40+00:00</published>
@@ -162,9 +122,49 @@
   <entry>
     <id>https://techcrunch.com/?p=3192191</id>
     <title>Nine European gadgets worth gifting this holiday season</title>
-    <updated>2026-11-30T22:47:16.334535+00:00</updated>
+    <updated>2026-12-01T11:23:52.251457+00:00</updated>
     <link href="https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/"/>
     <summary>While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.</summary>
     <published>2026-11-30T22:40:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3193525</id>
+    <title>Allstate’s tech outage enters second week as some systems come back online</title>
+    <updated>2026-12-01T11:23:52.251400+00:00</updated>
+    <link href="https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/"/>
+    <summary>Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.</summary>
+    <published>2026-11-30T23:27:25+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3193090</id>
+    <title>Africa’s Loftyinc Capital closes $60M fund to back early-stage startups</title>
+    <updated>2026-12-01T11:23:52.251340+00:00</updated>
+    <link href="https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/"/>
+    <summary>Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”</summary>
+    <published>2026-12-01T06:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3193637</id>
+    <title>Eight Sleep offers free replacements after update disables some of its older devices</title>
+    <updated>2026-12-01T11:23:52.251275+00:00</updated>
+    <link href="https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/"/>
+    <summary>Multiple Eight Sleep users reported this month that their devices have been bricked.</summary>
+    <published>2026-12-01T06:54:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3193649</id>
+    <title>AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst</title>
+    <updated>2026-12-01T11:23:52.251198+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"/>
+    <summary>Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.</summary>
+    <published>2026-12-01T08:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3193407</id>
+    <title>India leads Soket’s $27M round after VCs balked at its AI model ambitions</title>
+    <updated>2026-12-01T11:23:52.251084+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"/>
+    <summary>Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.</summary>
+    <published>2026-12-01T08:30:00+00:00</published>
   </entry>
 </feed>
