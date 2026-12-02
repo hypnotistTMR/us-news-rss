@@ -2,57 +2,73 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:fcc</id>
   <title>FCC Recent Releases (Combined)</title>
-  <updated>2026-11-30T09:16:37.610859+00:00</updated>
+  <updated>2026-12-02T09:15:29.971657+00:00</updated>
   <link href="file:///feeds/fcc.xml" rel="self"/>
   <link href="https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: telecom / Mode: rss</subtitle>
   <entry>
-    <id>427580</id>
-    <title>Actions</title>
-    <updated>2026-11-30T09:16:37.610927+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/427580"/>
-    <summary>.</summary>
-    <published>2026-11-30T09:16:37.610926+00:00</published>
+    <id>427637</id>
+    <title>Petition for Rehearing En Banc - Consumers' Research v. FCC, No. 25-60535 (5th Cir.)</title>
+    <updated>2026-12-02T09:15:29.971729+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/427637"/>
+    <summary>Federal Communications Commission Petition for Rehearing En Banc</summary>
+    <published>2026-12-02T09:15:29.971728+00:00</published>
   </entry>
   <entry>
-    <id>427581</id>
+    <id>427631</id>
+    <title>Pet. for Panel Rehearing - Consumers' Research v. FCC, No. 25-60535 (5th Cir.)</title>
+    <updated>2026-12-02T09:15:29.971722+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/427631"/>
+    <summary>Federal Communications Commission Petition for Panel Rehearing</summary>
+    <published>2026-12-02T09:15:29.971721+00:00</published>
+  </entry>
+  <entry>
+    <id>427610</id>
     <title>Pleadings</title>
-    <updated>2026-11-30T09:16:37.610919+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/427581"/>
+    <updated>2026-12-02T09:15:29.971715+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/427610"/>
     <summary>.</summary>
-    <published>2026-11-30T09:16:37.610917+00:00</published>
+    <published>2026-12-02T09:15:29.971714+00:00</published>
   </entry>
   <entry>
-    <id>427575</id>
-    <title>Satellite Licensing Division and Satellite Programs and Policy Division Information - SAT - Actions Taken</title>
-    <updated>2026-11-30T09:16:37.610910+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/427575"/>
+    <id>427609</id>
+    <title>Actions</title>
+    <updated>2026-12-02T09:15:29.971708+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/427609"/>
     <summary>.</summary>
-    <published>2026-11-30T09:16:37.610908+00:00</published>
+    <published>2026-12-02T09:15:29.971706+00:00</published>
   </entry>
   <entry>
-    <id>427574</id>
-    <title>Satellite Licensing Division and Satellite Programs and Policy Division Information - SAT - Accepted for Filing</title>
-    <updated>2026-11-30T09:16:37.610901+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/427574"/>
-    <summary>.</summary>
-    <published>2026-11-30T09:16:37.610899+00:00</published>
+    <id>427481</id>
+    <title>Order and Consent Decree, Entravision Holdings, LLC</title>
+    <updated>2026-12-02T09:15:29.971701+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/427481"/>
+    <summary>Media Bureau enters into a consent decree with Entravision Holdings, LLC, terminating and resolving outstanding matters and granting the related license renewal applications.</summary>
+    <published>2026-12-02T09:15:29.971700+00:00</published>
   </entry>
   <entry>
-    <id>427573</id>
-    <title>Gomez on Ruling Halting FCC Campaign Against ABC</title>
-    <updated>2026-11-30T09:16:37.610888+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/427573"/>
-    <summary>.</summary>
-    <published>2026-11-30T09:16:37.610885+00:00</published>
+    <id>427612</id>
+    <title>Table of TV Allotments, NPRM, Knoxville, Tennessee</title>
+    <updated>2026-12-02T09:15:29.971694+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/427612"/>
+    <summary>Licensee requests that the Bureau substitute VHF channel 7 for UHF channel 21 in the Table.</summary>
+    <published>2026-12-02T09:15:29.971693+00:00</published>
   </entry>
   <entry>
-    <id>427579</id>
+    <id>427595</id>
+    <title>Ministerio Olas de Milagros, New LPFM, Pleasanton, TX</title>
+    <updated>2026-12-02T09:15:29.971685+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/427595"/>
+    <summary>The Media Bureau denies petition for reconsideration and affirms the dismissal of the application for a new LPFM station, Pleasanton, TX</summary>
+    <published>2026-12-02T09:15:29.971682+00:00</published>
+  </entry>
+  <entry>
+    <id>427608</id>
     <title>Applications</title>
-    <updated>2026-11-30T09:16:37.610869+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/427579"/>
+    <updated>2026-12-02T09:15:29.971665+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/427608"/>
     <summary>.</summary>
-    <published>2026-11-30T09:16:37.610864+00:00</published>
+    <published>2026-12-02T09:15:29.971661+00:00</published>
   </entry>
 </feed>
