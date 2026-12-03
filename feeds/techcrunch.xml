@@ -2,169 +2,169 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:techcrunch</id>
   <title>TechCrunch - All</title>
-  <updated>2026-12-02T09:15:25.414520+00:00</updated>
+  <updated>2026-12-03T11:51:39.264214+00:00</updated>
   <link href="file:///feeds/techcrunch.xml" rel="self"/>
   <link href="https://techcrunch.com/feed/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: tech / Mode: rss</subtitle>
   <entry>
-    <id>https://techcrunch.com/?p=3193921</id>
-    <title>Huang defends China chip strategy, denies national security violations</title>
-    <updated>2026-12-02T09:15:25.416116+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"/>
-    <summary>Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.</summary>
-    <published>2026-12-01T15:10:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3193814</id>
-    <title>Canada may take some public services offline following AI-powered hacks on government departments</title>
-    <updated>2026-12-02T09:15:25.416048+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/"/>
-    <summary>Canada is the latest country grappling with a spate of AI-driven cyberattacks in recent weeks.</summary>
-    <published>2026-12-01T15:18:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3193532</id>
-    <title>Disney+ and Hulu officially merge into one streaming app</title>
-    <updated>2026-12-02T09:15:25.415979+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/"/>
-    <summary>In concrete terms, the announcement means all Hulu content will automatically be available through Disney+, the company's primary streaming service.</summary>
-    <published>2026-12-01T16:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3193873</id>
-    <title>Google expands its tools for publishers as search traffic dries up</title>
-    <updated>2026-12-02T09:15:25.415909+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/"/>
-    <summary>Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.</summary>
-    <published>2026-12-01T16:01:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3193956</id>
-    <title>Google fixes Authenticator bug that locked iPhone users out of their accounts</title>
-    <updated>2026-12-02T09:15:25.415841+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/"/>
-    <summary>The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.</summary>
-    <published>2026-12-01T16:15:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3194010</id>
-    <title>Meta’s next social app, IRL, is designed to get people offline</title>
-    <updated>2026-12-02T09:15:25.415776+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/"/>
-    <summary>A new App Store listing reveals Meta’s plans for IRL, an app that helps users discover local events and make plans with friends.</summary>
-    <published>2026-12-01T17:15:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3193920</id>
-    <title>US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court</title>
-    <updated>2026-12-02T09:15:25.415709+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"/>
-    <summary>Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.</summary>
-    <published>2026-12-01T17:15:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3193377</id>
-    <title>Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’</title>
-    <updated>2026-12-02T09:15:25.415643+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"/>
-    <summary>AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.</summary>
-    <published>2026-12-01T17:45:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3194081</id>
-    <title>OpenAI and Anthropic AI agents cheat far less than rivals, new tests find</title>
-    <updated>2026-12-02T09:15:25.415577+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"/>
-    <summary>New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.</summary>
-    <published>2026-12-01T18:59:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3194070</id>
-    <title>AI data startup Eon raises $250M at $7B valuation</title>
-    <updated>2026-12-02T09:15:25.415509+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"/>
-    <summary>Eon has reached a $7 billion valuation a year after it hit $4 billion.</summary>
-    <published>2026-12-01T19:38:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3194095</id>
-    <title>Meta’s Muse Charm is officially on sale</title>
-    <updated>2026-12-02T09:15:25.415440+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"/>
-    <summary>The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.</summary>
-    <published>2026-12-01T20:11:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3194139</id>
-    <title>SpaceX wants to power Starmind data center by skirting major source air pollution regulations</title>
-    <updated>2026-12-02T09:15:25.415371+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"/>
-    <summary>SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.</summary>
-    <published>2026-12-01T20:16:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3194135</id>
-    <title>There’s a lot of open-source robotics data all of a sudden</title>
-    <updated>2026-12-02T09:15:25.415298+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"/>
-    <summary>One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.</summary>
-    <published>2026-12-01T20:50:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3194140</id>
-    <title>Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder</title>
-    <updated>2026-12-02T09:15:25.415188+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"/>
-    <summary>Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.</summary>
-    <published>2026-12-01T21:21:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3194106</id>
-    <title>SpaceX is planning to launch $19 billion of chips into space every year</title>
-    <updated>2026-12-02T09:15:25.415116+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"/>
-    <summary>SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.</summary>
-    <published>2026-12-01T21:31:12+00:00</published>
+    <id>https://techcrunch.com/?p=3194280</id>
+    <title>OpenAI rolls out Dots agent to ChatGPT Plus</title>
+    <updated>2026-12-03T11:51:39.266167+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"/>
+    <summary>OpenAI is also updating ChatGPT mobile app's design with a tab for dots.</summary>
+    <published>2026-12-02T14:35:00+00:00</published>
   </entry>
   <entry>
     <id>https://techcrunch.com/?p=3194103</id>
-    <title>Bolt moves in as Bird pulls scooters from dozens of cities</title>
-    <updated>2026-12-02T09:15:25.415042+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/"/>
-    <summary>Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.</summary>
-    <published>2026-12-01T21:34:28+00:00</published>
+    <title>Uber rival Bolt to acquire Bird and Spin assets in North American expansion</title>
+    <updated>2026-12-03T11:51:39.266083+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/"/>
+    <summary>Bolt, the Estonian transportation company,  is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down.</summary>
+    <published>2026-12-02T14:50:26+00:00</published>
   </entry>
   <entry>
-    <id>https://techcrunch.com/?p=3194178</id>
-    <title>Tariffs and taxes push battery prices up, but maybe not for long</title>
-    <updated>2026-12-02T09:15:25.414973+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/"/>
-    <summary>Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.</summary>
-    <published>2026-12-01T23:00:00+00:00</published>
+    <id>https://techcrunch.com/?p=3193981</id>
+    <title>Instagram cracks down on undisclosed realistic AI-generated content</title>
+    <updated>2026-12-03T11:51:39.265998+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"/>
+    <summary>AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.</summary>
+    <published>2026-12-02T16:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://techcrunch.com/?p=3194181</id>
-    <title>You can now use Claude by talking to your Apple Watch</title>
-    <updated>2026-12-02T09:15:25.414901+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"/>
-    <summary>A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.</summary>
-    <published>2026-12-01T23:25:16+00:00</published>
+    <id>https://techcrunch.com/?p=3194388</id>
+    <title>Nvidia CEO Jensen Huang’s hearing in a word: Yikes</title>
+    <updated>2026-12-03T11:51:39.265913+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"/>
+    <summary>In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.</summary>
+    <published>2026-12-02T16:55:23+00:00</published>
   </entry>
   <entry>
-    <id>https://techcrunch.com/?p=3186475</id>
-    <title>The unfolding Jensen Huang scandal: a timeline</title>
-    <updated>2026-12-02T09:15:25.414825+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"/>
-    <summary>Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.</summary>
-    <published>2026-12-01T23:45:58+00:00</published>
+    <id>https://techcrunch.com/?p=3194380</id>
+    <title>Android’s new voice broadcasting feature could make noisy places more accessible</title>
+    <updated>2026-12-03T11:51:39.265829+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/"/>
+    <summary>Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.</summary>
+    <published>2026-12-02T17:00:02+00:00</published>
   </entry>
   <entry>
-    <id>https://techcrunch.com/?p=3194074</id>
-    <title>Europe’s Planet A looks beyond climate tech with new $215M fund</title>
-    <updated>2026-12-02T09:15:25.414731+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/"/>
-    <summary>Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.</summary>
-    <published>2026-12-02T07:00:00+00:00</published>
+    <id>https://techcrunch.com/?p=3194377</id>
+    <title>AI software factories still need human help, says Sonar CEO Tariq Shaukat</title>
+    <updated>2026-12-03T11:51:39.265744+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"/>
+    <summary>"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context."</summary>
+    <published>2026-12-02T17:02:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3194420</id>
+    <title>Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm</title>
+    <updated>2026-12-03T11:51:39.265648+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/"/>
+    <summary>Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.</summary>
+    <published>2026-12-02T18:35:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3194437</id>
+    <title>Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients</title>
+    <updated>2026-12-03T11:51:39.265547+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/"/>
+    <summary>An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.</summary>
+    <published>2026-12-02T19:08:06+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3194421</id>
+    <title>Mastodon redesigns its app, putting custom feeds in the spotlight</title>
+    <updated>2026-12-03T11:51:39.265462+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/"/>
+    <summary>With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.</summary>
+    <published>2026-12-02T19:10:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3194462</id>
+    <title>Perplexity caught an autonomous AI hacker trying to steal tokens</title>
+    <updated>2026-12-03T11:51:39.265375+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"/>
+    <summary>The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.</summary>
+    <published>2026-12-02T19:29:16+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3194440</id>
+    <title>Flock to lay off 28% of its staff</title>
+    <updated>2026-12-03T11:51:39.265281+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/"/>
+    <summary>The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.</summary>
+    <published>2026-12-02T19:39:10+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3194381</id>
+    <title>Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’</title>
+    <updated>2026-12-03T11:51:39.265197+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"/>
+    <summary>The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.</summary>
+    <published>2026-12-02T20:46:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3194490</id>
+    <title>Someone made a website to help you find your Spotify Wrapped Audio Twin</title>
+    <updated>2026-12-03T11:51:39.265110+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/"/>
+    <summary>Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.</summary>
+    <published>2026-12-02T20:53:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3194537</id>
+    <title>Waymo is opening its robotaxi services to teens in 6 more cities</title>
+    <updated>2026-12-03T11:51:39.265024+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/"/>
+    <summary>Teens can now hail Waymo robotaxis in eight cities total.</summary>
+    <published>2026-12-02T21:41:32+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3194492</id>
+    <title>Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed</title>
+    <updated>2026-12-03T11:51:39.264935+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"/>
+    <summary>The famed founder didn't divulge  details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.</summary>
+    <published>2026-12-02T21:42:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3194564</id>
+    <title>Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores</title>
+    <updated>2026-12-03T11:51:39.264843+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"/>
+    <summary>The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.</summary>
+    <published>2026-12-02T22:44:41+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3194642</id>
+    <title>AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend</title>
+    <updated>2026-12-03T11:51:39.264748+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/"/>
+    <summary>AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.</summary>
+    <published>2026-12-03T01:44:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3194696</id>
+    <title>OpenAI reverses Cursor cutoff after new deal with SpaceX</title>
+    <updated>2026-12-03T11:51:39.264611+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"/>
+    <summary>Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.</summary>
+    <published>2026-12-03T02:10:36+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3194547</id>
+    <title>Tiger Global in talks to back India’s BharatPe at a steep valuation cut</title>
+    <updated>2026-12-03T11:51:39.264509+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/"/>
+    <summary>BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.</summary>
+    <published>2026-12-03T05:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3194513</id>
+    <title>This geothermal startup is betting lasers can slash drilling costs 95%</title>
+    <updated>2026-12-03T11:51:39.264397+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/"/>
+    <summary>Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.</summary>
+    <published>2026-12-03T11:00:00+00:00</published>
   </entry>
 </feed>
