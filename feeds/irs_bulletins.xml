@@ -2,249 +2,249 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:irs_bulletins</id>
   <title>IRS Internal Revenue Bulletin (scrape)</title>
-  <updated>2026-12-04T07:27:53.392181+00:00</updated>
+  <updated>2026-12-04T16:15:25.436826+00:00</updated>
   <link href="file:///feeds/irs_bulletins.xml" rel="self"/>
   <link href="https://www.irs.gov/irb" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: financial / Mode: scrape</subtitle>
   <entry>
-    <id>https://www.irs.gov/irb/2026-20_IRB</id>
-    <title>Internal Revenue Bulletin: 2026-20</title>
-    <updated>2026-12-04T07:27:53.392358+00:00</updated>
-    <link href="https://www.irs.gov/irb/2026-20_IRB"/>
-    <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392357+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.irs.gov/irb/2026-21_IRB</id>
     <title>Internal Revenue Bulletin: 2026-21</title>
-    <updated>2026-12-04T07:27:53.392352+00:00</updated>
+    <updated>2026-12-04T16:15:25.436999+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-21_IRB"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392351+00:00</published>
+    <published>2026-12-04T16:15:25.436998+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-22_IRB</id>
     <title>Internal Revenue Bulletin: 2026-22</title>
-    <updated>2026-12-04T07:27:53.392346+00:00</updated>
+    <updated>2026-12-04T16:15:25.436993+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-22_IRB"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392345+00:00</published>
+    <published>2026-12-04T16:15:25.436992+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-23_IRB</id>
     <title>Internal Revenue Bulletin: 2026-23</title>
-    <updated>2026-12-04T07:27:53.392340+00:00</updated>
+    <updated>2026-12-04T16:15:25.436989+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-23_IRB"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392339+00:00</published>
+    <published>2026-12-04T16:15:25.436988+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-24_IRB</id>
     <title>Internal Revenue Bulletin: 2026-24</title>
-    <updated>2026-12-04T07:27:53.392335+00:00</updated>
+    <updated>2026-12-04T16:15:25.436983+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-24_IRB"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392334+00:00</published>
+    <published>2026-12-04T16:15:25.436982+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-25_irb</id>
     <title>Internal Revenue Bulletin: 2026-25</title>
-    <updated>2026-12-04T07:27:53.392329+00:00</updated>
+    <updated>2026-12-04T16:15:25.436977+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-25_irb"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392328+00:00</published>
+    <published>2026-12-04T16:15:25.436976+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-26_irb</id>
     <title>Internal Revenue Bulletin: 2026-26</title>
-    <updated>2026-12-04T07:27:53.392323+00:00</updated>
+    <updated>2026-12-04T16:15:25.436972+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-26_irb"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392322+00:00</published>
+    <published>2026-12-04T16:15:25.436971+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-27_irb</id>
     <title>Internal Revenue Bulletin: 2026-27</title>
-    <updated>2026-12-04T07:27:53.392316+00:00</updated>
+    <updated>2026-12-04T16:15:25.436967+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-27_irb"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392315+00:00</published>
+    <published>2026-12-04T16:15:25.436966+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-28_irb</id>
     <title>Internal Revenue Bulletin: 2026-28</title>
-    <updated>2026-12-04T07:27:53.392310+00:00</updated>
+    <updated>2026-12-04T16:15:25.436962+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-28_irb"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392310+00:00</published>
+    <published>2026-12-04T16:15:25.436961+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-29_irb</id>
     <title>Internal Revenue Bulletin: 2026-29</title>
-    <updated>2026-12-04T07:27:53.392306+00:00</updated>
+    <updated>2026-12-04T16:15:25.436956+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-29_irb"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392304+00:00</published>
+    <published>2026-12-04T16:15:25.436956+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-30_IRB</id>
     <title>Internal Revenue Bulletin: 2026-30</title>
-    <updated>2026-12-04T07:27:53.392300+00:00</updated>
+    <updated>2026-12-04T16:15:25.436951+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-30_IRB"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392299+00:00</published>
+    <published>2026-12-04T16:15:25.436950+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-31_irb</id>
     <title>Internal Revenue Bulletin: 2026-31</title>
-    <updated>2026-12-04T07:27:53.392295+00:00</updated>
+    <updated>2026-12-04T16:15:25.436946+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-31_irb"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392294+00:00</published>
+    <published>2026-12-04T16:15:25.436945+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-32_IRB</id>
     <title>Internal Revenue Bulletin: 2026-32</title>
-    <updated>2026-12-04T07:27:53.392289+00:00</updated>
+    <updated>2026-12-04T16:15:25.436940+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-32_IRB"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392288+00:00</published>
+    <published>2026-12-04T16:15:25.436939+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-33_irb</id>
     <title>Internal Revenue Bulletin: 2026-33</title>
-    <updated>2026-12-04T07:27:53.392283+00:00</updated>
+    <updated>2026-12-04T16:15:25.436934+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-33_irb"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392283+00:00</published>
+    <published>2026-12-04T16:15:25.436933+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-34_irb</id>
     <title>Internal Revenue Bulletin: 2026-34</title>
-    <updated>2026-12-04T07:27:53.392278+00:00</updated>
+    <updated>2026-12-04T16:15:25.436929+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-34_irb"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392277+00:00</published>
+    <published>2026-12-04T16:15:25.436928+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-35_irb</id>
     <title>Internal Revenue Bulletin: 2026-35</title>
-    <updated>2026-12-04T07:27:53.392272+00:00</updated>
+    <updated>2026-12-04T16:15:25.436924+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-35_irb"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392271+00:00</published>
+    <published>2026-12-04T16:15:25.436923+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-36_irb</id>
     <title>Internal Revenue Bulletin: 2026-36</title>
-    <updated>2026-12-04T07:27:53.392267+00:00</updated>
+    <updated>2026-12-04T16:15:25.436918+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-36_irb"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392266+00:00</published>
+    <published>2026-12-04T16:15:25.436917+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-37_IRB</id>
     <title>Internal Revenue Bulletin: 2026-37</title>
-    <updated>2026-12-04T07:27:53.392262+00:00</updated>
+    <updated>2026-12-04T16:15:25.436913+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-37_IRB"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392261+00:00</published>
+    <published>2026-12-04T16:15:25.436912+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-38_irb</id>
     <title>Internal Revenue Bulletin: 2026-38</title>
-    <updated>2026-12-04T07:27:53.392255+00:00</updated>
+    <updated>2026-12-04T16:15:25.436907+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-38_irb"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392254+00:00</published>
+    <published>2026-12-04T16:15:25.436906+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-39_irb</id>
     <title>Internal Revenue Bulletin: 2026-39</title>
-    <updated>2026-12-04T07:27:53.392250+00:00</updated>
+    <updated>2026-12-04T16:15:25.436902+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-39_irb"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392249+00:00</published>
+    <published>2026-12-04T16:15:25.436901+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-40_irb</id>
     <title>Internal Revenue Bulletin: 2026-40</title>
-    <updated>2026-12-04T07:27:53.392245+00:00</updated>
+    <updated>2026-12-04T16:15:25.436896+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-40_irb"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392244+00:00</published>
+    <published>2026-12-04T16:15:25.436895+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-41_IRB</id>
     <title>Internal Revenue Bulletin: 2026-41</title>
-    <updated>2026-12-04T07:27:53.392238+00:00</updated>
+    <updated>2026-12-04T16:15:25.436891+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-41_IRB"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392237+00:00</published>
+    <published>2026-12-04T16:15:25.436890+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-42_irb</id>
     <title>Internal Revenue Bulletin: 2026-42</title>
-    <updated>2026-12-04T07:27:53.392232+00:00</updated>
+    <updated>2026-12-04T16:15:25.436885+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-42_irb"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392232+00:00</published>
+    <published>2026-12-04T16:15:25.436883+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-43_irb</id>
     <title>Internal Revenue Bulletin: 2026-43</title>
-    <updated>2026-12-04T07:27:53.392227+00:00</updated>
+    <updated>2026-12-04T16:15:25.436879+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-43_irb"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392226+00:00</published>
+    <published>2026-12-04T16:15:25.436878+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-44_IRB</id>
     <title>Internal Revenue Bulletin: 2026-44</title>
-    <updated>2026-12-04T07:27:53.392223+00:00</updated>
+    <updated>2026-12-04T16:15:25.436875+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-44_IRB"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392222+00:00</published>
+    <published>2026-12-04T16:15:25.436874+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-45_irb</id>
     <title>Internal Revenue Bulletin: 2026-45</title>
-    <updated>2026-12-04T07:27:53.392218+00:00</updated>
+    <updated>2026-12-04T16:15:25.436870+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-45_irb"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392217+00:00</published>
+    <published>2026-12-04T16:15:25.436869+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-46_irb</id>
     <title>Internal Revenue Bulletin: 2026-46</title>
-    <updated>2026-12-04T07:27:53.392212+00:00</updated>
+    <updated>2026-12-04T16:15:25.436865+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-46_irb"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392211+00:00</published>
+    <published>2026-12-04T16:15:25.436865+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-47_IRB</id>
     <title>Internal Revenue Bulletin: 2026-47</title>
-    <updated>2026-12-04T07:27:53.392204+00:00</updated>
+    <updated>2026-12-04T16:15:25.436859+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-47_IRB"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392203+00:00</published>
+    <published>2026-12-04T16:15:25.436858+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-48_irb</id>
     <title>Internal Revenue Bulletin: 2026-48</title>
-    <updated>2026-12-04T07:27:53.392199+00:00</updated>
+    <updated>2026-12-04T16:15:25.436854+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-48_irb"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392198+00:00</published>
+    <published>2026-12-04T16:15:25.436853+00:00</published>
   </entry>
   <entry>
     <id>https://www.irs.gov/irb/2026-49_irb</id>
     <title>Internal Revenue Bulletin: 2026-49</title>
-    <updated>2026-12-04T07:27:53.392187+00:00</updated>
+    <updated>2026-12-04T16:15:25.436848+00:00</updated>
     <link href="https://www.irs.gov/irb/2026-49_irb"/>
     <summary>IRS Internal Revenue Bulletin</summary>
-    <published>2026-12-04T07:27:53.392184+00:00</published>
+    <published>2026-12-04T16:15:25.436847+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.irs.gov/irb/2026-50_irb</id>
+    <title>Internal Revenue Bulletin: 2026-50</title>
+    <updated>2026-12-04T16:15:25.436834+00:00</updated>
+    <link href="https://www.irs.gov/irb/2026-50_irb"/>
+    <summary>IRS Internal Revenue Bulletin</summary>
+    <published>2026-12-04T16:15:25.436830+00:00</published>
   </entry>
 </feed>

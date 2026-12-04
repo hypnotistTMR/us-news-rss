@@ -2,47 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:techcrunch</id>
   <title>TechCrunch - All</title>
-  <updated>2026-12-04T07:27:54.075834+00:00</updated>
+  <updated>2026-12-04T16:15:26.217926+00:00</updated>
   <link href="file:///feeds/techcrunch.xml" rel="self"/>
   <link href="https://techcrunch.com/feed/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: tech / Mode: rss</subtitle>
   <entry>
-    <id>https://techcrunch.com/?p=3194851</id>
-    <title>Warren tears into Nvidia’s Huang over China chip sales and Trump ties</title>
-    <updated>2026-12-04T07:27:54.076886+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"/>
-    <summary>Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.</summary>
-    <published>2026-12-03T15:48:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3194863</id>
-    <title>Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup</title>
-    <updated>2026-12-04T07:27:54.076844+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"/>
-    <summary>Aikido's revenue has grown 400% in 10 months to about $100 million.</summary>
-    <published>2026-12-03T16:27:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3194880</id>
-    <title>Huang explains why Nvidia banned Megaspeed in June 2025</title>
-    <updated>2026-12-04T07:27:54.076803+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"/>
-    <summary>Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.</summary>
-    <published>2026-12-03T16:40:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3194872</id>
-    <title>Backbone expands into PC gaming and debuts its new PlayStation-style controller</title>
-    <updated>2026-12-04T07:27:54.076760+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/"/>
-    <summary>The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device.</summary>
-    <published>2026-12-03T17:25:40+00:00</published>
-  </entry>
-  <entry>
     <id>https://techcrunch.com/?p=3194874</id>
     <title>‘The board did not ask me to leave,’ Jensen Huang says</title>
-    <updated>2026-12-04T07:27:54.076719+00:00</updated>
+    <updated>2026-12-04T16:15:26.219003+00:00</updated>
     <link href="https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"/>
     <summary>Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.</summary>
     <published>2026-12-03T17:36:34+00:00</published>
@@ -50,7 +18,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3194871</id>
     <title>Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin</title>
-    <updated>2026-12-04T07:27:54.076678+00:00</updated>
+    <updated>2026-12-04T16:15:26.218961+00:00</updated>
     <link href="https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/"/>
     <summary>This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.</summary>
     <published>2026-12-03T17:40:44+00:00</published>
@@ -58,7 +26,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3194753</id>
     <title>Google’s newest app is a collaborative game builder, Pillowfort</title>
-    <updated>2026-12-04T07:27:54.076637+00:00</updated>
+    <updated>2026-12-04T16:15:26.218919+00:00</updated>
     <link href="https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/"/>
     <summary>Pillowfort will be available to users aged 18 and above at launch.</summary>
     <published>2026-12-03T18:00:00+00:00</published>
@@ -66,7 +34,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3194993</id>
     <title>Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain</title>
-    <updated>2026-12-04T07:27:54.076595+00:00</updated>
+    <updated>2026-12-04T16:15:26.218876+00:00</updated>
     <link href="https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/"/>
     <summary>Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.</summary>
     <published>2026-12-03T19:02:41+00:00</published>
@@ -74,7 +42,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3194987</id>
     <title>YouTube TV’s base plan price is increasing by $7</title>
-    <updated>2026-12-04T07:27:54.076553+00:00</updated>
+    <updated>2026-12-04T16:15:26.218836+00:00</updated>
     <link href="https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/"/>
     <summary>The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.</summary>
     <published>2026-12-03T19:10:41+00:00</published>
@@ -82,7 +50,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3194858</id>
     <title>Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling</title>
-    <updated>2026-12-04T07:27:54.076512+00:00</updated>
+    <updated>2026-12-04T16:15:26.218794+00:00</updated>
     <link href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"/>
     <summary>Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.</summary>
     <published>2026-12-03T19:52:11+00:00</published>
@@ -90,7 +58,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3194410</id>
     <title>The most important indicator in AI hasn’t turned red yet</title>
-    <updated>2026-12-04T07:27:54.076469+00:00</updated>
+    <updated>2026-12-04T16:15:26.218752+00:00</updated>
     <link href="https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"/>
     <summary>Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.</summary>
     <published>2026-12-03T19:59:55+00:00</published>
@@ -98,7 +66,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3195081</id>
     <title>Cognition reaches $78B valuation just 3 months after hitting $48B</title>
-    <updated>2026-12-04T07:27:54.076425+00:00</updated>
+    <updated>2026-12-04T16:15:26.218699+00:00</updated>
     <link href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"/>
     <summary>Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.</summary>
     <published>2026-12-03T21:43:28+00:00</published>
@@ -106,7 +74,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3195084</id>
     <title>Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’</title>
-    <updated>2026-12-04T07:27:54.076360+00:00</updated>
+    <updated>2026-12-04T16:15:26.218658+00:00</updated>
     <link href="https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"/>
     <summary>Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.</summary>
     <published>2026-12-03T21:58:21+00:00</published>
@@ -114,7 +82,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3194893</id>
     <title>US banks are sharing Social Security numbers with advertising giants Reddit and X</title>
-    <updated>2026-12-04T07:27:54.076316+00:00</updated>
+    <updated>2026-12-04T16:15:26.218613+00:00</updated>
     <link href="https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"/>
     <summary>One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.</summary>
     <published>2026-12-03T22:10:01+00:00</published>
@@ -122,7 +90,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3194990</id>
     <title>Vibe-coding startups look to advertising for growth, but spam risks loom</title>
-    <updated>2026-12-04T07:27:54.076272+00:00</updated>
+    <updated>2026-12-04T16:15:26.218570+00:00</updated>
     <link href="https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"/>
     <summary>Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.</summary>
     <published>2026-12-03T22:22:38+00:00</published>
@@ -130,7 +98,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3195128</id>
     <title>Trump backs congressional investigation into Nvidia CEO Jensen Huang</title>
-    <updated>2026-12-04T07:27:54.076226+00:00</updated>
+    <updated>2026-12-04T16:15:26.218525+00:00</updated>
     <link href="https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/"/>
     <summary>President Trump signaled that he supported a "strong, tough, and concise" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.</summary>
     <published>2026-12-03T22:46:02+00:00</published>
@@ -138,7 +106,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3195183</id>
     <title>Inference startup Baseten raises $3B at $30B valuation</title>
-    <updated>2026-12-04T07:27:54.076181+00:00</updated>
+    <updated>2026-12-04T16:15:26.218472+00:00</updated>
     <link href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"/>
     <summary>This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.</summary>
     <published>2026-12-03T23:49:46+00:00</published>
@@ -146,7 +114,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3195185</id>
     <title>Jensen Huang lied to Congress and should be prosecuted, Warren says</title>
-    <updated>2026-12-04T07:27:54.076134+00:00</updated>
+    <updated>2026-12-04T16:15:26.218412+00:00</updated>
     <link href="https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"/>
     <summary>The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.</summary>
     <published>2026-12-04T00:14:12+00:00</published>
@@ -154,7 +122,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3195196</id>
     <title>Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate</title>
-    <updated>2026-12-04T07:27:54.076086+00:00</updated>
+    <updated>2026-12-04T16:15:26.218366+00:00</updated>
     <link href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"/>
     <summary>Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.</summary>
     <published>2026-12-04T00:35:52+00:00</published>
@@ -162,9 +130,41 @@
   <entry>
     <id>https://techcrunch.com/?p=3195199</id>
     <title>T. Rowe Price raises $880M for late-stage startups</title>
-    <updated>2026-12-04T07:27:54.076020+00:00</updated>
+    <updated>2026-12-04T16:15:26.218318+00:00</updated>
     <link href="https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"/>
     <summary>T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.</summary>
     <published>2026-12-04T00:38:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3195262</id>
+    <title>A former textile factory in Lithuania aims to become Europe’s largest tech campus</title>
+    <updated>2026-12-04T16:15:26.218273+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/"/>
+    <summary>Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.</summary>
+    <published>2026-12-04T08:50:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3195095</id>
+    <title>The biggest obstacle to runaway AI is paying for compute</title>
+    <updated>2026-12-04T16:15:26.218228+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"/>
+    <summary>A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.</summary>
+    <published>2026-12-04T13:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3195174</id>
+    <title>Data centers and startups face big changes with new permitting bill</title>
+    <updated>2026-12-04T16:15:26.218180+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/"/>
+    <summary>The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.</summary>
+    <published>2026-12-04T14:14:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3195090</id>
+    <title>No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)</title>
+    <updated>2026-12-04T16:15:26.218113+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/"/>
+    <summary>The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.</summary>
+    <published>2026-12-04T14:29:53+00:00</published>
   </entry>
 </feed>

@@ -2,73 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:fcc</id>
   <title>FCC Recent Releases (Combined)</title>
-  <updated>2026-12-04T07:27:58.710150+00:00</updated>
+  <updated>2026-12-04T16:15:36.491044+00:00</updated>
   <link href="file:///feeds/fcc.xml" rel="self"/>
   <link href="https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: telecom / Mode: rss</subtitle>
   <entry>
-    <id>427696</id>
-    <title>The Wireless Telecommunications Bureau announces that the FCC Form 855 filing window for Hearing Aid Compatibility certification will open on January 25, 2027 and close on February 23, 2027</title>
-    <updated>2026-12-04T07:27:58.710216+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/427696"/>
-    <summary>The Wireless Telecommunications Bureau announces the opening and closing dates for the FCC Form 855 filing window for Hearing Aid Compatibility Certification.</summary>
-    <published>2026-12-04T07:27:58.710215+00:00</published>
+    <id>427682</id>
+    <title>In the Matter of  Reach Ltd.; Reach Services (USA) Inc.;  Reach Global Networks Limited</title>
+    <updated>2026-12-04T16:15:36.491073+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/427682"/>
+    <summary>OIA, WCB, and EB direct Reach Ltd. to show cause why the Commission should not initiate a proceeding to revoke Reach's domestic 214 authority and revoke and/or terminate its international 214 authority.</summary>
+    <published>2026-12-04T16:15:36.491072+00:00</published>
   </entry>
   <entry>
-    <id>427699</id>
-    <title>Accessible Emergency Information, and Apparatus Requirements for Emergency Information and Video Description: Implementation of the Twenty-First Century Communications and Video Accessibility Act of 2</title>
-    <updated>2026-12-04T07:27:58.710211+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/427699"/>
-    <summary>In this Third Report and Order, the Commission takes a commonsense approach to updating the Audible Crawl Rule, a regulation that has been partially waived every year since its adoption more than a decade ago.</summary>
-    <published>2026-12-04T07:27:58.710210+00:00</published>
+    <id>427711</id>
+    <title>FCC Proposes $5.47 Million Fine for Lifeline Program Fraud</title>
+    <updated>2026-12-04T16:15:36.491066+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/427711"/>
+    <summary>FCC proposes $5.47 million fine for Lifeline Program fraud: AmeriMex apparently claimed deceased individuals as Lifeline subscribers</summary>
+    <published>2026-12-04T16:15:36.491065+00:00</published>
   </entry>
   <entry>
-    <id>427694</id>
-    <title>Comments Invited On Section 214 Applications To Grandfather Domestic Telecommunications Services</title>
-    <updated>2026-12-04T07:27:58.710205+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/427694"/>
-    <summary>.</summary>
-    <published>2026-12-04T07:27:58.710203+00:00</published>
-  </entry>
-  <entry>
-    <id>427692</id>
-    <title>FCC Announces the Third Meeting of the Tenth Communications Security, Reliability, and Interoperability Council on December 18, 2026</title>
-    <updated>2026-12-04T07:27:58.710198+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/427692"/>
-    <summary>The Federal Communications Commission's tenth Communications Security, Reliability, and Interoperability Council will hold its third meeting on December 18, 2026, at 10:00 a.m. ET, at FCC Headquarters.</summary>
-    <published>2026-12-04T07:27:58.710197+00:00</published>
-  </entry>
-  <entry>
-    <id>427687</id>
-    <title>Applications</title>
-    <updated>2026-12-04T07:27:58.710192+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/427687"/>
-    <summary>.</summary>
-    <published>2026-12-04T07:27:58.710191+00:00</published>
-  </entry>
-  <entry>
-    <id>427683</id>
-    <title>Amendment of the Schedule of Application Fees Set Forth in Sections 1.1102 through 1.1109 of the Commission's Rules</title>
-    <updated>2026-12-04T07:27:58.710186+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/427683"/>
-    <summary>By this Order, the Commission adopts rule changes to our Schedule of Application Fees set forth in section 1.1102 through section 1.1109 of our rules, to adjust our fees for processing applications and other filings.</summary>
-    <published>2026-12-04T07:27:58.710184+00:00</published>
-  </entry>
-  <entry>
-    <id>427688</id>
-    <title>Actions</title>
-    <updated>2026-12-04T07:27:58.710177+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/427688"/>
-    <summary>.</summary>
-    <published>2026-12-04T07:27:58.710176+00:00</published>
-  </entry>
-  <entry>
-    <id>427689</id>
-    <title>Pleadings</title>
-    <updated>2026-12-04T07:27:58.710159+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/427689"/>
-    <summary>.</summary>
-    <published>2026-12-04T07:27:58.710155+00:00</published>
+    <id>427643</id>
+    <title>In the Matter of AmeriMex Communications Corporation</title>
+    <updated>2026-12-04T16:15:36.491053+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/427643"/>
+    <summary>FCC proposes over $5 million penalty against AmeriMex Communications Corporation for apparent enrollment of deceased subscribers and wire fraud.</summary>
+    <published>2026-12-04T16:15:36.491049+00:00</published>
   </entry>
 </feed>
