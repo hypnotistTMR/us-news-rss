@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:occ_bulletins</id>
   <title>OCC Bulletins (scrape)</title>
-  <updated>2026-12-06T11:12:59.599346+00:00</updated>
+  <updated>2026-12-06T19:26:00.692579+00:00</updated>
   <link href="file:///feeds/occ_bulletins.xml" rel="self"/>
   <link href="https://www.occ.gov/news-events/index-news-events.html" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -10,33 +10,33 @@
   <entry>
     <id>https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-60.html</id>
     <title>Office of the Comptroller of the Currency Fees and Assessments: Calendar Year 2027 Fees and Assessments Structure</title>
-    <updated>2026-12-06T11:12:59.599378+00:00</updated>
+    <updated>2026-12-06T19:26:00.692641+00:00</updated>
     <link href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-60.html"/>
     <summary>OCC Bulletin</summary>
-    <published>2026-12-06T11:12:59.599377+00:00</published>
+    <published>2026-12-06T19:26:00.692639+00:00</published>
   </entry>
   <entry>
     <id>https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-61.html</id>
     <title>Consumer Compliance: âConsumer Leasing Actâ Booklet of the Comptrollerâs Handbook and Rescissions</title>
-    <updated>2026-12-06T11:12:59.599373+00:00</updated>
+    <updated>2026-12-06T19:26:00.692618+00:00</updated>
     <link href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-61.html"/>
     <summary>OCC Bulletin</summary>
-    <published>2026-12-06T11:12:59.599372+00:00</published>
+    <published>2026-12-06T19:26:00.692616+00:00</published>
   </entry>
   <entry>
     <id>https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-62.html</id>
     <title>Bank Activities: National Bank Investment in Venture Capital Funds</title>
-    <updated>2026-12-06T11:12:59.599367+00:00</updated>
+    <updated>2026-12-06T19:26:00.692609+00:00</updated>
     <link href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-62.html"/>
     <summary>OCC Bulletin</summary>
-    <published>2026-12-06T11:12:59.599366+00:00</published>
+    <published>2026-12-06T19:26:00.692607+00:00</published>
   </entry>
   <entry>
     <id>https://www.occ.gov/news-issuances/bulletins/2023/bulletin-2023-17.html</id>
     <title>Third-Party Relationships: Interagency Guidance on Risk Management</title>
-    <updated>2026-12-06T11:12:59.599355+00:00</updated>
+    <updated>2026-12-06T19:26:00.692590+00:00</updated>
     <link href="https://www.occ.gov/news-issuances/bulletins/2023/bulletin-2023-17.html"/>
     <summary>OCC Bulletin</summary>
-    <published>2026-12-06T11:12:59.599351+00:00</published>
+    <published>2026-12-06T19:26:00.692585+00:00</published>
   </entry>
 </feed>
