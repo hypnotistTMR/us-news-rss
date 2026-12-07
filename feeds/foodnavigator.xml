@@ -2,71 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:foodnavigator</id>
   <title>FoodNavigator USA</title>
-  <updated>2026-12-07T10:06:13.983224+00:00</updated>
+  <updated>2026-12-07T23:55:16.376188+00:00</updated>
   <link href="file:///feeds/foodnavigator.xml" rel="self"/>
   <link href="https://www.foodnavigator-usa.com/arc/outboundfeeds/rss/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: food / Mode: rss</subtitle>
   <entry>
-    <id>https://www.foodmanufacture.co.uk/Article/2026/12/02/ehrmann-cornish-dairy-has-secured-tesco-listing-with-protein-puddings-as-it-looks-to-expand-uk-foothold/</id>
-    <title>Ehrmann targets UK dairy top three</title>
-    <updated>2026-12-07T10:06:13.985286+00:00</updated>
-    <link href="https://www.foodmanufacture.co.uk/Article/2026/12/02/ehrmann-cornish-dairy-has-secured-tesco-listing-with-protein-puddings-as-it-looks-to-expand-uk-foothold/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Ehrmann targets UK dairy top three</summary>
-    <published>2026-12-02T17:22:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/02/usda-faces-new-legal-challenge-over-snap-food-restrictions/</id>
-    <title>USDA effort to expand SNAP food restrictions prompts fresh legal challenge</title>
-    <updated>2026-12-07T10:06:13.985191+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/02/usda-faces-new-legal-challenge-over-snap-food-restrictions/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>USDA’s renewed SNAP food restriction waivers in Nebraska, Iowa, Tennessee and West Virginia face a fresh legal challenge following a June court ruling.</summary>
-    <published>2026-12-02T18:08:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/03/us-proposes-ultra-processed-food-definition/</id>
-    <title>Trump administration proposes UPF definition as industry warns of unintended consequences</title>
-    <updated>2026-12-07T10:06:13.985097+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/03/us-proposes-ultra-processed-food-definition/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>HHS and USDA propose a research definition of ultra-processed foods as industry groups warn of consumer confusion, higher costs and unintended consequences.</summary>
-    <published>2026-12-03T02:34:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/03/non-alcoholic-drinks-could-be-made-to-taste-like-alcohol/</id>
-    <title>Can AI make alcohol-free taste like alcohol?</title>
-    <updated>2026-12-07T10:06:13.985010+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/03/non-alcoholic-drinks-could-be-made-to-taste-like-alcohol/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Using machine learning, a team of researchers have identified compounds that may be able to replicate the body, aroma, and warming sensation of alcohol.</summary>
-    <published>2026-12-03T09:13:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/03/protein-fatigue-could-2027-be-the-year-it-hits/</id>
-    <title>Protein fatigue: Could 2027 be the year it hits?</title>
-    <updated>2026-12-07T10:06:13.984923+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/03/protein-fatigue-could-2027-be-the-year-it-hits/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Could protein fatigue set in in 2027? The ubiquity of high-protein claims has not let up, with the macronutrient being put into almost every food product imaginable. Could fortified protein products be particularly vulnerable?</summary>
-    <published>2026-12-03T10:26:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.beveragedaily.com/Article/2026/12/03/5-asian-flavours-inspiring-beverage-innovation/</id>
-    <title>Hojicha and shisho lead Asian flavours shaping beverage innovation</title>
-    <updated>2026-12-07T10:06:13.984831+00:00</updated>
-    <link href="https://www.beveragedaily.com/Article/2026/12/03/5-asian-flavours-inspiring-beverage-innovation/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>From hojicha and yuzu to pandan, shiso and toasted coconut, discover five flavours creating new opportunities for beverage innovation.</summary>
-    <published>2026-12-03T10:45:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/03/nestle-reshapes-factory-network-as-growth-categories-gain-ground/</id>
-    <title>Nestlé reshapes global manufacturing footprint to drive growth</title>
-    <updated>2026-12-07T10:06:13.984741+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/03/nestle-reshapes-factory-network-as-growth-categories-gain-ground/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Nestlé invests 76m Australian dollars (€56.5m) in Australian manufacturing as part of a wider strategy to expand production in growth categories including coffee and nutrition, while reshaping its global factory network through targeted closures and capacity upgrades.</summary>
-    <published>2026-12-03T10:52:17+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/03/target-says-good-gather-nears-4-billion-in-sales/</id>
     <title>FutureShop: Good &amp; Gather nears $4 billion as Target pushes private label food</title>
-    <updated>2026-12-07T10:06:13.984653+00:00</updated>
+    <updated>2026-12-07T23:55:16.377293+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/03/target-says-good-gather-nears-4-billion-in-sales/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>Target told store brand professionals at PLMA that its private label food business has a long runway for growth, led by Good &amp; Gather.</summary>
     <published>2026-12-03T11:17:41+00:00</published>
@@ -74,7 +18,7 @@
   <entry>
     <id>https://www.confectionerynews.com/Article/2026/12/03/nestle-trains-10000-young-farmers-to-futureproof-supply-chains/</id>
     <title>Nestlé seeks to secure supply chains by training 10,000 farmers</title>
-    <updated>2026-12-07T10:06:13.984553+00:00</updated>
+    <updated>2026-12-07T23:55:16.377241+00:00</updated>
     <link href="https://www.confectionerynews.com/Article/2026/12/03/nestle-trains-10000-young-farmers-to-futureproof-supply-chains/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>Nestlé and JA Europe launch programme to train 10,000 young farmers in regenerative agriculture, as the food and beverage giant seeks to address Europe's ageing farming population and strengthen long-term supply chain resilience.</summary>
     <published>2026-12-03T14:22:15+00:00</published>
@@ -82,7 +26,7 @@
   <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/03/wegovy-wins-backing-for-mash-treatment-from-nice/</id>
     <title>Wegovy recommended to treat liver disease</title>
-    <updated>2026-12-07T10:06:13.984448+00:00</updated>
+    <updated>2026-12-07T23:55:16.377168+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/03/wegovy-wins-backing-for-mash-treatment-from-nice/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>Wegovy has been recommended by NICE as a treatment for the liver disease MASH, extending the GLP-1 drug’s reach beyond weight management</summary>
     <published>2026-12-03T15:38:15+00:00</published>
@@ -90,7 +34,7 @@
   <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/03/food-supply-chains-more-interconnected-but-vulnerable-fao/</id>
     <title>What are the downsides of a more interconnected food system?</title>
-    <updated>2026-12-07T10:06:13.984343+00:00</updated>
+    <updated>2026-12-07T23:55:16.377119+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/03/food-supply-chains-more-interconnected-but-vulnerable-fao/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>The interconnected nature of global food supply chains has made production more efficient. But, a new FAO report suggests, it has also made it vulnerable to local shocks.</summary>
     <published>2026-12-03T17:51:49+00:00</published>
@@ -98,7 +42,7 @@
   <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/03/takeaways-from-hersheys-acquisition-of-protein-bar-maker-built-for-28b/</id>
     <title>Hershey’s $2.8B acquisition of Built highlights CPG race to buy growth</title>
-    <updated>2026-12-07T10:06:13.984256+00:00</updated>
+    <updated>2026-12-07T23:55:16.377072+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/03/takeaways-from-hersheys-acquisition-of-protein-bar-maker-built-for-28b/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>Hershey’s $2.8 billion acquisition of Built Brands expands its protein snack portfolio as food companies pursue fast-growing brands and functional snacking.</summary>
     <published>2026-12-03T22:47:34+00:00</published>
@@ -106,7 +50,7 @@
   <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/04/policy-picks-nz-dairy-fermentation-and-us-midterms/</id>
     <title>Policy Picks: NZ dairy, fermentation and US midterms</title>
-    <updated>2026-12-07T10:06:13.984168+00:00</updated>
+    <updated>2026-12-07T23:55:16.377025+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/04/policy-picks-nz-dairy-fermentation-and-us-midterms/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>NZ dairy, fermentation and US midterms feature in this edition of Policy Picks</summary>
     <published>2026-12-04T06:34:29+00:00</published>
@@ -114,7 +58,7 @@
   <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/04/emergency-stockpiling-what-fb-must-know/</id>
     <title>The stockpiling shift: What it means for F&amp;B</title>
-    <updated>2026-12-07T10:06:13.984080+00:00</updated>
+    <updated>2026-12-07T23:55:16.376976+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/04/emergency-stockpiling-what-fb-must-know/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>Governments are encouraging emergency stockpiling, creating lasting demand shifts that food and drink manufacturers must track, forecast and plan for over the long term</summary>
     <published>2026-12-04T11:39:43+00:00</published>
@@ -122,7 +66,7 @@
   <entry>
     <id>https://www.foodmanufacture.co.uk/Article/2026/12/04/jbs-has-invested-150m-into-a-new-meat-venture-in-oman/</id>
     <title>JBS launches Oman meat venture in $150M deal</title>
-    <updated>2026-12-07T10:06:13.983992+00:00</updated>
+    <updated>2026-12-07T23:55:16.376929+00:00</updated>
     <link href="https://www.foodmanufacture.co.uk/Article/2026/12/04/jbs-has-invested-150m-into-a-new-meat-venture-in-oman/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>JBS launches Oman meat venture in $150M deal</summary>
     <published>2026-12-04T12:06:56+00:00</published>
@@ -130,7 +74,7 @@
   <entry>
     <id>https://www.beveragedaily.com/Article/2026/12/04/whats-next-for-guinness-inside-diageos-project-comet/</id>
     <title>What’s next for Guinness? Inside Diageo’s Project Comet</title>
-    <updated>2026-12-07T10:06:13.983905+00:00</updated>
+    <updated>2026-12-07T23:55:16.376883+00:00</updated>
     <link href="https://www.beveragedaily.com/Article/2026/12/04/whats-next-for-guinness-inside-diageos-project-comet/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>Diageo CEO Dave Lewis has teased a new Guinness launch, codenamed Project Comet. What could the innovation mean for the stout brand?</summary>
     <published>2026-12-04T12:24:08+00:00</published>
@@ -138,7 +82,7 @@
   <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/04/us-school-meal-changes-put-food-makers-on-notice/</id>
     <title>US school meal overhaul could spark race to reformulate</title>
-    <updated>2026-12-07T10:06:13.983816+00:00</updated>
+    <updated>2026-12-07T23:55:16.376836+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/04/us-school-meal-changes-put-food-makers-on-notice/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>USDA’s proposed school meal standards could spur food reformulation as manufacturers face new protein, whole-grain, sugar and ingredient requirements.</summary>
     <published>2026-12-04T13:31:53+00:00</published>
@@ -146,7 +90,7 @@
   <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/04/kroger-q3-2026-eps-guidance-up-identical-sales-flat/</id>
     <title>Kroger raises earnings forecast as store sales growth slows</title>
-    <updated>2026-12-07T10:06:13.983723+00:00</updated>
+    <updated>2026-12-07T23:55:16.376789+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/04/kroger-q3-2026-eps-guidance-up-identical-sales-flat/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>Kroger says private label is outpacing national brands, with Smart Way up 20% and Private Selection up 17%, as the grocer lifts its EPS forecast.</summary>
     <published>2026-12-04T14:31:59+00:00</published>
@@ -154,7 +98,7 @@
   <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/04/biggest-procurement-challenges-for-food-in-2027/</id>
     <title>What will be the biggest procurement challenges for food in 2027?</title>
-    <updated>2026-12-07T10:06:13.983614+00:00</updated>
+    <updated>2026-12-07T23:55:16.376742+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/04/biggest-procurement-challenges-for-food-in-2027/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>Climate volatility, AI, cyber security, geopolitical shocks - 2027 is likely to pose many challenges for food and beverage when it comes to procurement. What are the biggest that the sector faces, and what must it do to meet them?</summary>
     <published>2026-12-04T16:26:24+00:00</published>
@@ -162,9 +106,65 @@
   <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/07/unilever-indonesia-exits-food-business-in-us111bn-mccormick-sale/</id>
     <title>Unilever Indonesia exits food business in US$1.11bn McCormick sale</title>
-    <updated>2026-12-07T10:06:13.983445+00:00</updated>
+    <updated>2026-12-07T23:55:16.376695+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/07/unilever-indonesia-exits-food-business-in-us111bn-mccormick-sale/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>Unilever is selling its Indonesia food business to McCormick</summary>
     <published>2026-12-07T07:39:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodmanufacture.co.uk/Article/2026/12/07/premier-foods-acquires-australian-firm-in-84m-deal/</id>
+    <title>Premier Foods snaps up Australian firm for £84M</title>
+    <updated>2026-12-07T23:55:16.376647+00:00</updated>
+    <link href="https://www.foodmanufacture.co.uk/Article/2026/12/07/premier-foods-acquires-australian-firm-in-84m-deal/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>Premier Foods snaps up Australian firm for £84M</summary>
+    <published>2026-12-07T12:06:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/07/3-consumer-trends-shaping-food-and-beverage-in-2027/</id>
+    <title>3 trends Mintel predicts will reshape food and beverage in 2027</title>
+    <updated>2026-12-07T23:55:16.376597+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/07/3-consumer-trends-shaping-food-and-beverage-in-2027/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>In this episode of FoodNavigator-USA's Soup-To-Nuts podcast, Mintel reveals three consumer trends shaping food and beverage in 2027, from rebuilding brand trust to personalized nutrition and outcome-driven shopping.</summary>
+    <published>2026-12-07T13:51:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/07/hormel-retail-revamp-more-marketing-lower-2027-outlook/</id>
+    <title>Hormel bets on marketing to fix struggling retail</title>
+    <updated>2026-12-07T23:55:16.376547+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/07/hormel-retail-revamp-more-marketing-lower-2027-outlook/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>Hormel guided fiscal 2027 adjusted EPS to $1.32-$1.42 and plans a big marketing push for Planters, Jennie-O, Applegate and Columbus after a weak Retail Q4.</summary>
+    <published>2026-12-07T14:04:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/07/what-do-peptides-multisensory-treats-and-ai-slop-have-in-common/</id>
+    <title>What do peptides, multisensory treats and AI slop have in common?</title>
+    <updated>2026-12-07T23:55:16.376494+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/07/what-do-peptides-multisensory-treats-and-ai-slop-have-in-common/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>Brands are winning at the intersection of personalized wellness, indulgence and authenticity, according to Spate's 2026 Culture Trends report.</summary>
+    <published>2026-12-07T14:05:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/07/why-fibre-still-trails-protein-in-popularity/</id>
+    <title>Fibre can only rival protein by fixing its image</title>
+    <updated>2026-12-07T23:55:16.376440+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/07/why-fibre-still-trails-protein-in-popularity/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>Protein has become a powerful food and drink claim, but fibre still struggles to win shoppers over. Why brands need to rethink fibre’s image to close the UK’s fibre gap</summary>
+    <published>2026-12-07T15:39:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/07/fish-migration-caused-by-warming-oceans/</id>
+    <title>How warming oceans are changing the fishing landscape</title>
+    <updated>2026-12-07T23:55:16.376382+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/07/fish-migration-caused-by-warming-oceans/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>Climate change is warming the oceans. This is causing fish to migrate northwards, changing the regions in which they are available. Some research suggests warmer temperatures may even lead fish to evolve differently.</summary>
+    <published>2026-12-07T15:58:10+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/07/biscoff-inside-the-brands-success/</id>
+    <title>The rise and rise of Biscoff everything: How a brand becomes a flavour</title>
+    <updated>2026-12-07T23:55:16.376316+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/07/biscoff-inside-the-brands-success/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>Lotus Biscoff has been around for a long time. But in the past decade, it has seen a dramatic expansion into a wide range of formats, from doughnuts and spreads to chocolate and ice-cream. How did a brand become a flavour?</summary>
+    <published>2026-12-07T17:29:45+00:00</published>
   </entry>
 </feed>

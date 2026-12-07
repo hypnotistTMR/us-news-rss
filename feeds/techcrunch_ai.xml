@@ -2,71 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:techcrunch_ai</id>
   <title>TechCrunch - AI</title>
-  <updated>2026-12-07T10:06:12.787251+00:00</updated>
+  <updated>2026-12-07T23:55:13.734712+00:00</updated>
   <link href="file:///feeds/techcrunch_ai.xml" rel="self"/>
   <link href="https://techcrunch.com/category/artificial-intelligence/feed/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: tech / Mode: rss</subtitle>
   <entry>
-    <id>https://techcrunch.com/?p=3194880</id>
-    <title>Huang explains why Nvidia banned Megaspeed in June 2025</title>
-    <updated>2026-12-07T10:06:12.789184+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"/>
-    <summary>Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.</summary>
-    <published>2026-12-03T16:40:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3194874</id>
-    <title>‘The board did not ask me to leave,’ Jensen Huang says</title>
-    <updated>2026-12-07T10:06:12.789098+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"/>
-    <summary>Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.</summary>
-    <published>2026-12-03T17:36:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3194858</id>
-    <title>Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling</title>
-    <updated>2026-12-07T10:06:12.789011+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"/>
-    <summary>Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.</summary>
-    <published>2026-12-03T19:52:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3194410</id>
-    <title>The most important indicator in AI hasn’t turned red yet</title>
-    <updated>2026-12-07T10:06:12.788924+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"/>
-    <summary>Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.</summary>
-    <published>2026-12-03T19:59:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3194990</id>
-    <title>Vibe-coding startups look to advertising for growth, but spam risks loom</title>
-    <updated>2026-12-07T10:06:12.788838+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"/>
-    <summary>Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.</summary>
-    <published>2026-12-03T22:22:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3195185</id>
-    <title>Jensen Huang lied to Congress and should be prosecuted, Warren says</title>
-    <updated>2026-12-07T10:06:12.788752+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"/>
-    <summary>The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.</summary>
-    <published>2026-12-04T00:14:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3195196</id>
-    <title>Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate</title>
-    <updated>2026-12-07T10:06:12.788665+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"/>
-    <summary>Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.</summary>
-    <published>2026-12-04T00:35:52+00:00</published>
-  </entry>
-  <entry>
     <id>https://techcrunch.com/?p=3195095</id>
     <title>The biggest obstacle to runaway AI is paying for compute</title>
-    <updated>2026-12-07T10:06:12.788575+00:00</updated>
+    <updated>2026-12-07T23:55:13.735800+00:00</updated>
     <link href="https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"/>
     <summary>A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.</summary>
     <published>2026-12-04T13:00:00+00:00</published>
@@ -74,7 +18,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3195389</id>
     <title>Jensen Huang’s testimony has made Nvidia’s mess a lot bigger</title>
-    <updated>2026-12-07T10:06:12.788471+00:00</updated>
+    <updated>2026-12-07T23:55:13.735754+00:00</updated>
     <link href="https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"/>
     <summary>Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.</summary>
     <published>2026-12-04T18:52:15+00:00</published>
@@ -82,7 +26,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3195408</id>
     <title>OpenAI is restricting its independent evaluators, Apollo Research exec says</title>
-    <updated>2026-12-07T10:06:12.788385+00:00</updated>
+    <updated>2026-12-07T23:55:13.735707+00:00</updated>
     <link href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"/>
     <summary>OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.</summary>
     <published>2026-12-04T21:02:42+00:00</published>
@@ -90,7 +34,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3195549</id>
     <title>TSMC adds $100B to Arizona factory because everyone is thirsty for chips</title>
-    <updated>2026-12-07T10:06:12.788298+00:00</updated>
+    <updated>2026-12-07T23:55:13.735658+00:00</updated>
     <link href="https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"/>
     <summary>You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.</summary>
     <published>2026-12-04T22:07:35+00:00</published>
@@ -98,7 +42,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3195443</id>
     <title>OpenAI’s annualized revenue reportedly hovers at $50B</title>
-    <updated>2026-12-07T10:06:12.788210+00:00</updated>
+    <updated>2026-12-07T23:55:13.735612+00:00</updated>
     <link href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"/>
     <summary>Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.</summary>
     <published>2026-12-05T00:14:47+00:00</published>
@@ -106,7 +50,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3195652</id>
     <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
-    <updated>2026-12-07T10:06:12.788121+00:00</updated>
+    <updated>2026-12-07T23:55:13.735564+00:00</updated>
     <link href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"/>
     <summary>Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."</summary>
     <published>2026-12-05T01:29:08+00:00</published>
@@ -114,7 +58,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3195721</id>
     <title>Jensen Huang does not recall</title>
-    <updated>2026-12-07T10:06:12.788033+00:00</updated>
+    <updated>2026-12-07T23:55:13.735516+00:00</updated>
     <link href="https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"/>
     <summary>Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.</summary>
     <published>2026-12-05T16:45:11+00:00</published>
@@ -122,7 +66,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3195729</id>
     <title>YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts</title>
-    <updated>2026-12-07T10:06:12.787943+00:00</updated>
+    <updated>2026-12-07T23:55:13.735468+00:00</updated>
     <link href="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"/>
     <summary>YouTube stopped short of removing or fully demonetizing AI-generated music.</summary>
     <published>2026-12-05T18:51:03+00:00</published>
@@ -130,7 +74,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3195735</id>
     <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
-    <updated>2026-12-07T10:06:12.787851+00:00</updated>
+    <updated>2026-12-07T23:55:13.735419+00:00</updated>
     <link href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"/>
     <summary>OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.</summary>
     <published>2026-12-05T20:22:40+00:00</published>
@@ -138,23 +82,23 @@
   <entry>
     <id>https://techcrunch.com/?p=3195745</id>
     <title>Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’</title>
-    <updated>2026-12-07T10:06:12.787759+00:00</updated>
+    <updated>2026-12-07T23:55:13.735372+00:00</updated>
     <link href="https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"/>
-    <summary>Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”</summary>
+    <summary>Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”</summary>
     <published>2026-12-06T16:32:36+00:00</published>
   </entry>
   <entry>
     <id>https://techcrunch.com/?p=3195780</id>
     <title>Attorney General Todd Blanche doesn’t think Nvidia committed any crimes</title>
-    <updated>2026-12-07T10:06:12.787668+00:00</updated>
+    <updated>2026-12-07T23:55:13.735321+00:00</updated>
     <link href="https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"/>
     <summary>The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.</summary>
     <published>2026-12-06T20:29:22+00:00</published>
   </entry>
   <entry>
     <id>https://techcrunch.com/?p=3195784</id>
-    <title>SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing</title>
-    <updated>2026-12-07T10:06:12.787561+00:00</updated>
+    <title>‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing</title>
+    <updated>2026-12-07T23:55:13.735272+00:00</updated>
     <link href="https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"/>
     <summary>This was probably inevitable.</summary>
     <published>2026-12-06T21:03:40+00:00</published>
@@ -162,9 +106,65 @@
   <entry>
     <id>https://techcrunch.com/?p=3195787</id>
     <title>Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</title>
-    <updated>2026-12-07T10:06:12.787421+00:00</updated>
+    <updated>2026-12-07T23:55:13.735200+00:00</updated>
     <link href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"/>
     <summary>Anything is recommending that its app-building customers migrate to rival Replit.</summary>
     <published>2026-12-06T21:42:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3195535</id>
+    <title>QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety</title>
+    <updated>2026-12-07T23:55:13.735152+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"/>
+    <summary>QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.</summary>
+    <published>2026-12-07T13:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3195839</id>
+    <title>Cohere updates its open source transcription model, launches a nano version</title>
+    <updated>2026-12-07T23:55:13.735103+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"/>
+    <summary>Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.</summary>
+    <published>2026-12-07T14:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3195834</id>
+    <title>Tesla, SpaceX call off merger over disagreements on valuation</title>
+    <updated>2026-12-07T23:55:13.735052+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"/>
+    <summary>Tesla said it is also dissolving its special committee that was formed to handle the merger.</summary>
+    <published>2026-12-07T14:09:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3195793</id>
+    <title>OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations</title>
+    <updated>2026-12-07T23:55:13.735003+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"/>
+    <summary>OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.</summary>
+    <published>2026-12-07T15:47:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196015</id>
+    <title>Suno wants to redefine what counts as AI-generated music with new label</title>
+    <updated>2026-12-07T23:55:13.734952+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"/>
+    <summary>The new label doesn't indicate that there was no or minimal use of AI in the creation process.</summary>
+    <published>2026-12-07T20:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196131</id>
+    <title>Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up</title>
+    <updated>2026-12-07T23:55:13.734901+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"/>
+    <summary>DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.</summary>
+    <published>2026-12-07T21:23:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196240</id>
+    <title>Instinct and DoorDash team up for agent-led deliveries</title>
+    <updated>2026-12-07T23:55:13.734839+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"/>
+    <summary>Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.</summary>
+    <published>2026-12-07T23:21:34+00:00</published>
   </entry>
 </feed>
