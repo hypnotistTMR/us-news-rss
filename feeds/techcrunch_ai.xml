@@ -2,127 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:techcrunch_ai</id>
   <title>TechCrunch - AI</title>
-  <updated>2026-12-08T09:08:05.054329+00:00</updated>
+  <updated>2026-12-08T21:29:04.904347+00:00</updated>
   <link href="file:///feeds/techcrunch_ai.xml" rel="self"/>
   <link href="https://techcrunch.com/category/artificial-intelligence/feed/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: tech / Mode: rss</subtitle>
   <entry>
-    <id>https://techcrunch.com/?p=3195095</id>
-    <title>The biggest obstacle to runaway AI is paying for compute</title>
-    <updated>2026-12-08T09:08:05.055513+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"/>
-    <summary>A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.</summary>
-    <published>2026-12-04T13:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3195389</id>
-    <title>Jensen Huang’s testimony has made Nvidia’s mess a lot bigger</title>
-    <updated>2026-12-08T09:08:05.055452+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"/>
-    <summary>Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.</summary>
-    <published>2026-12-04T18:52:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3195408</id>
-    <title>OpenAI is restricting its independent evaluators, Apollo Research exec says</title>
-    <updated>2026-12-08T09:08:05.055399+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"/>
-    <summary>OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.</summary>
-    <published>2026-12-04T21:02:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3195549</id>
-    <title>TSMC adds $100B to Arizona factory because everyone is thirsty for chips</title>
-    <updated>2026-12-08T09:08:05.055346+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"/>
-    <summary>You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.</summary>
-    <published>2026-12-04T22:07:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3195443</id>
-    <title>OpenAI’s annualized revenue reportedly hovers at $50B</title>
-    <updated>2026-12-08T09:08:05.055295+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"/>
-    <summary>Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.</summary>
-    <published>2026-12-05T00:14:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3195652</id>
-    <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
-    <updated>2026-12-08T09:08:05.055241+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"/>
-    <summary>Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."</summary>
-    <published>2026-12-05T01:29:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3195721</id>
-    <title>Jensen Huang does not recall</title>
-    <updated>2026-12-08T09:08:05.055188+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"/>
-    <summary>Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.</summary>
-    <published>2026-12-05T16:45:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3195729</id>
-    <title>YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts</title>
-    <updated>2026-12-08T09:08:05.055137+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"/>
-    <summary>YouTube stopped short of removing or fully demonetizing AI-generated music.</summary>
-    <published>2026-12-05T18:51:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3195735</id>
-    <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
-    <updated>2026-12-08T09:08:05.055084+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"/>
-    <summary>OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.</summary>
-    <published>2026-12-05T20:22:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3195745</id>
-    <title>Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’</title>
-    <updated>2026-12-08T09:08:05.055032+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"/>
-    <summary>Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”</summary>
-    <published>2026-12-06T16:32:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3195780</id>
-    <title>Attorney General Todd Blanche doesn’t think Nvidia committed any crimes</title>
-    <updated>2026-12-08T09:08:05.054977+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"/>
-    <summary>The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.</summary>
-    <published>2026-12-06T20:29:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3195784</id>
-    <title>‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing</title>
-    <updated>2026-12-08T09:08:05.054926+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"/>
-    <summary>This was probably inevitable.</summary>
-    <published>2026-12-06T21:03:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3195787</id>
-    <title>Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</title>
-    <updated>2026-12-08T09:08:05.054873+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"/>
-    <summary>Anything is recommending that its app-building customers migrate to rival Replit.</summary>
-    <published>2026-12-06T21:42:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3195535</id>
-    <title>QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety</title>
-    <updated>2026-12-08T09:08:05.054819+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"/>
-    <summary>QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.</summary>
-    <published>2026-12-07T13:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://techcrunch.com/?p=3195839</id>
     <title>Cohere updates its open source transcription model, launches a nano version</title>
-    <updated>2026-12-08T09:08:05.054767+00:00</updated>
+    <updated>2026-12-08T21:29:04.905530+00:00</updated>
     <link href="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"/>
     <summary>Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.</summary>
     <published>2026-12-07T14:00:00+00:00</published>
@@ -130,7 +18,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3195834</id>
     <title>Tesla, SpaceX call off merger over disagreements on valuation</title>
-    <updated>2026-12-08T09:08:05.054712+00:00</updated>
+    <updated>2026-12-08T21:29:04.905476+00:00</updated>
     <link href="https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"/>
     <summary>Tesla said it is also dissolving its special committee that was formed to handle the merger.</summary>
     <published>2026-12-07T14:09:15+00:00</published>
@@ -138,7 +26,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3195793</id>
     <title>OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations</title>
-    <updated>2026-12-08T09:08:05.054657+00:00</updated>
+    <updated>2026-12-08T21:29:04.905417+00:00</updated>
     <link href="https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"/>
     <summary>OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.</summary>
     <published>2026-12-07T15:47:33+00:00</published>
@@ -146,7 +34,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3196015</id>
     <title>Suno wants to redefine what counts as AI-generated music with new label</title>
-    <updated>2026-12-08T09:08:05.054600+00:00</updated>
+    <updated>2026-12-08T21:29:04.905365+00:00</updated>
     <link href="https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"/>
     <summary>The new label doesn't indicate that there was no or minimal use of AI in the creation process.</summary>
     <published>2026-12-07T20:00:00+00:00</published>
@@ -154,7 +42,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3196131</id>
     <title>Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up</title>
-    <updated>2026-12-08T09:08:05.054535+00:00</updated>
+    <updated>2026-12-08T21:29:04.905316+00:00</updated>
     <link href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"/>
     <summary>DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.</summary>
     <published>2026-12-07T21:23:35+00:00</published>
@@ -162,9 +50,121 @@
   <entry>
     <id>https://techcrunch.com/?p=3196240</id>
     <title>Instinct and DoorDash team up for agent-led deliveries</title>
-    <updated>2026-12-08T09:08:05.054441+00:00</updated>
+    <updated>2026-12-08T21:29:04.905267+00:00</updated>
     <link href="https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"/>
     <summary>Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.</summary>
     <published>2026-12-07T23:21:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3195971</id>
+    <title>Inco AI wants to speed up AI inference using, you guessed it, AI agents</title>
+    <updated>2026-12-08T21:29:04.905218+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"/>
+    <summary>Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.</summary>
+    <published>2026-12-08T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196135</id>
+    <title>Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million</title>
+    <updated>2026-12-08T21:29:04.905169+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"/>
+    <summary>Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.</summary>
+    <published>2026-12-08T14:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196352</id>
+    <title>The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work</title>
+    <updated>2026-12-08T21:29:04.905118+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"/>
+    <summary>The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.</summary>
+    <published>2026-12-08T15:01:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196374</id>
+    <title>Roblox brings its AI game creation tool Build to the US</title>
+    <updated>2026-12-08T21:29:04.905068+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"/>
+    <summary>Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.</summary>
+    <published>2026-12-08T15:41:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196399</id>
+    <title>Nvidia keeps finding out about chip diversion from journalists</title>
+    <updated>2026-12-08T21:29:04.905013+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"/>
+    <summary>Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025</summary>
+    <published>2026-12-08T15:47:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196300</id>
+    <title>Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity</title>
+    <updated>2026-12-08T21:29:04.904939+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"/>
+    <summary>Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them</summary>
+    <published>2026-12-08T16:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196361</id>
+    <title>Nori launches an AI agent to help families manage their everyday lives</title>
+    <updated>2026-12-08T21:29:04.904890+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"/>
+    <summary>SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.</summary>
+    <published>2026-12-08T16:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196306</id>
+    <title>Google’s Nano Banana 3 adds layers to take on pro image editing</title>
+    <updated>2026-12-08T21:29:04.904840+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"/>
+    <summary>The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.</summary>
+    <published>2026-12-08T17:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196454</id>
+    <title>US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed</title>
+    <updated>2026-12-08T21:29:04.904790+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"/>
+    <summary>The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.</summary>
+    <published>2026-12-08T17:00:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3195843</id>
+    <title>Canva launches Cora, a new AI assistant, after layoffs and slowing growth</title>
+    <updated>2026-12-08T21:29:04.904735+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"/>
+    <summary>Canva is hoping to attract more users with its Cora assistant after growth slowdown</summary>
+    <published>2026-12-08T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196455</id>
+    <title>Quiver debuts a newsreader that uses AI to organize articles by topic</title>
+    <updated>2026-12-08T21:29:04.904681+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"/>
+    <summary>Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.</summary>
+    <published>2026-12-08T18:04:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196540</id>
+    <title>Anthropic bans use of Claude to research vulnerabilities in widely used encryption</title>
+    <updated>2026-12-08T21:29:04.904627+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"/>
+    <summary>Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.</summary>
+    <published>2026-12-08T19:45:07+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196485</id>
+    <title>Interesting fact: Nvidia took Enron’s place on the S&amp;P 500</title>
+    <updated>2026-12-08T21:29:04.904568+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/"/>
+    <summary>For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.</summary>
+    <published>2026-12-08T20:08:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196604</id>
+    <title>Concept raises $18M to teach AI agents how to be good coworkers</title>
+    <updated>2026-12-08T21:29:04.904481+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"/>
+    <summary>“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”</summary>
+    <published>2026-12-08T20:32:13+00:00</published>
   </entry>
 </feed>
