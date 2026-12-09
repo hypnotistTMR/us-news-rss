@@ -2,143 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:techcrunch</id>
   <title>TechCrunch - All</title>
-  <updated>2026-12-09T06:00:29.377703+00:00</updated>
+  <updated>2026-12-09T20:20:41.569714+00:00</updated>
   <link href="file:///feeds/techcrunch.xml" rel="self"/>
   <link href="https://techcrunch.com/feed/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: tech / Mode: rss</subtitle>
   <entry>
-    <id>https://techcrunch.com/?p=3196372</id>
-    <title>TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices</title>
-    <updated>2026-12-09T06:00:29.378905+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/"/>
-    <summary>The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions.</summary>
-    <published>2026-12-08T14:56:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3196352</id>
-    <title>The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work</title>
-    <updated>2026-12-09T06:00:29.378839+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"/>
-    <summary>The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.</summary>
-    <published>2026-12-08T15:01:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3196374</id>
-    <title>Roblox brings its AI game-creation tool Build to the US</title>
-    <updated>2026-12-09T06:00:29.378788+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"/>
-    <summary>Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.</summary>
-    <published>2026-12-08T15:41:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3196399</id>
-    <title>Nvidia keeps finding out about chip diversion from journalists</title>
-    <updated>2026-12-09T06:00:29.378737+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"/>
-    <summary>Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025</summary>
-    <published>2026-12-08T15:47:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3196361</id>
-    <title>Nori launches an AI agent to help families manage their everyday lives</title>
-    <updated>2026-12-09T06:00:29.378687+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"/>
-    <summary>SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.</summary>
-    <published>2026-12-08T16:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3196300</id>
-    <title>Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity</title>
-    <updated>2026-12-09T06:00:29.378637+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"/>
-    <summary>Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them</summary>
-    <published>2026-12-08T16:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3196006</id>
-    <title>A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem</title>
-    <updated>2026-12-09T06:00:29.378588+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/"/>
-    <summary>Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.</summary>
-    <published>2026-12-08T16:41:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3196306</id>
-    <title>Google’s Nano Banana 3 adds layers to take on pro image editing</title>
-    <updated>2026-12-09T06:00:29.378539+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"/>
-    <summary>The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.</summary>
-    <published>2026-12-08T17:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3196454</id>
-    <title>US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed</title>
-    <updated>2026-12-09T06:00:29.378488+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"/>
-    <summary>The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.</summary>
-    <published>2026-12-08T17:00:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3196227</id>
-    <title>Uber backs Brazil’s newest unicorn Mottu in $125M deal</title>
-    <updated>2026-12-09T06:00:29.378439+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/"/>
-    <summary>The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.</summary>
-    <published>2026-12-08T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3195843</id>
-    <title>Canva launches Cora, a new AI assistant, after layoffs and slowing growth</title>
-    <updated>2026-12-09T06:00:29.378389+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"/>
-    <summary>Canva is hoping to attract more users with its Cora assistant after growth slowdown</summary>
-    <published>2026-12-08T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3196455</id>
-    <title>Quiver debuts a newsreader that uses AI to organize articles by topic</title>
-    <updated>2026-12-09T06:00:29.378338+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"/>
-    <summary>Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.</summary>
-    <published>2026-12-08T18:04:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3196540</id>
-    <title>Anthropic bans use of Claude to research vulnerabilities in widely used encryption</title>
-    <updated>2026-12-09T06:00:29.378287+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"/>
-    <summary>Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.</summary>
-    <published>2026-12-08T19:45:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3196485</id>
-    <title>Interesting fact: Nvidia took Enron’s place on the S&amp;P 500</title>
-    <updated>2026-12-09T06:00:29.378229+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/"/>
-    <summary>For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.</summary>
-    <published>2026-12-08T20:08:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3196604</id>
-    <title>Concept raises $18M to teach AI agents how to be good coworkers</title>
-    <updated>2026-12-09T06:00:29.378174+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"/>
-    <summary>“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”</summary>
-    <published>2026-12-08T20:32:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3196625</id>
-    <title>Making sense of Silicon Valley’s fears of broken web encryption</title>
-    <updated>2026-12-09T06:00:29.378117+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/"/>
-    <summary>Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.</summary>
-    <published>2026-12-08T21:20:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://techcrunch.com/?p=3196571</id>
     <title>Vevo is shutting down in 2027</title>
-    <updated>2026-12-09T06:00:29.378062+00:00</updated>
+    <updated>2026-12-09T20:20:41.570948+00:00</updated>
     <link href="https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/"/>
     <summary>Artists’ music videos will continue to be accessible through their official YouTube channels.</summary>
     <published>2026-12-08T21:26:35+00:00</published>
@@ -146,15 +18,15 @@
   <entry>
     <id>https://techcrunch.com/?p=3196630</id>
     <title>Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round</title>
-    <updated>2026-12-09T06:00:29.378006+00:00</updated>
+    <updated>2026-12-09T20:20:41.570897+00:00</updated>
     <link href="https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"/>
     <summary>Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.</summary>
     <published>2026-12-08T22:54:27+00:00</published>
   </entry>
   <entry>
     <id>https://techcrunch.com/?p=3196616</id>
-    <title>Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers</title>
-    <updated>2026-12-09T06:00:29.377936+00:00</updated>
+    <title>Microsoft calls for AI laws, warning that agents are slipping out of human control</title>
+    <updated>2026-12-09T20:20:41.570847+00:00</updated>
     <link href="https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"/>
     <summary>Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.</summary>
     <published>2026-12-08T23:06:51+00:00</published>
@@ -162,9 +34,137 @@
   <entry>
     <id>https://techcrunch.com/?p=3196011</id>
     <title>Elon Musk’s Tesla-SpaceX mega-merger was never going to add up</title>
-    <updated>2026-12-09T06:00:29.377833+00:00</updated>
+    <updated>2026-12-09T20:20:41.570797+00:00</updated>
     <link href="https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"/>
     <summary>A whole list of reasons killed the merger. Even so, these companies will continue to get closer.</summary>
     <published>2026-12-08T23:54:44+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196669</id>
+    <title>Fusion startup Realta clears a key heat threshold on the road to a power plant</title>
+    <updated>2026-12-09T20:20:41.570746+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/"/>
+    <summary>Heat is everything in fusion power, and Realta Fusion recently hit a milestone that will make hotter temperatures easier to attain.</summary>
+    <published>2026-12-09T10:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196547</id>
+    <title>Reflection Robotics’ new model aims to one-shot electronics manufacturing</title>
+    <updated>2026-12-09T20:20:41.570697+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"/>
+    <summary>It&amp;#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. &amp;#8220;We told him stay stealth [&amp;#8230;]</summary>
+    <published>2026-12-09T12:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196926</id>
+    <title>Spotify lays off 400 people as part of broad restructuring exercise</title>
+    <updated>2026-12-09T20:20:41.570647+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/"/>
+    <summary>Spotify is proposing structural changes that may impact 250 roles next year</summary>
+    <published>2026-12-09T12:15:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196907</id>
+    <title>Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber</title>
+    <updated>2026-12-09T20:20:41.570597+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/"/>
+    <summary>Rivian will begin rolling out what it hopes will be a compelling alternative to Tesla’s Full Self-Driving software — an automated driving feature that allows drivers to keep their hands off the wheel as their vehicle navigates city streets and highways.</summary>
+    <published>2026-12-09T14:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196396</id>
+    <title>This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too</title>
+    <updated>2026-12-09T20:20:41.570547+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"/>
+    <summary>Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.</summary>
+    <published>2026-12-09T14:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196813</id>
+    <title>Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work</title>
+    <updated>2026-12-09T20:20:41.570496+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"/>
+    <summary>Google has launched its own breed of cute little AI helpers.</summary>
+    <published>2026-12-09T14:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3197099</id>
+    <title>AgentPhone raises $4.5M to give AI agents their own phone numbers</title>
+    <updated>2026-12-09T20:20:41.570443+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"/>
+    <summary>The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.</summary>
+    <published>2026-12-09T15:25:26+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196668</id>
+    <title>Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot</title>
+    <updated>2026-12-09T20:20:41.570391+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/"/>
+    <summary>Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.</summary>
+    <published>2026-12-09T16:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196296</id>
+    <title>Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals</title>
+    <updated>2026-12-09T20:20:41.570338+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/"/>
+    <summary>Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games made in minutes can keep people playing as Roblox and Google move in on the same idea.</summary>
+    <published>2026-12-09T16:33:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3197092</id>
+    <title>Karta raises $50M Series B to help rich foreigners use American credit cards</title>
+    <updated>2026-12-09T20:20:41.570281+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/"/>
+    <summary>The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.</summary>
+    <published>2026-12-09T16:44:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3196405</id>
+    <title>Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses</title>
+    <updated>2026-12-09T20:20:41.570206+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"/>
+    <summary>Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.</summary>
+    <published>2026-12-09T17:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3197210</id>
+    <title>ChatGPT is once again Apple’s most downloaded free iPhone app in the US</title>
+    <updated>2026-12-09T20:20:41.570148+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"/>
+    <summary>ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.</summary>
+    <published>2026-12-09T17:47:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3197217</id>
+    <title>As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger</title>
+    <updated>2026-12-09T20:20:41.570092+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"/>
+    <summary>The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.</summary>
+    <published>2026-12-09T17:50:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3197251</id>
+    <title>Claude’s new explore page will let you find artifacts created by your colleagues</title>
+    <updated>2026-12-09T20:20:41.570020+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"/>
+    <summary>Anthropic is also releasing a curated page of public artifacts.</summary>
+    <published>2026-12-09T19:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3197257</id>
+    <title>AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months</title>
+    <updated>2026-12-09T20:20:41.569933+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"/>
+    <summary>After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is "to organize all of the world’s information" much like Google's mission in its early days.</summary>
+    <published>2026-12-09T19:11:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3197301</id>
+    <title>AI’s Jevons paradox may be losing steam</title>
+    <updated>2026-12-09T20:20:41.569843+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"/>
+    <summary>New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.</summary>
+    <published>2026-12-09T20:04:30+00:00</published>
   </entry>
 </feed>
