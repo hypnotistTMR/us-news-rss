@@ -2,23 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:cisa_alerts</id>
   <title>CISA - KEV Alerts</title>
-  <updated>2026-12-09T20:20:41.765492+00:00</updated>
+  <updated>2026-12-10T08:56:41.106522+00:00</updated>
   <link href="file:///feeds/cisa_alerts.xml" rel="self"/>
   <link href="https://www.cisa.gov/cybersecurity-advisories/alerts.xml" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: tech / Mode: rss</subtitle>
   <entry>
-    <id>/node/25643</id>
-    <title>CISA Urges Patching Critical Vulnerability in BeyondTrust Remote Support</title>
-    <updated>2026-12-09T20:20:41.767074+00:00</updated>
-    <link href="https://www.cisa.gov/news-events/alerts/2026/10/16/cisa-urges-patching-critical-vulnerability-beyondtrust-remote-support"/>
-    <summary>CISA is aware of critical authentication bypass vulnerability CVE-2026-102764, affecting BeyondTrust Remote Support (formerly Bomgar) versions 26.2.3 and earlier. Patches are available for supported versions (24.3.1 and later); organizations using older versions must upgrade first. Cyber threat actors are actively exploiting the vulnerability to gain initial access, then establishing persistence, escalating privileges, and moving laterally. CISA added CVE-2026-102764 to its Known Exploited Vulne</summary>
-    <published>2026-10-16T12:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>/node/25642</id>
     <title>CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
-    <updated>2026-12-09T20:20:41.767021+00:00</updated>
+    <updated>2026-12-10T08:56:41.109324+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/10/16/cisa-adds-two-known-exploited-vulnerabilities-catalog"/>
     <summary>CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -32,7 +24,7 @@ Binding Operational Directive (BOD) 26-04: Prior</summary>
   <entry>
     <id>/node/25663</id>
     <title>CISA Adds Six Known Exploited Vulnerabilities to Catalog</title>
-    <updated>2026-12-09T20:20:41.766974+00:00</updated>
+    <updated>2026-12-10T08:56:41.109235+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/10/20/cisa-adds-six-known-exploited-vulnerabilities-catalog"/>
     <summary>CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -46,7 +38,7 @@ CVE-2026-96656 Plex Media Server External Control of File Name or Path Vulnerabi
   <entry>
     <id>/node/25669</id>
     <title>Critical Vulnerabilities in PHP Require Immediate Patching</title>
-    <updated>2026-12-09T20:20:41.766926+00:00</updated>
+    <updated>2026-12-10T08:56:41.109121+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/10/21/critical-vulnerabilities-php-require-immediate-patching"/>
     <summary>Update October 26, 2026:&amp;nbsp;
 CISA has updated this Alert to reflect the addition of CVE-2026-109618 and CVE-2026-109619 to its Known Exploited Vulnerabilities (KEV) Catalog on Oct. 26, 2026.&amp;nbsp;&amp;nbsp;
@@ -57,22 +49,9 @@ CISA strongly urges organizations to immediately p</summary>
     <published>2026-10-21T12:00:00+00:00</published>
   </entry>
   <entry>
-    <id>/node/25710</id>
-    <title>CISA Adds One Known Exploited Vulnerability to Catalog</title>
-    <updated>2026-12-09T20:20:41.766879+00:00</updated>
-    <link href="https://www.cisa.gov/news-events/alerts/2026/10/23/cisa-adds-one-known-exploited-vulnerability-catalog-0"/>
-    <summary>CISA has added one new vulnerability to its&amp;nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
-
-CVE-2026-110447 Collabora Online – Built-in CODE Server OS Command Injection Vulnerability&amp;nbsp;
-
-This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.
-Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management re</summary>
-    <published>2026-10-23T12:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>/node/25707</id>
     <title>CISA Adds One Known Exploited Vulnerability to Catalog</title>
-    <updated>2026-12-09T20:20:41.766832+00:00</updated>
+    <updated>2026-12-10T08:56:41.109038+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/10/23/cisa-adds-one-known-exploited-vulnerability-catalog"/>
     <summary>CISA has added one new vulnerability to its&amp;nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -83,9 +62,22 @@ Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based o
     <published>2026-10-23T12:00:00+00:00</published>
   </entry>
   <entry>
+    <id>/node/25710</id>
+    <title>CISA Adds One Known Exploited Vulnerability to Catalog</title>
+    <updated>2026-12-10T08:56:41.108957+00:00</updated>
+    <link href="https://www.cisa.gov/news-events/alerts/2026/10/23/cisa-adds-one-known-exploited-vulnerability-catalog-0"/>
+    <summary>CISA has added one new vulnerability to its&amp;nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
+
+CVE-2026-110447 Collabora Online – Built-in CODE Server OS Command Injection Vulnerability&amp;nbsp;
+
+This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.
+Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management re</summary>
+    <published>2026-10-23T12:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>/node/25716</id>
     <title>CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
-    <updated>2026-12-09T20:20:41.766780+00:00</updated>
+    <updated>2026-12-10T08:56:41.108875+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/10/26/cisa-adds-two-known-exploited-vulnerabilities-catalog"/>
     <summary>CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog and updated the PHP Alert, Critical Vulnerabilities in PHP Require Immediate Patching: &amp;nbsp;
 
@@ -103,7 +95,7 @@ Binding Operational Directive </summary>
   <entry>
     <id>/node/25724</id>
     <title>CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
-    <updated>2026-12-09T20:20:41.766732+00:00</updated>
+    <updated>2026-12-10T08:56:41.108793+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/10/27/cisa-adds-two-known-exploited-vulnerabilities-catalog"/>
     <summary>CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -117,7 +109,7 @@ Binding Operational Directive (BOD) 26-04: Pr</summary>
   <entry>
     <id>/node/25727</id>
     <title>CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
-    <updated>2026-12-09T20:20:41.766685+00:00</updated>
+    <updated>2026-12-10T08:56:41.108710+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/10/28/cisa-adds-two-known-exploited-vulnerabilities-catalog"/>
     <summary>CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -131,7 +123,7 @@ Binding Operational Directive (BOD) 26-04: Prioritizing Security Up</summary>
   <entry>
     <id>/node/25735</id>
     <title>CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
-    <updated>2026-12-09T20:20:41.766637+00:00</updated>
+    <updated>2026-12-10T08:56:41.108628+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/10/29/cisa-adds-two-known-exploited-vulnerabilities-catalog"/>
     <summary>CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -144,7 +136,7 @@ These types of vulnerabilities are a frequent attack vector for malicious cyber 
   <entry>
     <id>/node/25738</id>
     <title>CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
-    <updated>2026-12-09T20:20:41.766591+00:00</updated>
+    <updated>2026-12-10T08:56:41.108546+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/10/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"/>
     <summary>CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -158,7 +150,7 @@ Binding Operationa</summary>
   <entry>
     <id>/node/25747</id>
     <title>CISA Adds One Known Exploited Vulnerability to Catalog</title>
-    <updated>2026-12-09T20:20:41.766543+00:00</updated>
+    <updated>2026-12-10T08:56:41.108462+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/11/03/cisa-adds-one-known-exploited-vulnerability-catalog"/>
     <summary>CISA has added one new vulnerability to its&amp;nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -171,7 +163,7 @@ Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based o
   <entry>
     <id>/node/25749</id>
     <title>CISA Adds One Known Exploited Vulnerability to Catalog</title>
-    <updated>2026-12-09T20:20:41.766493+00:00</updated>
+    <updated>2026-12-10T08:56:41.108377+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/11/04/cisa-adds-one-known-exploited-vulnerability-catalog"/>
     <summary>CISA has added one new vulnerability to its&amp;nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -184,7 +176,7 @@ Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based o
   <entry>
     <id>/node/25756</id>
     <title>CISA Adds One Known Exploited Vulnerability to Catalog</title>
-    <updated>2026-12-09T20:20:41.766444+00:00</updated>
+    <updated>2026-12-10T08:56:41.108286+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/11/06/cisa-adds-one-known-exploited-vulnerability-catalog"/>
     <summary>CISA has added one new vulnerability to its&amp;nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -197,7 +189,7 @@ Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based o
   <entry>
     <id>/node/25769</id>
     <title>CISA Adds Four Known Exploited Vulnerabilities to Catalog</title>
-    <updated>2026-12-09T20:20:41.766396+00:00</updated>
+    <updated>2026-12-10T08:56:41.108142+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/11/09/cisa-adds-four-known-exploited-vulnerabilities-catalog"/>
     <summary>CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.&amp;nbsp;
 
@@ -212,7 +204,7 @@ These types of vulnerabilities are a frequent</summary>
   <entry>
     <id>/node/25787</id>
     <title>CISA Adds Six Known Exploited Vulnerabilities to Catalog</title>
-    <updated>2026-12-09T20:20:41.766346+00:00</updated>
+    <updated>2026-12-10T08:56:41.108060+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/11/10/cisa-adds-six-known-exploited-vulnerabilities-catalog"/>
     <summary>CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -225,7 +217,7 @@ CVE-2026-116606 Barracuda Network</summary>
   <entry>
     <id>/node/25796</id>
     <title>CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
-    <updated>2026-12-09T20:20:41.766294+00:00</updated>
+    <updated>2026-12-10T08:56:41.107978+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/11/13/cisa-adds-two-known-exploited-vulnerabilities-catalog"/>
     <summary>CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -249,7 +241,7 @@ Binding Operational</summary>
   <entry>
     <id>/node/25817</id>
     <title>Critical Java Vulnerability Requires Immediate Patching</title>
-    <updated>2026-12-09T20:20:41.766221+00:00</updated>
+    <updated>2026-12-10T08:56:41.107894+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching"/>
     <summary>Purpose
 CISA strongly urges organizations to immediately patch the recently disclosed Oracle Java vulnerability CVE-2026-114938. This critical memory-corruption vulnerability, known as “Java4Shell,” affects the Base64 decoder of the x86-64 HotSpot Java Virtual Machine (JVM), which is part of the Java Development Kit (JDK). Specially crafted Base64 input could crash the JVM and allow for unauthenticated remote code execution.
@@ -260,7 +252,7 @@ CISA urges organizations to take the following actions:</summary>
   <entry>
     <id>/node/25816</id>
     <title>CISA Adds One Known Exploited Vulnerability to Catalog</title>
-    <updated>2026-12-09T20:20:41.766173+00:00</updated>
+    <updated>2026-12-10T08:56:41.107811+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog"/>
     <summary>CISA has added one new vulnerability to its&amp;nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -273,7 +265,7 @@ Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based o
   <entry>
     <id>/node/25824</id>
     <title>CISA Adds Four Known Exploited Vulnerabilities to Catalog</title>
-    <updated>2026-12-09T20:20:41.766123+00:00</updated>
+    <updated>2026-12-10T08:56:41.107728+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog"/>
     <summary>CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.&amp;nbsp;
 
@@ -288,7 +280,7 @@ These type</summary>
   <entry>
     <id>/node/25833</id>
     <title>CISA Adds Four Known Exploited Vulnerabilities to Catalog</title>
-    <updated>2026-12-09T20:20:41.766073+00:00</updated>
+    <updated>2026-12-10T08:56:41.107641+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog"/>
     <summary>CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -301,7 +293,7 @@ CVE-2026-129448 Apache Roller Deserialization of Untrusted Data Vulnera</summary
   <entry>
     <id>/node/25838</id>
     <title>CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
-    <updated>2026-12-09T20:20:41.766023+00:00</updated>
+    <updated>2026-12-10T08:56:41.107556+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog"/>
     <summary>CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -323,7 +315,7 @@ Binding Operational Directive (BOD) 26-</summary>
   <entry>
     <id>/node/25848</id>
     <title>CISA Adds Three Known Exploited Vulnerabilities to Catalog</title>
-    <updated>2026-12-09T20:20:41.765972+00:00</updated>
+    <updated>2026-12-10T08:56:41.107473+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog"/>
     <summary>CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -351,7 +343,7 @@ These types of vulnerabilities are a frequent attack vector for malicious cyber 
   <entry>
     <id>/node/25859</id>
     <title>CISA Adds 10 Known Exploited Vulnerabilities to Catalog</title>
-    <updated>2026-12-09T20:20:41.765923+00:00</updated>
+    <updated>2026-12-10T08:56:41.107389+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"/>
     <summary>CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -364,7 +356,7 @@ CVE-2026-103406 Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor
   <entry>
     <id>/node/25863</id>
     <title>CISA Adds Three Known Exploited Vulnerabilities to Catalog</title>
-    <updated>2026-12-09T20:20:41.765873+00:00</updated>
+    <updated>2026-12-10T08:56:41.107304+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"/>
     <summary>CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -385,7 +377,7 @@ These types of vulnerabilities are a frequent attack vector for malicious cyber 
   <entry>
     <id>/node/25866</id>
     <title>CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
-    <updated>2026-12-09T20:20:41.765820+00:00</updated>
+    <updated>2026-12-10T08:56:41.107207+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"/>
     <summary>CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -401,7 +393,7 @@ Binding Operational Directive</summary>
   <entry>
     <id>/node/25839</id>
     <title>Defending Against Malicious Use of Agentic Offensive Frameworks</title>
-    <updated>2026-12-09T20:20:41.765769+00:00</updated>
+    <updated>2026-12-10T08:56:41.107091+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"/>
     <summary>Update December 8, 2026:
 CISA has updated this Alert to add additional resources on this activity.&amp;nbsp;
@@ -412,7 +404,7 @@ CISA has observed cyber threat actors using agentic offensive frameworks (AOFs),
   <entry>
     <id>/node/25878</id>
     <title>CISA Adds One Known Exploited Vulnerability to Catalog</title>
-    <updated>2026-12-09T20:20:41.765718+00:00</updated>
+    <updated>2026-12-10T08:56:41.107004+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"/>
     <summary>CISA has added one new vulnerability to its&amp;nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -425,7 +417,7 @@ Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based o
   <entry>
     <id>/node/25885</id>
     <title>CISA Adds Three Known Exploited Vulnerabilities to Catalog</title>
-    <updated>2026-12-09T20:20:41.765662+00:00</updated>
+    <updated>2026-12-10T08:56:41.106918+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"/>
     <summary>CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -452,7 +444,7 @@ These types of vulnerabilities are a frequent attack vector for malici</summary>
   <entry>
     <id>/node/25887</id>
     <title>CISA Adds One Known Exploited Vulnerability to Catalog</title>
-    <updated>2026-12-09T20:20:41.765591+00:00</updated>
+    <updated>2026-12-10T08:56:41.106824+00:00</updated>
     <link href="https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"/>
     <summary>CISA has added one new vulnerability to its&amp;nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -461,5 +453,18 @@ CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input Durin
 This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.
 Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Ri</summary>
     <published>2026-12-07T12:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>/node/25906</id>
+    <title>CISA Adds Six Known Exploited Vulnerabilities to Catalog</title>
+    <updated>2026-12-10T08:56:41.106691+00:00</updated>
+    <link href="https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"/>
+    <summary>CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
+
+CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability
+CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability&amp;nbsp;
+CVE-2026-131530&amp;nbsp;Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability&amp;nbsp;
+CVE-2026-142748 Microsoft .NET Framework Code Injection Vulnerability&amp;nb</summary>
+    <published>2026-12-09T12:00:00+00:00</published>
   </entry>
 </feed>
