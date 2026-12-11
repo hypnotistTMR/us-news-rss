@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:ofac</id>
   <title>Treasury OFAC Recent Actions (scrape, RSS retired 2025-01)</title>
-  <updated>2026-12-11T02:16:31.332882+00:00</updated>
+  <updated>2026-12-11T18:28:36.832080+00:00</updated>
   <link href="file:///feeds/ofac.xml" rel="self"/>
   <link href="https://ofac.treasury.gov/recent-actions" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -10,121 +10,121 @@
   <entry>
     <id>https://ofac.treasury.gov/recent-actions/regulations-and-guidance</id>
     <title>Regulations and Guidance</title>
-    <updated>2026-12-11T02:16:31.332973+00:00</updated>
+    <updated>2026-12-11T18:28:36.832219+00:00</updated>
     <link href="https://ofac.treasury.gov/recent-actions/regulations-and-guidance"/>
     <summary>OFAC Recent Action</summary>
-    <published>2026-12-11T02:16:31.332972+00:00</published>
+    <published>2026-12-11T18:28:36.832217+00:00</published>
   </entry>
   <entry>
     <id>https://ofac.treasury.gov/recent-actions/miscellaneous</id>
     <title>Miscellaneous</title>
-    <updated>2026-12-11T02:16:31.332970+00:00</updated>
+    <updated>2026-12-11T18:28:36.832209+00:00</updated>
     <link href="https://ofac.treasury.gov/recent-actions/miscellaneous"/>
     <summary>OFAC Recent Action</summary>
-    <published>2026-12-11T02:16:31.332969+00:00</published>
+    <published>2026-12-11T18:28:36.832207+00:00</published>
   </entry>
   <entry>
     <id>https://ofac.treasury.gov/recent-actions/general-licenses</id>
     <title>General Licenses</title>
-    <updated>2026-12-11T02:16:31.332966+00:00</updated>
+    <updated>2026-12-11T18:28:36.832198+00:00</updated>
     <link href="https://ofac.treasury.gov/recent-actions/general-licenses"/>
     <summary>OFAC Recent Action</summary>
-    <published>2026-12-11T02:16:31.332966+00:00</published>
+    <published>2026-12-11T18:28:36.832197+00:00</published>
   </entry>
   <entry>
     <id>https://ofac.treasury.gov/recent-actions/enforcement-actions</id>
     <title>Enforcement Actions</title>
-    <updated>2026-12-11T02:16:31.332963+00:00</updated>
+    <updated>2026-12-11T18:28:36.832188+00:00</updated>
     <link href="https://ofac.treasury.gov/recent-actions/enforcement-actions"/>
     <summary>OFAC Recent Action</summary>
-    <published>2026-12-11T02:16:31.332962+00:00</published>
+    <published>2026-12-11T18:28:36.832187+00:00</published>
   </entry>
   <entry>
     <id>https://ofac.treasury.gov/recent-actions/20261113</id>
     <title>Counter Narcotics and Counter Terrorism Designations</title>
-    <updated>2026-12-11T02:16:31.332959+00:00</updated>
+    <updated>2026-12-11T18:28:36.832178+00:00</updated>
     <link href="https://ofac.treasury.gov/recent-actions/20261113"/>
     <summary>OFAC Recent Action</summary>
-    <published>2026-12-11T02:16:31.332958+00:00</published>
+    <published>2026-12-11T18:28:36.832177+00:00</published>
   </entry>
   <entry>
     <id>https://ofac.treasury.gov/recent-actions/20261118</id>
     <title>Counter Terrorism Designations</title>
-    <updated>2026-12-11T02:16:31.332955+00:00</updated>
+    <updated>2026-12-11T18:28:36.832168+00:00</updated>
     <link href="https://ofac.treasury.gov/recent-actions/20261118"/>
     <summary>OFAC Recent Action</summary>
-    <published>2026-12-11T02:16:31.332954+00:00</published>
+    <published>2026-12-11T18:28:36.832166+00:00</published>
   </entry>
   <entry>
     <id>https://ofac.treasury.gov/recent-actions/20261119</id>
     <title>Counter Narcotics Designations; Cyber-related Designations; Issuance of Illicit Drugs General License; Issuance of Amended Russia-related General License and Frequently Asked Questions</title>
-    <updated>2026-12-11T02:16:31.332949+00:00</updated>
+    <updated>2026-12-11T18:28:36.832155+00:00</updated>
     <link href="https://ofac.treasury.gov/recent-actions/20261119"/>
     <summary>OFAC Recent Action</summary>
-    <published>2026-12-11T02:16:31.332948+00:00</published>
+    <published>2026-12-11T18:28:36.832153+00:00</published>
   </entry>
   <entry>
     <id>https://ofac.treasury.gov/recent-actions/20261120</id>
     <title>Iran Designations; Issuance of Cuba Frequently Asked Questions</title>
-    <updated>2026-12-11T02:16:31.332945+00:00</updated>
+    <updated>2026-12-11T18:28:36.832139+00:00</updated>
     <link href="https://ofac.treasury.gov/recent-actions/20261120"/>
     <summary>OFAC Recent Action</summary>
-    <published>2026-12-11T02:16:31.332944+00:00</published>
+    <published>2026-12-11T18:28:36.832138+00:00</published>
   </entry>
   <entry>
     <id>https://ofac.treasury.gov/recent-actions/20261123</id>
     <title>Iran-related Designations</title>
-    <updated>2026-12-11T02:16:31.332941+00:00</updated>
+    <updated>2026-12-11T18:28:36.832134+00:00</updated>
     <link href="https://ofac.treasury.gov/recent-actions/20261123"/>
     <summary>OFAC Recent Action</summary>
-    <published>2026-12-11T02:16:31.332940+00:00</published>
+    <published>2026-12-11T18:28:36.832133+00:00</published>
   </entry>
   <entry>
     <id>https://ofac.treasury.gov/recent-actions/20261202</id>
     <title>Iran-related Designation</title>
-    <updated>2026-12-11T02:16:31.332936+00:00</updated>
+    <updated>2026-12-11T18:28:36.832128+00:00</updated>
     <link href="https://ofac.treasury.gov/recent-actions/20261202"/>
     <summary>OFAC Recent Action</summary>
-    <published>2026-12-11T02:16:31.332935+00:00</published>
+    <published>2026-12-11T18:28:36.832127+00:00</published>
   </entry>
   <entry>
     <id>https://ofac.treasury.gov/recent-actions/20261207</id>
     <title>Designations Updates; Designations Removals</title>
-    <updated>2026-12-11T02:16:31.332932+00:00</updated>
+    <updated>2026-12-11T18:28:36.832122+00:00</updated>
     <link href="https://ofac.treasury.gov/recent-actions/20261207"/>
     <summary>OFAC Recent Action</summary>
-    <published>2026-12-11T02:16:31.332931+00:00</published>
+    <published>2026-12-11T18:28:36.832121+00:00</published>
   </entry>
   <entry>
     <id>https://ofac.treasury.gov/recent-actions/20261208</id>
     <title>Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals</title>
-    <updated>2026-12-11T02:16:31.332927+00:00</updated>
+    <updated>2026-12-11T18:28:36.832115+00:00</updated>
     <link href="https://ofac.treasury.gov/recent-actions/20261208"/>
     <summary>OFAC Recent Action</summary>
-    <published>2026-12-11T02:16:31.332926+00:00</published>
+    <published>2026-12-11T18:28:36.832114+00:00</published>
   </entry>
   <entry>
     <id>https://ofac.treasury.gov/recent-actions/20261209</id>
     <title>Counter Terrorism and Counter Narcotics Designations</title>
-    <updated>2026-12-11T02:16:31.332922+00:00</updated>
+    <updated>2026-12-11T18:28:36.832108+00:00</updated>
     <link href="https://ofac.treasury.gov/recent-actions/20261209"/>
     <summary>OFAC Recent Action</summary>
-    <published>2026-12-11T02:16:31.332921+00:00</published>
+    <published>2026-12-11T18:28:36.832107+00:00</published>
   </entry>
   <entry>
     <id>https://ofac.treasury.gov/recent-actions/sanctions-list-updates</id>
     <title>Sanctions List Updates</title>
-    <updated>2026-12-11T02:16:31.332916+00:00</updated>
+    <updated>2026-12-11T18:28:36.832100+00:00</updated>
     <link href="https://ofac.treasury.gov/recent-actions/sanctions-list-updates"/>
     <summary>OFAC Recent Action</summary>
-    <published>2026-12-11T02:16:31.332914+00:00</published>
+    <published>2026-12-11T18:28:36.832099+00:00</published>
   </entry>
   <entry>
     <id>https://ofac.treasury.gov/recent-actions/20261210</id>
     <title>Counter Terrorism Designations and Designation Update; Issuance of Amended Venezuela-related General License and Frequently Asked Question</title>
-    <updated>2026-12-11T02:16:31.332902+00:00</updated>
+    <updated>2026-12-11T18:28:36.832088+00:00</updated>
     <link href="https://ofac.treasury.gov/recent-actions/20261210"/>
     <summary>OFAC Recent Action</summary>
-    <published>2026-12-11T02:16:31.332886+00:00</published>
+    <published>2026-12-11T18:28:36.832084+00:00</published>
   </entry>
 </feed>

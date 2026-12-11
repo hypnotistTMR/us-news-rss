@@ -2,23 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:federal_reserve</id>
   <title>Federal Reserve Press Releases</title>
-  <updated>2026-12-11T02:16:18.311350+00:00</updated>
+  <updated>2026-12-11T18:28:23.318020+00:00</updated>
   <link href="file:///feeds/federal_reserve.xml" rel="self"/>
   <link href="http://www.federalreserve.gov/feeds/press_all.xml" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: financial / Mode: rss</subtitle>
   <entry>
-    <id>https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm</id>
-    <title>Federal Reserve issues FOMC statement</title>
-    <updated>2026-12-11T02:16:18.312394+00:00</updated>
-    <link href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"/>
-    <summary>Federal Reserve issues FOMC statement</summary>
-    <published>2026-10-28T18:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm</id>
     <title>Federal Reserve Board announces approval of application by The Bank of Nova Scotia</title>
-    <updated>2026-12-11T02:16:18.312355+00:00</updated>
+    <updated>2026-12-11T18:28:23.319885+00:00</updated>
     <link href="https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm"/>
     <summary>Federal Reserve Board announces approval of application by The Bank of Nova Scotia</summary>
     <published>2026-10-29T20:30:00+00:00</published>
@@ -26,7 +18,7 @@
   <entry>
     <id>https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm</id>
     <title>Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc</title>
-    <updated>2026-12-11T02:16:18.312314+00:00</updated>
+    <updated>2026-12-11T18:28:23.319805+00:00</updated>
     <link href="https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm"/>
     <summary>Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc</summary>
     <published>2026-11-05T16:00:00+00:00</published>
@@ -34,7 +26,7 @@
   <entry>
     <id>https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm</id>
     <title>Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.</title>
-    <updated>2026-12-11T02:16:18.312275+00:00</updated>
+    <updated>2026-12-11T18:28:23.319722+00:00</updated>
     <link href="https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm"/>
     <summary>Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.</summary>
     <published>2026-11-09T21:00:00+00:00</published>
@@ -42,7 +34,7 @@
   <entry>
     <id>https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm</id>
     <title>Federal Reserve Board issues enforcement action with former employee of United Community Bank</title>
-    <updated>2026-12-11T02:16:18.312235+00:00</updated>
+    <updated>2026-12-11T18:28:23.319644+00:00</updated>
     <link href="https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm"/>
     <summary>Federal Reserve Board issues enforcement action with former employee of United Community Bank</summary>
     <published>2026-11-12T16:00:00+00:00</published>
@@ -50,7 +42,7 @@
   <entry>
     <id>https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm</id>
     <title>Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027</title>
-    <updated>2026-12-11T02:16:18.312196+00:00</updated>
+    <updated>2026-12-11T18:28:23.319565+00:00</updated>
     <link href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"/>
     <summary>Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027</summary>
     <published>2026-11-12T17:45:00+00:00</published>
@@ -58,7 +50,7 @@
   <entry>
     <id>https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm</id>
     <title>Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check </title>
-    <updated>2026-12-11T02:16:18.312156+00:00</updated>
+    <updated>2026-12-11T18:28:23.319487+00:00</updated>
     <link href="https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm"/>
     <summary>Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services</summary>
     <published>2026-11-12T18:30:00+00:00</published>
@@ -66,7 +58,7 @@
   <entry>
     <id>https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm</id>
     <title>Agencies extend comment period for proposed third-party risk management guidance</title>
-    <updated>2026-12-11T02:16:18.312116+00:00</updated>
+    <updated>2026-12-11T18:28:23.319408+00:00</updated>
     <link href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm"/>
     <summary>Agencies extend comment period for proposed third-party risk management guidance</summary>
     <published>2026-11-13T21:15:00+00:00</published>
@@ -74,7 +66,7 @@
   <entry>
     <id>https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm</id>
     <title>Minutes of the Federal Open Market Committee, October 27-28, 2026</title>
-    <updated>2026-12-11T02:16:18.312074+00:00</updated>
+    <updated>2026-12-11T18:28:23.319328+00:00</updated>
     <link href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm"/>
     <summary>Minutes of the Federal Open Market Committee, October 27-28, 2026</summary>
     <published>2026-11-18T19:00:00+00:00</published>
@@ -82,7 +74,7 @@
   <entry>
     <id>https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm</id>
     <title>Federal Reserve Board issues enforcement action with former employee of First Security Bancorp</title>
-    <updated>2026-12-11T02:16:18.312007+00:00</updated>
+    <updated>2026-12-11T18:28:23.319247+00:00</updated>
     <link href="https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm"/>
     <summary>Federal Reserve Board issues enforcement action with former employee of First Security Bancorp</summary>
     <published>2026-11-19T16:00:00+00:00</published>
@@ -90,7 +82,7 @@
   <entry>
     <id>https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm</id>
     <title>Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances</title>
-    <updated>2026-12-11T02:16:18.311967+00:00</updated>
+    <updated>2026-12-11T18:28:23.319166+00:00</updated>
     <link href="https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm"/>
     <summary>Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances</summary>
     <published>2026-11-20T15:00:00+00:00</published>
@@ -98,7 +90,7 @@
   <entry>
     <id>https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm</id>
     <title>Federal Reserve announces College Fed Challenge winners</title>
-    <updated>2026-12-11T02:16:18.311926+00:00</updated>
+    <updated>2026-12-11T18:28:23.319082+00:00</updated>
     <link href="https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm"/>
     <summary>Federal Reserve announces College Fed Challenge winners</summary>
     <published>2026-11-20T21:15:00+00:00</published>
@@ -106,31 +98,31 @@
   <entry>
     <id>https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm</id>
     <title>Minutes of the Board's discount rate meetings on October 19 and October 28, 2026</title>
-    <updated>2026-12-11T02:16:18.311867+00:00</updated>
+    <updated>2026-12-11T18:28:23.318960+00:00</updated>
     <link href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm"/>
     <summary>Minutes of the Board&amp;#39;s discount rate meetings on October 19 and October 28, 2026</summary>
     <published>2026-11-24T19:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm</id>
-    <title>Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions</title>
-    <updated>2026-12-11T02:16:18.311826+00:00</updated>
-    <link href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm"/>
-    <summary>Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions</summary>
-    <published>2026-11-25T20:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm</id>
     <title>Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans</title>
-    <updated>2026-12-11T02:16:18.311785+00:00</updated>
+    <updated>2026-12-11T18:28:23.318878+00:00</updated>
     <link href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm"/>
     <summary>Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans</summary>
     <published>2026-11-25T20:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm</id>
+    <title>Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions</title>
+    <updated>2026-12-11T18:28:23.318800+00:00</updated>
+    <link href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm"/>
+    <summary>Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions</summary>
+    <published>2026-11-25T20:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm</id>
     <title>Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastruc</title>
-    <updated>2026-12-11T02:16:18.311742+00:00</updated>
+    <updated>2026-12-11T18:28:23.318718+00:00</updated>
     <link href="https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"/>
     <summary>Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&amp;reg; Service, the Federal Reserve’s instant payments infrastructure</summary>
     <published>2026-12-01T21:00:00+00:00</published>
@@ -138,7 +130,7 @@
   <entry>
     <id>https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm</id>
     <title>Federal Reserve Board announces approval of application by First Bancorp</title>
-    <updated>2026-12-11T02:16:18.311700+00:00</updated>
+    <updated>2026-12-11T18:28:23.318635+00:00</updated>
     <link href="https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"/>
     <summary>Federal Reserve Board announces approval of application by First Bancorp</summary>
     <published>2026-12-04T21:30:00+00:00</published>
@@ -146,7 +138,7 @@
   <entry>
     <id>https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm</id>
     <title>Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting</title>
-    <updated>2026-12-11T02:16:18.311656+00:00</updated>
+    <updated>2026-12-11T18:28:23.318553+00:00</updated>
     <link href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"/>
     <summary>Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting</summary>
     <published>2026-12-09T19:00:00+00:00</published>
@@ -154,7 +146,7 @@
   <entry>
     <id>https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm</id>
     <title>Federal Reserve issues FOMC statement</title>
-    <updated>2026-12-11T02:16:18.311600+00:00</updated>
+    <updated>2026-12-11T18:28:23.318469+00:00</updated>
     <link href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"/>
     <summary>Federal Reserve issues FOMC statement</summary>
     <published>2026-12-09T19:00:00+00:00</published>
@@ -162,9 +154,17 @@
   <entry>
     <id>https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm</id>
     <title>Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system</title>
-    <updated>2026-12-11T02:16:18.311514+00:00</updated>
+    <updated>2026-12-11T18:28:23.318378+00:00</updated>
     <link href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"/>
     <summary>Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system</summary>
     <published>2026-12-10T16:45:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm</id>
+    <title>Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank</title>
+    <updated>2026-12-11T18:28:23.318228+00:00</updated>
+    <link href="https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"/>
+    <summary>Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank</summary>
+    <published>2026-12-11T16:00:00+00:00</published>
   </entry>
 </feed>

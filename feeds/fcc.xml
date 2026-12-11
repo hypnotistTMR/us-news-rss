@@ -2,145 +2,105 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:fcc</id>
   <title>FCC Recent Releases (Combined)</title>
-  <updated>2026-12-11T02:16:37.943327+00:00</updated>
+  <updated>2026-12-11T18:28:42.393042+00:00</updated>
   <link href="file:///feeds/fcc.xml" rel="self"/>
   <link href="https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: telecom / Mode: rss</subtitle>
   <entry>
-    <id>428273</id>
-    <title>Initiating an Auction in the 7 GHz Band</title>
-    <updated>2026-12-11T02:16:37.943421+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428273"/>
-    <summary>This is not a final, adopted action. This has been circulated for tentative consideration by the Commission at its Open Meeting. The issues referenced and the Commission's ultimate resolution of those issues are subject to change.</summary>
-    <published>2026-12-11T02:16:37.943420+00:00</published>
+    <id>428278</id>
+    <title>Table of FM Allotments, San Diego, TX</title>
+    <updated>2026-12-11T18:28:42.393143+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428278"/>
+    <summary>Media Bureau proposes the substitution of Channel 295A for vacant Channel 273A at San Diego, Texas.</summary>
+    <published>2026-12-11T18:28:42.393142+00:00</published>
   </entry>
   <entry>
-    <id>428271</id>
-    <title>FCC Launches Proceeding to Prepare 7 GHz Band for Auction</title>
-    <updated>2026-12-11T02:16:37.943416+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428271"/>
-    <summary>The FCC announced a proposal to auction a huge 275-megahertz swath of the 7 GHz band to support data-intensive 6G applications.</summary>
-    <published>2026-12-11T02:16:37.943415+00:00</published>
-  </entry>
-  <entry>
-    <id>428174</id>
-    <title>FCC To Hold Open Commission Meeting Thursday, December 17, 2026</title>
-    <updated>2026-12-11T02:16:37.943411+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428174"/>
-    <summary>Sunshine Notice</summary>
-    <published>2026-12-11T02:16:37.943410+00:00</published>
-  </entry>
-  <entry>
-    <id>428175</id>
-    <title>Domestic Section 214 Application Granted for the Transfer of Control of Telephone USA of Wisconsin, LLC to Connect Holding II LLC d/b/a Brightspeed</title>
-    <updated>2026-12-11T02:16:37.943406+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428175"/>
-    <summary>.</summary>
-    <published>2026-12-11T02:16:37.943405+00:00</published>
-  </entry>
-  <entry>
-    <id>428157</id>
-    <title>Notice of Prohibited Presentations</title>
-    <updated>2026-12-11T02:16:37.943401+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428157"/>
-    <summary>The Office of General Counsel gives notice of prohibited Sunshine period presentations.</summary>
-    <published>2026-12-11T02:16:37.943400+00:00</published>
-  </entry>
-  <entry>
-    <id>428153</id>
+    <id>428275</id>
     <title>Pleadings</title>
-    <updated>2026-12-11T02:16:37.943397+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428153"/>
+    <updated>2026-12-11T18:28:42.393137+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428275"/>
     <summary>.</summary>
-    <published>2026-12-11T02:16:37.943396+00:00</published>
+    <published>2026-12-11T18:28:42.393136+00:00</published>
   </entry>
   <entry>
-    <id>428170</id>
-    <title>Brief for Respondents - In re: MCP 198, No. 26-8037 (1st Cir.)</title>
-    <updated>2026-12-11T02:16:37.943392+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428170"/>
-    <summary>Brief for Respondents Federal Communications Commission and United States of America</summary>
-    <published>2026-12-11T02:16:37.943392+00:00</published>
-  </entry>
-  <entry>
-    <id>428168</id>
-    <title>Response to Pet. for Writ of Mandamus - Pervine v. FCC, No. 26-2008 (2d Cir.)</title>
-    <updated>2026-12-11T02:16:37.943388+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428168"/>
-    <summary>Response to Petition for Writ of Mandamus</summary>
-    <published>2026-12-11T02:16:37.943387+00:00</published>
-  </entry>
-  <entry>
-    <id>428166</id>
-    <title>Opposition to Motion for Stay - Writers Guild of Am., West v. FCC, No. 26-7840</title>
-    <updated>2026-12-11T02:16:37.943384+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428166"/>
-    <summary>Federal Communications Commission's Opposition to Motion for Stay Pending Judicial Review</summary>
-    <published>2026-12-11T02:16:37.943383+00:00</published>
-  </entry>
-  <entry>
-    <id>428164</id>
-    <title>Motion to Dismiss - Kleiber v. FCC, No. 26-1298 (D.C. Cir.)</title>
-    <updated>2026-12-11T02:16:37.943380+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428164"/>
-    <summary>Motion to Dismiss</summary>
-    <published>2026-12-11T02:16:37.943379+00:00</published>
-  </entry>
-  <entry>
-    <id>428162</id>
-    <title>Motion to Transfer - Am. Television All. v. FCC, No. 26-1334 (D.C. Cir.)</title>
-    <updated>2026-12-11T02:16:37.943376+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428162"/>
-    <summary>Motion to transfer case to the United States Court of Appeals for the Third Circuit</summary>
-    <published>2026-12-11T02:16:37.943375+00:00</published>
-  </entry>
-  <entry>
-    <id>428160</id>
-    <title>Fifth Circuit vacates agency decision - Assist Wireless v. FCC, No. 26-60057</title>
-    <updated>2026-12-11T02:16:37.943371+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428160"/>
-    <summary>Fifth Circuit, in an unpublished opinion, vacates an FCC decision denying payments to four Lifeline providers for unused services during the month of April 2021</summary>
-    <published>2026-12-11T02:16:37.943370+00:00</published>
-  </entry>
-  <entry>
-    <id>428177</id>
-    <title>Chairman Carr Welcomes Win in Media Ownership Case</title>
-    <updated>2026-12-11T02:16:37.943366+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428177"/>
-    <summary>Court Order Denying Stay Request Paves Way for FCC Decision to Go Into Effect</summary>
-    <published>2026-12-11T02:16:37.943365+00:00</published>
-  </entry>
-  <entry>
-    <id>428172</id>
-    <title>Domestic Section 214 Application Filed for the Transfer of Control of QualStar Communications, Inc. to Pinpoint Communications, Inc.</title>
-    <updated>2026-12-11T02:16:37.943361+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428172"/>
-    <summary>.</summary>
-    <published>2026-12-11T02:16:37.943360+00:00</published>
-  </entry>
-  <entry>
-    <id>427721</id>
-    <title>In the Matter of True Wireless, Inc.</title>
-    <updated>2026-12-11T02:16:37.943356+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/427721"/>
-    <summary>FCC EB settles with True Wireless resolving EB's investigation into Affordable Connectivity Program and Lifeline rule violations. True Wireless will implement a three-year compliance plan and pay a $300,000 voluntary contribution.</summary>
-    <published>2026-12-11T02:16:37.943355+00:00</published>
-  </entry>
-  <entry>
-    <id>428155</id>
-    <title>Applications</title>
-    <updated>2026-12-11T02:16:37.943350+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428155"/>
-    <summary>.</summary>
-    <published>2026-12-11T02:16:37.943349+00:00</published>
-  </entry>
-  <entry>
-    <id>428154</id>
+    <id>428276</id>
     <title>Actions</title>
-    <updated>2026-12-11T02:16:37.943336+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428154"/>
+    <updated>2026-12-11T18:28:42.393131+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428276"/>
     <summary>.</summary>
-    <published>2026-12-11T02:16:37.943332+00:00</published>
+    <published>2026-12-11T18:28:42.393131+00:00</published>
+  </entry>
+  <entry>
+    <id>428277</id>
+    <title>Applications</title>
+    <updated>2026-12-11T18:28:42.393126+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428277"/>
+    <summary>.</summary>
+    <published>2026-12-11T18:28:42.393125+00:00</published>
+  </entry>
+  <entry>
+    <id>428286</id>
+    <title>Satellite Licensing Division and Satellite Programs and Policy Division Information - SAT - Accepted for Filing</title>
+    <updated>2026-12-11T18:28:42.393120+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428286"/>
+    <summary>.</summary>
+    <published>2026-12-11T18:28:42.393120+00:00</published>
+  </entry>
+  <entry>
+    <id>428293</id>
+    <title>CGB Announces Comment and Reply Dates for Eliminating Accessibility Barriers NPRM</title>
+    <updated>2026-12-11T18:28:42.393115+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428293"/>
+    <summary>.</summary>
+    <published>2026-12-11T18:28:42.393114+00:00</published>
+  </entry>
+  <entry>
+    <id>428179</id>
+    <title>Notice of Domestic Section 214 Application Granted</title>
+    <updated>2026-12-11T18:28:42.393109+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428179"/>
+    <summary>.</summary>
+    <published>2026-12-11T18:28:42.393108+00:00</published>
+  </entry>
+  <entry>
+    <id>428287</id>
+    <title>Satellite Licensing Division and Satellite Programs and Policy Division Information - SAT - Actions Taken</title>
+    <updated>2026-12-11T18:28:42.393103+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428287"/>
+    <summary>.</summary>
+    <published>2026-12-11T18:28:42.393102+00:00</published>
+  </entry>
+  <entry>
+    <id>428282</id>
+    <title>International Authorizations Granted - ITC</title>
+    <updated>2026-12-11T18:28:42.393097+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428282"/>
+    <summary>.</summary>
+    <published>2026-12-11T18:28:42.393096+00:00</published>
+  </entry>
+  <entry>
+    <id>428280</id>
+    <title>Section 1.767(a) Submarine Cable Landing Licenses, Modifications, and Assignments or Transfers of Control of Interests in Submarine Cable Landing Licenses (47 C.F.R. § 1.767(a)) - SCL</title>
+    <updated>2026-12-11T18:28:42.393090+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428280"/>
+    <summary>.</summary>
+    <published>2026-12-11T18:28:42.393088+00:00</published>
+  </entry>
+  <entry>
+    <id>428178</id>
+    <title>Notice of Domestic Section 214 Application Granted</title>
+    <updated>2026-12-11T18:28:42.393076+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428178"/>
+    <summary>.</summary>
+    <published>2026-12-11T18:28:42.393073+00:00</published>
+  </entry>
+  <entry>
+    <id>428285</id>
+    <title>Wireless Telecommunications Bureau Seeks Comment on Polaris Wireless, Inc.'s Contraband Interdiction System Certification Application and Waiver Request</title>
+    <updated>2026-12-11T18:28:42.393052+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428285"/>
+    <summary>Public Notice seeking comment on Polaris Wireless, Inc.'s contraband interdiction system certification application and accompanying waiver request.</summary>
+    <published>2026-12-11T18:28:42.393048+00:00</published>
   </entry>
 </feed>
