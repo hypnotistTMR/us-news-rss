@@ -2,41 +2,249 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:occ_news</id>
   <title>OCC Newsroom (scrape)</title>
-  <updated>2026-11-01T01:42:29.648182+00:00</updated>
+  <updated>2026-12-11T02:16:20.836396+00:00</updated>
   <link href="file:///feeds/occ_news.xml" rel="self"/>
   <link href="https://www.occ.gov/news-events/newsroom/index.html" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: financial / Mode: scrape</subtitle>
   <entry>
-    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-93.html</id>
-    <title>OCC Announces Enforcement Actions for October 2026</title>
-    <updated>2026-11-01T01:42:29.648242+00:00</updated>
-    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-93.html"/>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-85.html</id>
+    <title>OCC Hails 2026 Update to U.S. National Strategy for Financial Literacy</title>
+    <updated>2026-12-11T02:16:20.836515+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-85.html"/>
     <summary>OCC Newsroom</summary>
-    <published>2026-11-01T01:42:29.648240+00:00</published>
+    <published>2026-12-11T02:16:20.836515+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-86.html</id>
+    <title>Comptroller Gould Announces New Efforts to Combat Financial Fraud in Minnesota</title>
+    <updated>2026-12-11T02:16:20.836512+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-86.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836512+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-87.html</id>
+    <title>OCC Assesses $350 Million Civil Money Penalty Against American Express</title>
+    <updated>2026-12-11T02:16:20.836509+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-87.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836509+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-88.html</id>
+    <title>OCC Allows National Banks and Federal Savings Associations in Alabama, Florida, and Mississippi Affected by Hurricane Isaias to Close</title>
+    <updated>2026-12-11T02:16:20.836507+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-88.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836506+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-89.html</id>
+    <title>OCC Imposes $750 Million Assessment Against Bank of America for Deficient BSA/AML Compliance</title>
+    <updated>2026-12-11T02:16:20.836504+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-89.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836503+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-90.html</id>
+    <title>OCC Releases Report on Large Banksâ Debanking Activities</title>
+    <updated>2026-12-11T02:16:20.836501+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-90.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836500+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-91.html</id>
+    <title>Comptroller Gould Discusses Findings of Debanking Report</title>
+    <updated>2026-12-11T02:16:20.836497+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-91.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836497+00:00</published>
   </entry>
   <entry>
     <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html</id>
     <title>OCC Advances U.S. Digital Asset Leadership with Final Rule to Implement GENIUS Act</title>
-    <updated>2026-11-01T01:42:29.648230+00:00</updated>
+    <updated>2026-12-11T02:16:20.836494+00:00</updated>
     <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html"/>
     <summary>OCC Newsroom</summary>
-    <published>2026-11-01T01:42:29.648228+00:00</published>
+    <published>2026-12-11T02:16:20.836494+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-93.html</id>
+    <title>OCC Announces Enforcement Actions for October 2026</title>
+    <updated>2026-12-11T02:16:20.836491+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-93.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836491+00:00</published>
   </entry>
   <entry>
     <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-94.html</id>
     <title>Comptroller Gould Discusses Efforts to Support Community Banks</title>
-    <updated>2026-11-01T01:42:29.648217+00:00</updated>
+    <updated>2026-12-11T02:16:20.836488+00:00</updated>
     <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-94.html"/>
     <summary>OCC Newsroom</summary>
-    <published>2026-11-01T01:42:29.648215+00:00</published>
+    <published>2026-12-11T02:16:20.836488+00:00</published>
   </entry>
   <entry>
     <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-95.html</id>
-    <title>OCC Raises Concerns with Californiaâs Climate Disclosure Laws</title>
-    <updated>2026-11-01T01:42:29.648196+00:00</updated>
+    <title>OCC Raises Concerns with California's Climate Disclosure Laws</title>
+    <updated>2026-12-11T02:16:20.836485+00:00</updated>
     <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-95.html"/>
     <summary>OCC Newsroom</summary>
-    <published>2026-11-01T01:42:29.648187+00:00</published>
+    <published>2026-12-11T02:16:20.836484+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-96.html</id>
+    <title>OCC Releases CRA Performance Evaluations for 19 National Banks and Federal Savings Associations</title>
+    <updated>2026-12-11T02:16:20.836481+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-96.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836481+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-97.html</id>
+    <title>OCC Issues Supervisory Framework on Bank Use of Super Intelligence</title>
+    <updated>2026-12-11T02:16:20.836478+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-97.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836477+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-98.html</id>
+    <title>Federal Bank Regulatory Agencies Release 2025 Small Business, Small Farm, and Community Development Lending Data</title>
+    <updated>2026-12-11T02:16:20.836475+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-98.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836474+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-99.html</id>
+    <title>OCCâs Semiannual Risk Perspective Highlights Key Risks in Federal Banking System</title>
+    <updated>2026-12-11T02:16:20.836472+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-99.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836471+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-100.html</id>
+    <title>Agencies Extend Comment Period for Proposed Third-Party Risk Management Guidance</title>
+    <updated>2026-12-11T02:16:20.836468+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-100.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836468+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-101.html</id>
+    <title>Comptroller of the Currency Issues Statement on FinCEN Customer Due Diligence</title>
+    <updated>2026-12-11T02:16:20.836465+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-101.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836465+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-102.html</id>
+    <title>Comptroller Gould Emphasizes OCCâs Continued Momentum to Rightsize Regulation and Reform Federal Banking System</title>
+    <updated>2026-12-11T02:16:20.836462+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-102.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836462+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-103.html</id>
+    <title>OCC Issues First and Second Quarter 2027 CRA Evaluation Schedule</title>
+    <updated>2026-12-11T02:16:20.836459+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-103.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836459+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-104.html</id>
+    <title>OCC Announces Enforcement Actions for November 2026</title>
+    <updated>2026-12-11T02:16:20.836456+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-104.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836456+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-105.html</id>
+    <title>Agencies Announce Dollar Thresholds for Smaller Loan Exemption from Appraisal Requirements for Higher-priced Mortgage Loans</title>
+    <updated>2026-12-11T02:16:20.836453+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-105.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836453+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html</id>
+    <title>OCC Appoints Receiver for United Fidelity Bank, Evansville, Indiana</title>
+    <updated>2026-12-11T02:16:20.836451+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836450+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-107.html</id>
+    <title>Comptroller Gould Testifies on Agency Priorities</title>
+    <updated>2026-12-11T02:16:20.836448+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-107.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836448+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-108.html</id>
+    <title>OCC Releases CRA Performance Evaluations for 28 National Banks and Federal Savings Associations</title>
+    <updated>2026-12-11T02:16:20.836445+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-108.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836445+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-109.html</id>
+    <title>OCC Reduces Assessment Rates for National Banks and Federal Savings Associations</title>
+    <updated>2026-12-11T02:16:20.836442+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-109.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836442+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-110.html</id>
+    <title>OCC Clarifies Bank Authority to Invest in Venture Capital Funds</title>
+    <updated>2026-12-11T02:16:20.836434+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-110.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836433+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-111.html</id>
+    <title>Comptroller Statement on FFIEC Final Recommendation to Make Changes to the Uniform Financial Institutions Rating System</title>
+    <updated>2026-12-11T02:16:20.836429+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-111.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836428+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-112.html</id>
+    <title>Agencies Issue Final Rules to Modernize the Regulatory Capital Framework and Maintain the Strength of the Banking System</title>
+    <updated>2026-12-11T02:16:20.836425+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-112.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836424+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-113.html</id>
+    <title>Comptroller Gould Statement on Modernizing the Regulatory Capital Framework</title>
+    <updated>2026-12-11T02:16:20.836418+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-113.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836417+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-114.html</id>
+    <title>Comptroller Gould Issues Statement at Financial Stability Oversight Council Meeting</title>
+    <updated>2026-12-11T02:16:20.836405+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-114.html"/>
+    <summary>OCC Newsroom</summary>
+    <published>2026-12-11T02:16:20.836401+00:00</published>
   </entry>
 </feed>

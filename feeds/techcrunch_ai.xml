@@ -2,87 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:techcrunch_ai</id>
   <title>TechCrunch - AI</title>
-  <updated>2026-12-10T08:56:40.990792+00:00</updated>
+  <updated>2026-12-11T02:16:32.215911+00:00</updated>
   <link href="file:///feeds/techcrunch_ai.xml" rel="self"/>
   <link href="https://techcrunch.com/category/artificial-intelligence/feed/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: tech / Mode: rss</subtitle>
   <entry>
-    <id>https://techcrunch.com/?p=3196604</id>
-    <title>Concept raises $18M to teach AI agents how to be good coworkers</title>
-    <updated>2026-12-10T08:56:40.992635+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"/>
-    <summary>“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”</summary>
-    <published>2026-12-08T20:32:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3196616</id>
-    <title>Microsoft calls for AI laws, warning that agents are slipping out of human control</title>
-    <updated>2026-12-10T08:56:40.992553+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"/>
-    <summary>Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.</summary>
-    <published>2026-12-08T23:06:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3196011</id>
-    <title>Elon Musk’s Tesla-SpaceX mega-merger was never going to add up</title>
-    <updated>2026-12-10T08:56:40.992468+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"/>
-    <summary>A whole list of reasons killed the merger. Even so, these companies will continue to get closer.</summary>
-    <published>2026-12-08T23:54:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3196547</id>
-    <title>Reflection Robotics’ new model aims to one-shot electronics manufacturing</title>
-    <updated>2026-12-10T08:56:40.992384+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"/>
-    <summary>It&amp;#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. &amp;#8220;We told him stay stealth [&amp;#8230;]</summary>
-    <published>2026-12-09T12:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3196396</id>
-    <title>This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too</title>
-    <updated>2026-12-10T08:56:40.992300+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"/>
-    <summary>Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.</summary>
-    <published>2026-12-09T14:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3196813</id>
-    <title>Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work</title>
-    <updated>2026-12-10T08:56:40.992215+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"/>
-    <summary>Google has launched its own breed of cute little AI helpers.</summary>
-    <published>2026-12-09T14:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3197099</id>
-    <title>AgentPhone raises $4.5M to give AI agents their own phone numbers</title>
-    <updated>2026-12-10T08:56:40.992114+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"/>
-    <summary>The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.</summary>
-    <published>2026-12-09T15:25:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3196668</id>
-    <title>Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot</title>
-    <updated>2026-12-10T08:56:40.992031+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/"/>
-    <summary>Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.</summary>
-    <published>2026-12-09T16:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3196405</id>
-    <title>Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses</title>
-    <updated>2026-12-10T08:56:40.991948+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"/>
-    <summary>Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.</summary>
-    <published>2026-12-09T17:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://techcrunch.com/?p=3197210</id>
     <title>ChatGPT is once again Apple’s most downloaded free iPhone app in the US</title>
-    <updated>2026-12-10T08:56:40.991864+00:00</updated>
+    <updated>2026-12-11T02:16:32.216835+00:00</updated>
     <link href="https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"/>
     <summary>ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.</summary>
     <published>2026-12-09T17:47:47+00:00</published>
@@ -90,7 +18,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3197217</id>
     <title>As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger</title>
-    <updated>2026-12-10T08:56:40.991782+00:00</updated>
+    <updated>2026-12-11T02:16:32.216798+00:00</updated>
     <link href="https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"/>
     <summary>The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.</summary>
     <published>2026-12-09T17:50:19+00:00</published>
@@ -98,7 +26,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3197251</id>
     <title>Claude’s new explore page will let you find artifacts created by your colleagues</title>
-    <updated>2026-12-10T08:56:40.991698+00:00</updated>
+    <updated>2026-12-11T02:16:32.216759+00:00</updated>
     <link href="https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"/>
     <summary>Anthropic is also releasing a curated page of public artifacts.</summary>
     <published>2026-12-09T19:00:00+00:00</published>
@@ -106,7 +34,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3197301</id>
     <title>AI’s Jevons paradox may be losing steam</title>
-    <updated>2026-12-10T08:56:40.991612+00:00</updated>
+    <updated>2026-12-11T02:16:32.216721+00:00</updated>
     <link href="https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"/>
     <summary>New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.</summary>
     <published>2026-12-09T20:04:30+00:00</published>
@@ -114,7 +42,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3197286</id>
     <title>Senator Hawley introduces a data center moratorium bill, the first from a Republican</title>
-    <updated>2026-12-10T08:56:40.991523+00:00</updated>
+    <updated>2026-12-11T02:16:32.216682+00:00</updated>
     <link href="https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"/>
     <summary>Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.</summary>
     <published>2026-12-09T20:53:13+00:00</published>
@@ -122,7 +50,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3197200</id>
     <title>World Mechanics launches with $30 million to peer inside the AI that powers robots</title>
-    <updated>2026-12-10T08:56:40.991431+00:00</updated>
+    <updated>2026-12-11T02:16:32.216644+00:00</updated>
     <link href="https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"/>
     <summary>A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.</summary>
     <published>2026-12-09T21:17:22+00:00</published>
@@ -130,7 +58,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3197414</id>
     <title>Nvidia has reduced CEO Jensen Huang’s salary to $1</title>
-    <updated>2026-12-10T08:56:40.991342+00:00</updated>
+    <updated>2026-12-11T02:16:32.216606+00:00</updated>
     <link href="https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"/>
     <summary>In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.</summary>
     <published>2026-12-09T21:48:56+00:00</published>
@@ -138,7 +66,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3197412</id>
     <title>AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z</title>
-    <updated>2026-12-10T08:56:40.991247+00:00</updated>
+    <updated>2026-12-11T02:16:32.216568+00:00</updated>
     <link href="https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"/>
     <summary>Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.</summary>
     <published>2026-12-09T22:19:32+00:00</published>
@@ -146,7 +74,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3197273</id>
     <title>Former product chief at X launches trust infrastructure startup called Foil</title>
-    <updated>2026-12-10T08:56:40.991123+00:00</updated>
+    <updated>2026-12-11T02:16:32.216529+00:00</updated>
     <link href="https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"/>
     <summary>A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.</summary>
     <published>2026-12-09T22:26:39+00:00</published>
@@ -154,7 +82,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3197455</id>
     <title>Nvidia just issued a slew of new warnings about problems with its business</title>
-    <updated>2026-12-10T08:56:40.991030+00:00</updated>
+    <updated>2026-12-11T02:16:32.216490+00:00</updated>
     <link href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"/>
     <summary>Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.</summary>
     <published>2026-12-10T00:38:14+00:00</published>
@@ -162,9 +90,81 @@
   <entry>
     <id>https://techcrunch.com/?p=3196905</id>
     <title>Nothing plans to be more than a challenger in AI wearables, says Carl Pei</title>
-    <updated>2026-12-10T08:56:40.990927+00:00</updated>
+    <updated>2026-12-11T02:16:32.216451+00:00</updated>
     <link href="https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"/>
     <summary>Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.</summary>
     <published>2026-12-10T02:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3197219</id>
+    <title>Palantir alums hit $1.35B valuation betting on what AI coding tools miss</title>
+    <updated>2026-12-11T02:16:32.216408+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"/>
+    <summary>Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.</summary>
+    <published>2026-12-10T13:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3197637</id>
+    <title>Nscale’s Anthropic data center on hold as Nvidia’s austerity bites</title>
+    <updated>2026-12-11T02:16:32.216369+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"/>
+    <summary>Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.</summary>
+    <published>2026-12-10T14:58:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3197627</id>
+    <title>Sunflower’s AI email app is designed to make your inbox a calmer place</title>
+    <updated>2026-12-11T02:16:32.216329+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"/>
+    <summary>With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.</summary>
+    <published>2026-12-10T15:20:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3197630</id>
+    <title>Muse now integrates with Adobe, HubSpot, and more business platforms</title>
+    <updated>2026-12-11T02:16:32.216289+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"/>
+    <summary>Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.</summary>
+    <published>2026-12-10T16:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3197715</id>
+    <title>Instinct brings its AI agent to Google Messages with RCS support</title>
+    <updated>2026-12-11T02:16:32.216247+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"/>
+    <summary>The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.</summary>
+    <published>2026-12-10T16:39:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3197744</id>
+    <title>Gemini in Chrome can now automatically apply saved AI skills</title>
+    <updated>2026-12-11T02:16:32.216203+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"/>
+    <summary>You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.</summary>
+    <published>2026-12-10T18:49:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3197808</id>
+    <title>Google engineer resigns over ‘reckless pace of AI development’</title>
+    <updated>2026-12-11T02:16:32.216160+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"/>
+    <summary>After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its "reckless pace of AI development."</summary>
+    <published>2026-12-10T21:14:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3197785</id>
+    <title>Here is Jensen Huang’s plan to stop Nvidia chip diversion</title>
+    <updated>2026-12-11T02:16:32.216116+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"/>
+    <summary>The embattled Nvidia CEO testified in Congress for the third time this month.</summary>
+    <published>2026-12-10T21:20:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3197894</id>
+    <title>Nvidia’s stock gives back its Huang bump entirely</title>
+    <updated>2026-12-11T02:16:32.216057+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"/>
+    <summary>Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.</summary>
+    <published>2026-12-11T00:55:42+00:00</published>
   </entry>
 </feed>

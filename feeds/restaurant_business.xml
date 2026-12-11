@@ -2,95 +2,47 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:restaurant_business</id>
   <title>Restaurant Business - All</title>
-  <updated>2026-12-10T08:56:41.600744+00:00</updated>
+  <updated>2026-12-11T02:16:33.669467+00:00</updated>
   <link href="file:///feeds/restaurant_business.xml" rel="self"/>
   <link href="https://www.restaurantbusinessonline.com/feed/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: food / Mode: rss</subtitle>
   <entry>
-    <id>215258</id>
-    <title>El Pollo Loco's margin obsession is fueling expansion</title>
-    <updated>2026-12-10T08:56:41.603702+00:00</updated>
-    <link href="https://restaurantbusinessonline.com/operations/el-pollo-locos-margin-obsession-fueling-expansion?utm_source=El%20Pollo%20Loco%27s%20margin%20obsession%20is%20fueling%20expansion&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
-    <summary>CEO Liz Williams' strategy has pushed restaurant-level margins from the mid-15% to mid-18% range, unlocking the chain's fastest growth in a decade.</summary>
-    <published>2026-12-01T12:12:00+00:00</published>
-  </entry>
-  <entry>
     <id>215296</id>
     <title>Cracker Barrel’s recovery is just getting started</title>
-    <updated>2026-12-10T08:56:41.603620+00:00</updated>
+    <updated>2026-12-11T02:16:33.670867+00:00</updated>
     <link href="https://restaurantbusinessonline.com/operations/cracker-barrels-recovery-just-getting-started?utm_source=Cracker%20Barrel%E2%80%99s%20recovery%20is%20just%20getting%20started&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
     <summary>The family-dining company had its first positive traffic growth in years, but a 4% increase in menu prices did a lot of the heavy lifting.</summary>
     <published>2026-12-02T12:12:00+00:00</published>
   </entry>
   <entry>
-    <id>215289</id>
-    <title>Starbucks is upgrading coffee shops in more cities and countries</title>
-    <updated>2026-12-10T08:56:41.603536+00:00</updated>
-    <link href="https://restaurantbusinessonline.com/operations/starbucks-upgrading-coffee-shops-more-cities-countries?utm_source=Starbucks%20is%20upgrading%20coffee%20shops%20in%20more%20cities%20and%20countries&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
-    <summary>The coffee giant, which plans another 2,000 remodels by the end of 2027, will upgrade locations in eight more cities, along with Chile and Mexico.</summary>
-    <published>2026-12-02T12:12:00+00:00</published>
-  </entry>
-  <entry>
-    <id>215297</id>
-    <title>Why so many franchisees are looking for alternative financing</title>
-    <updated>2026-12-10T08:56:41.603450+00:00</updated>
-    <link href="https://restaurantbusinessonline.com/financing/why-so-many-franchisees-are-looking-alternative-financing?utm_source=Why%20so%20many%20franchisees%20are%20looking%20for%20alternative%20financing&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
-    <summary>A Deeper Dive: This week’s episode of the weekly restaurant finance discussion podcast features E.J. Simonsen, founder of EiDLexit, to talk about franchisee financial challenges.</summary>
-    <published>2026-12-02T12:12:00+00:00</published>
-  </entry>
-  <entry>
-    <id>215287</id>
-    <title>Traditional meets modern at this Thai-American family's new growth concept</title>
-    <updated>2026-12-10T08:56:41.603364+00:00</updated>
-    <link href="https://restaurantbusinessonline.com/emerging-brands/traditional-meets-modern-thai-american-familys-new-growth-concept?utm_source=Traditional%20meets%20modern%20at%20this%20Thai-American%20family%27s%20new%20growth%20concept&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
-    <summary>Ban Ban Burger in Los Angeles bridges generations and offers a path for expansion.</summary>
-    <published>2026-12-02T12:12:00+00:00</published>
-  </entry>
-  <entry>
-    <id>215286</id>
-    <title>McDonald's is opening more restaurants than ever. They're not meeting expectations</title>
-    <updated>2026-12-10T08:56:41.603269+00:00</updated>
-    <link href="https://restaurantbusinessonline.com/financing/mcdonalds-opening-more-restaurants-ever-theyre-not-meeting-expectations?utm_source=McDonald%27s%20is%20opening%20more%20restaurants%20than%20ever.%20They%27re%20not%20meeting%20expectations&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
-    <summary>The Bottom Line: The fast-food chain has aggressively opened new restaurants over the past three years. But more than half are falling at least 10% below sales expectations, frustrating franchisees.</summary>
-    <published>2026-12-02T12:12:00+00:00</published>
-  </entry>
-  <entry>
-    <id>215311</id>
-    <title>Starbucks wants more business in the afternoon</title>
-    <updated>2026-12-10T08:56:41.603162+00:00</updated>
-    <link href="https://restaurantbusinessonline.com/financing/starbucks-wants-more-business-afternoon?utm_source=Starbucks%20wants%20more%20business%20in%20the%20afternoon&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
-    <summary>The coffee shop giant believes it can get more customers after 2 p.m. Here’s what the company plans to do.</summary>
-    <published>2026-12-03T12:12:00+00:00</published>
-  </entry>
-  <entry>
-    <id>215310</id>
-    <title>Will Democrats try to rein in corporate America in 2027?</title>
-    <updated>2026-12-10T08:56:41.603071+00:00</updated>
-    <link href="https://restaurantbusinessonline.com/operations/will-democrats-try-rein-corporate-america-2027?utm_source=Will%20Democrats%20try%20to%20rein%20in%20corporate%20America%20in%202027%3F&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
-    <summary>A memo from think tank Groundwork Collaborative, being dubbed the “Project 2025 of the Left,” specifically calls out Starbucks, McDonald’s, DoorDash and Uber Eats on issues including pricing fairness and union busting.</summary>
-    <published>2026-12-03T12:12:00+00:00</published>
-  </entry>
-  <entry>
     <id>215300</id>
     <title>Warren Buffett had a special relationship with the fast-food business</title>
-    <updated>2026-12-10T08:56:41.602988+00:00</updated>
+    <updated>2026-12-11T02:16:33.670828+00:00</updated>
     <link href="https://restaurantbusinessonline.com/financing/warren-buffett-had-special-relationship-fast-food-business?utm_source=Warren%20Buffett%20had%20a%20special%20relationship%20with%20the%20fast-food%20business&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
     <summary>The Bottom Line: The legendary investor, who died this week, acquired Dairy Queen and helped finance the creation of Restaurant Brands International. But his love of fast food ran far deeper.</summary>
     <published>2026-12-03T12:12:00+00:00</published>
   </entry>
   <entry>
-    <id>215318</id>
-    <title>FTC's Toast lawsuit puts restaurant tech practices under the microscope</title>
-    <updated>2026-12-10T08:56:41.602903+00:00</updated>
-    <link href="https://restaurantbusinessonline.com/technology/ftcs-toast-lawsuit-puts-restaurant-tech-practices-under-microscope?utm_source=FTC%27s%20Toast%20lawsuit%20puts%20restaurant%20tech%20practices%20under%20the%20microscope&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
-    <summary>Allegations of hidden fees and subscription traps have highlighted larger concerns about how vendors do business. Could the case lead to change?</summary>
-    <published>2026-12-04T12:12:00+00:00</published>
+    <id>215310</id>
+    <title>Will Democrats try to rein in corporate America in 2027?</title>
+    <updated>2026-12-11T02:16:33.670790+00:00</updated>
+    <link href="https://restaurantbusinessonline.com/operations/will-democrats-try-rein-corporate-america-2027?utm_source=Will%20Democrats%20try%20to%20rein%20in%20corporate%20America%20in%202027%3F&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
+    <summary>A memo from think tank Groundwork Collaborative, being dubbed the “Project 2025 of the Left,” specifically calls out Starbucks, McDonald’s, DoorDash and Uber Eats on issues including pricing fairness and union busting.</summary>
+    <published>2026-12-03T12:12:00+00:00</published>
+  </entry>
+  <entry>
+    <id>215311</id>
+    <title>Starbucks wants more business in the afternoon</title>
+    <updated>2026-12-11T02:16:33.670750+00:00</updated>
+    <link href="https://restaurantbusinessonline.com/financing/starbucks-wants-more-business-afternoon?utm_source=Starbucks%20wants%20more%20business%20in%20the%20afternoon&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
+    <summary>The coffee shop giant believes it can get more customers after 2 p.m. Here’s what the company plans to do.</summary>
+    <published>2026-12-03T12:12:00+00:00</published>
   </entry>
   <entry>
     <id>215343</id>
     <title>McDonald's development strategy raises questions</title>
-    <updated>2026-12-10T08:56:41.602809+00:00</updated>
+    <updated>2026-12-11T02:16:33.670712+00:00</updated>
     <link href="https://restaurantbusinessonline.com/financing/mcdonalds-development-strategy-raises-questions?utm_source=McDonald%27s%20development%20strategy%20raises%20questions&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
     <summary>The Week in Restaurants: This week’s episode of the weekly restaurant news discussion podcast looks at McDonald’s development, Popeyes’ struggles, Cracker Barrel’s comeback, and Inspire Brands’ CEO.</summary>
     <published>2026-12-04T12:12:00+00:00</published>
@@ -98,39 +50,39 @@
   <entry>
     <id>215350</id>
     <title>The virtual Smackbird is helping this fast-casual chain buck the chicken slump</title>
-    <updated>2026-12-10T08:56:41.602722+00:00</updated>
+    <updated>2026-12-11T02:16:33.670672+00:00</updated>
     <link href="https://restaurantbusinessonline.com/emerging-brands/virtual-smackbird-helping-fast-casual-chain-buck-chicken-slump?utm_source=The%20virtual%20Smackbird%20is%20helping%20this%20fast-casual%20chain%20buck%20the%20chicken%20slump&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
     <summary>Cowboy Chicken created the hot-chicken-tenders concept in 2022 to more fully utilize its kitchens. Now the delivery-only brand is operated out of 11 of 19 restaurants with more growth planned.</summary>
     <published>2026-12-04T12:12:00+00:00</published>
   </entry>
   <entry>
-    <id>215338</id>
-    <title>Can Dick Lynch help Popeyes rediscover its old magic?</title>
-    <updated>2026-12-10T08:56:41.602636+00:00</updated>
-    <link href="https://restaurantbusinessonline.com/financing/can-dick-lynch-help-popeyes-rediscover-its-old-magic?utm_source=Can%20Dick%20Lynch%20help%20Popeyes%20rediscover%20its%20old%20magic%3F&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
-    <summary>The Bottom Line: The fast-food chicken chain is struggling and has now brought back its former chief brand officer as an advisor. But the competitive landscape is much tougher than it was in the 2010s.</summary>
-    <published>2026-12-04T12:12:00+00:00</published>
-  </entry>
-  <entry>
     <id>215341</id>
     <title>Wendy’s rethinks the barbell</title>
-    <updated>2026-12-10T08:56:41.602550+00:00</updated>
+    <updated>2026-12-11T02:16:33.670632+00:00</updated>
     <link href="https://restaurantbusinessonline.com/financing/wendys-rethinks-barbell?utm_source=Wendy%E2%80%99s%20rethinks%20the%20barbell&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
     <summary>The “barbell” approach to pricing typically features value items at low price points coupled with premium items that cost more. But Wendy’s CEO thinks they’ve lost their power.</summary>
     <published>2026-12-04T12:12:00+00:00</published>
   </entry>
   <entry>
-    <id>215369</id>
-    <title>It appears to be the end of an era for Roscoe's House of Chicken 'N Waffles</title>
-    <updated>2026-12-10T08:56:41.602465+00:00</updated>
-    <link href="https://restaurantbusinessonline.com/topics/it-appears-be-end-era-roscoes-house-chicken-n-waffles?utm_source=It%20appears%20to%20be%20the%20end%20of%20an%20era%20for%20Roscoe%27s%20House%20of%20Chicken%20%27N%20Waffles&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
-    <summary>The 51-year-old soul food chain in Los Angeles abruptly announced it would suspend operations. Fans took to social media to share memories and speculate on the demise.</summary>
-    <published>2026-12-07T12:12:00+00:00</published>
+    <id>215318</id>
+    <title>FTC's Toast lawsuit puts restaurant tech practices under the microscope</title>
+    <updated>2026-12-11T02:16:33.670593+00:00</updated>
+    <link href="https://restaurantbusinessonline.com/technology/ftcs-toast-lawsuit-puts-restaurant-tech-practices-under-microscope?utm_source=FTC%27s%20Toast%20lawsuit%20puts%20restaurant%20tech%20practices%20under%20the%20microscope&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
+    <summary>Allegations of hidden fees and subscription traps have highlighted larger concerns about how vendors do business. Could the case lead to change?</summary>
+    <published>2026-12-04T12:12:00+00:00</published>
+  </entry>
+  <entry>
+    <id>215338</id>
+    <title>Can Dick Lynch help Popeyes rediscover its old magic?</title>
+    <updated>2026-12-11T02:16:33.670553+00:00</updated>
+    <link href="https://restaurantbusinessonline.com/financing/can-dick-lynch-help-popeyes-rediscover-its-old-magic?utm_source=Can%20Dick%20Lynch%20help%20Popeyes%20rediscover%20its%20old%20magic%3F&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
+    <summary>The Bottom Line: The fast-food chicken chain is struggling and has now brought back its former chief brand officer as an advisor. But the competitive landscape is much tougher than it was in the 2010s.</summary>
+    <published>2026-12-04T12:12:00+00:00</published>
   </entry>
   <entry>
     <id>215353</id>
     <title>The last of a once-sprawling franchisee empire declares bankruptcy</title>
-    <updated>2026-12-10T08:56:41.602380+00:00</updated>
+    <updated>2026-12-11T02:16:33.670513+00:00</updated>
     <link href="https://restaurantbusinessonline.com/financing/last-once-sprawling-franchisee-empire-declares-bankruptcy?utm_source=The%20last%20of%20a%20once-sprawling%20franchisee%20empire%20declares%20bankruptcy&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
     <summary>EYM King, which shuttered 26 Michigan Burger King restaurants in 2023, declared Chapter 7 bankruptcy as parent company EYM Group shuts down.</summary>
     <published>2026-12-07T12:12:00+00:00</published>
@@ -138,7 +90,7 @@
   <entry>
     <id>215354</id>
     <title>Restaurants have a jobs problem</title>
-    <updated>2026-12-10T08:56:41.602291+00:00</updated>
+    <updated>2026-12-11T02:16:33.670470+00:00</updated>
     <link href="https://restaurantbusinessonline.com/financing/restaurants-have-jobs-problem?utm_source=Restaurants%20have%20a%20jobs%20problem&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
     <summary>The Bottom Line: This week’s edition of the weekly restaurant finance newsletter looks at the surprisingly weak jobs report, both for restaurants and for the broader economy.</summary>
     <published>2026-12-07T12:12:00+00:00</published>
@@ -146,31 +98,39 @@
   <entry>
     <id>215368</id>
     <title>Would Starbucks really make an acquisition?</title>
-    <updated>2026-12-10T08:56:41.602181+00:00</updated>
+    <updated>2026-12-11T02:16:33.670431+00:00</updated>
     <link href="https://restaurantbusinessonline.com/financing/would-starbucks-really-make-acquisition?utm_source=Would%20Starbucks%20really%20make%20an%20acquisition%3F%20&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
     <summary>The Bottom Line: The coffee shop giant has again suggested it could buy another chain to create a multi-brand operating company. But logical targets remain sparse.</summary>
     <published>2026-12-07T12:12:00+00:00</published>
   </entry>
   <entry>
-    <id>215355</id>
-    <title>Crumbl, which is struggling with closures, tries a cake concept</title>
-    <updated>2026-12-10T08:56:41.602078+00:00</updated>
-    <link href="https://restaurantbusinessonline.com/financing/crumbl-which-struggling-closures-tries-cake-concept?utm_source=Crumbl%2C%20which%20is%20struggling%20with%20closures%2C%20tries%20a%20cake%20concept&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
-    <summary>The treat chain, which has closed about 100 locations this year, has opened a temporary concept called Crumbl Cakes that sells 12 cake varieties in four sizes.</summary>
+    <id>215369</id>
+    <title>It appears to be the end of an era for Roscoe's House of Chicken 'N Waffles</title>
+    <updated>2026-12-11T02:16:33.670391+00:00</updated>
+    <link href="https://restaurantbusinessonline.com/topics/it-appears-be-end-era-roscoes-house-chicken-n-waffles?utm_source=It%20appears%20to%20be%20the%20end%20of%20an%20era%20for%20Roscoe%27s%20House%20of%20Chicken%20%27N%20Waffles&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
+    <summary>The 51-year-old soul food chain in Los Angeles abruptly announced it would suspend operations. Fans took to social media to share memories and speculate on the demise.</summary>
     <published>2026-12-07T12:12:00+00:00</published>
   </entry>
   <entry>
     <id>215351</id>
     <title>Holiday cheer continues to fill restaurant menus</title>
-    <updated>2026-12-10T08:56:41.601990+00:00</updated>
+    <updated>2026-12-11T02:16:33.670350+00:00</updated>
     <link href="https://restaurantbusinessonline.com/topics/holiday-cheer-continues-fill-restaurant-menus?utm_source=Holiday%20cheer%20continues%20to%20fill%20restaurant%20menus&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
     <summary>Taste Tracker: Olive Garden, Cheesecake Factory, Outback, Krispy Kreme, Dunkin’, Voodoo Doughnuts, El Pollo Loco, Levain, Luckin Coffee, Paris Baguette, Ziggi’s, and Portillo’s headline restaurant menu news and trends.</summary>
     <published>2026-12-07T12:12:00+00:00</published>
   </entry>
   <entry>
+    <id>215355</id>
+    <title>Crumbl, which is struggling with closures, tries a cake concept</title>
+    <updated>2026-12-11T02:16:33.670309+00:00</updated>
+    <link href="https://restaurantbusinessonline.com/financing/crumbl-which-struggling-closures-tries-cake-concept?utm_source=Crumbl%2C%20which%20is%20struggling%20with%20closures%2C%20tries%20a%20cake%20concept&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
+    <summary>The treat chain, which has closed about 100 locations this year, has opened a temporary concept called Crumbl Cakes that sells 12 cake varieties in four sizes.</summary>
+    <published>2026-12-07T12:12:00+00:00</published>
+  </entry>
+  <entry>
     <id>215370</id>
     <title>ChowNow gets a reset from a new CEO</title>
-    <updated>2026-12-10T08:56:41.601904+00:00</updated>
+    <updated>2026-12-11T02:16:33.670269+00:00</updated>
     <link href="https://restaurantbusinessonline.com/technology/chownow-gets-reset-new-ceo?utm_source=ChowNow%20gets%20a%20reset%20from%20a%20new%20CEO&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
     <summary>Tech Check: The online ordering company tapped former TripAdvisor exec Kanika Soni to put a “fresh set of eyes” on the business. She saw a need for innovation.</summary>
     <published>2026-12-08T12:12:00+00:00</published>
@@ -178,39 +138,47 @@
   <entry>
     <id>215390</id>
     <title>As some cookie brands fall, a new contender enters the dessert space</title>
-    <updated>2026-12-10T08:56:41.601815+00:00</updated>
+    <updated>2026-12-11T02:16:33.670228+00:00</updated>
     <link href="https://restaurantbusinessonline.com/emerging-brands/some-cookie-brands-fall-new-contender-enters-dessert-space?utm_source=As%20some%20cookie%20brands%20fall%2C%20a%20new%20contender%20enters%20the%20dessert%20space&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
     <summary>Meet Batch &amp; Box, the latest investment from brand whisperer Bill Phelps. Can the playbook that built Dave's Hot Chicken, Blaze Pizza and more help this concept find the sweet spot?</summary>
     <published>2026-12-08T12:12:00+00:00</published>
   </entry>
   <entry>
-    <id>215389</id>
-    <title>From Catalonia to the coffeehouse: The legacy of molecular gastronomy</title>
-    <updated>2026-12-10T08:56:41.601720+00:00</updated>
-    <link href="https://restaurantbusinessonline.com/topics/catalonia-coffeehouse-legacy-molecular-gastronomy?utm_source=From%20Catalonia%20to%20the%20coffeehouse%3A%20The%20legacy%20of%20molecular%20gastronomy&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
-    <summary>Food Writer’s Diary: Spain Fusion’s New York roadshow highlighted how avant-garde techniques have become culinary tradition.</summary>
-    <published>2026-12-08T12:12:00+00:00</published>
-  </entry>
-  <entry>
-    <id>215363</id>
-    <title>McCormick chooses hojicha as the 2027 ‘Flavor of the Year’</title>
-    <updated>2026-12-10T08:56:41.601630+00:00</updated>
-    <link href="https://restaurantbusinessonline.com/beverage/mccormick-chooses-hojicha-2027-flavor-year?utm_source=McCormick%20chooses%20hojicha%20as%20the%202027%20%E2%80%98Flavor%20of%20the%20Year%E2%80%99&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
-    <summary>The roasted green tea, sometimes referred to as “the next matcha,” taps into the popularity of Japanese flavors and new beverage experiences.</summary>
-    <published>2026-12-08T12:12:00+00:00</published>
-  </entry>
-  <entry>
     <id>215380</id>
     <title>How one chef crafts two innovative menus at very different Boca Raton restaurants</title>
-    <updated>2026-12-10T08:56:41.601543+00:00</updated>
+    <updated>2026-12-11T02:16:33.670188+00:00</updated>
     <link href="https://restaurantbusinessonline.com/food/how-one-chef-crafts-two-innovative-menus-very-different-boca-raton-restaurants?utm_source=How%20one%20chef%20crafts%20two%20innovative%20menus%20at%20very%20different%20Boca%20Raton%20restaurants%20&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
     <summary>Menu Talk: Culinary director Michael Schenk develops craveable food for both health-focused Farmer’s Table and Chinese-inspired Red Pine.</summary>
     <published>2026-12-08T12:12:00+00:00</published>
   </entry>
   <entry>
+    <id>215363</id>
+    <title>McCormick chooses hojicha as the 2027 ‘Flavor of the Year’</title>
+    <updated>2026-12-11T02:16:33.670149+00:00</updated>
+    <link href="https://restaurantbusinessonline.com/beverage/mccormick-chooses-hojicha-2027-flavor-year?utm_source=McCormick%20chooses%20hojicha%20as%20the%202027%20%E2%80%98Flavor%20of%20the%20Year%E2%80%99&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
+    <summary>The roasted green tea, sometimes referred to as “the next matcha,” taps into the popularity of Japanese flavors and new beverage experiences.</summary>
+    <published>2026-12-08T12:12:00+00:00</published>
+  </entry>
+  <entry>
+    <id>215389</id>
+    <title>From Catalonia to the coffeehouse: The legacy of molecular gastronomy</title>
+    <updated>2026-12-11T02:16:33.670107+00:00</updated>
+    <link href="https://restaurantbusinessonline.com/topics/catalonia-coffeehouse-legacy-molecular-gastronomy?utm_source=From%20Catalonia%20to%20the%20coffeehouse%3A%20The%20legacy%20of%20molecular%20gastronomy&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
+    <summary>Food Writer’s Diary: Spain Fusion’s New York roadshow highlighted how avant-garde techniques have become culinary tradition.</summary>
+    <published>2026-12-08T12:12:00+00:00</published>
+  </entry>
+  <entry>
+    <id>215411</id>
+    <title>Is it time for restaurants to rethink the value war?</title>
+    <updated>2026-12-11T02:16:33.670067+00:00</updated>
+    <link href="https://restaurantbusinessonline.com/financing/it-time-restaurants-rethink-value-war?utm_source=Is%20it%20time%20for%20restaurants%20to%20rethink%20the%20value%20war%3F&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
+    <summary>The Bottom Line: The restaurant industry has been fighting a discount war for three years now, with little impact on traffic. And margins are down. But operators believe value is still important.</summary>
+    <published>2026-12-09T12:12:00+00:00</published>
+  </entry>
+  <entry>
     <id>215438</id>
     <title>Willie's Grill &amp; Icehouse kicks off crawfish season early to get the party started</title>
-    <updated>2026-12-10T08:56:41.601454+00:00</updated>
+    <updated>2026-12-11T02:16:33.670025+00:00</updated>
     <link href="https://restaurantbusinessonline.com/food/willies-grill-icehouse-kicks-crawfish-season-early-get-party-started?utm_source=Willie%27s%20Grill%20%26%20Icehouse%20kicks%20off%20crawfish%20season%20early%20to%20get%20the%20party%20started&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
     <summary>Behind the Menu: The Houston-based chain debuts Crawfish Queso and brings back Crawfish Étouffée to add celebratory Cajun spirit to the holidays and beyond.</summary>
     <published>2026-12-09T12:12:00+00:00</published>
@@ -218,23 +186,15 @@
   <entry>
     <id>215422</id>
     <title>Why the value wars may continue in 2027</title>
-    <updated>2026-12-10T08:56:41.601353+00:00</updated>
+    <updated>2026-12-11T02:16:33.669984+00:00</updated>
     <link href="https://restaurantbusinessonline.com/financing/why-value-wars-may-continue-2027?utm_source=Why%20the%20value%20wars%20may%20continue%20in%202027&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
     <summary>A Deeper Dive: Mark Wasilefsky, head of restaurant and franchise finance with TD Bank, joins the weekly restaurant finance podcast to talk about its survey of operators and what to expect next year.</summary>
     <published>2026-12-09T12:12:00+00:00</published>
   </entry>
   <entry>
-    <id>215411</id>
-    <title>Is it time for restaurants to rethink the value war?</title>
-    <updated>2026-12-10T08:56:41.601252+00:00</updated>
-    <link href="https://restaurantbusinessonline.com/financing/it-time-restaurants-rethink-value-war?utm_source=Is%20it%20time%20for%20restaurants%20to%20rethink%20the%20value%20war%3F&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
-    <summary>The Bottom Line: The restaurant industry has been fighting a discount war for three years now, with little impact on traffic. And margins are down. But operators believe value is still important.</summary>
-    <published>2026-12-09T12:12:00+00:00</published>
-  </entry>
-  <entry>
     <id>215439</id>
     <title>Ben's Friends co-founder is looking to hand over the reins</title>
-    <updated>2026-12-10T08:56:41.601103+00:00</updated>
+    <updated>2026-12-11T02:16:33.669941+00:00</updated>
     <link href="https://restaurantbusinessonline.com/workforce/bens-friends-co-founder-looking-hand-over-reins?utm_source=Ben%27s%20Friends%20co-founder%20is%20looking%20to%20hand%20over%20the%20reins&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
     <summary>After a decade of helping foodservice professionals battle addiction, Mickey Bakst wants the group to reach the next level. But he's ready to let someone else take it there.</summary>
     <published>2026-12-09T12:12:00+00:00</published>
@@ -242,9 +202,49 @@
   <entry>
     <id>215267</id>
     <title>Gen Z consumers won’t be won over by low prices alone</title>
-    <updated>2026-12-10T08:56:41.600951+00:00</updated>
+    <updated>2026-12-11T02:16:33.669878+00:00</updated>
     <link href="https://restaurantbusinessonline.com/consumer-trends/gen-z-consumers-wont-be-won-over-low-prices-alone?utm_source=Gen%20Z%20consumers%20won%E2%80%99t%20be%20won%20over%20by%20low%20prices%20alone&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
     <summary>As restaurant chains lean on discounts to win back cost-conscious diners, Technomic research shows younger consumers are redefining value.</summary>
     <published>2026-12-09T12:12:00+00:00</published>
+  </entry>
+  <entry>
+    <id>215450</id>
+    <title>Yes, low-income consumers are cutting back, but so is everyone else</title>
+    <updated>2026-12-11T02:16:33.669836+00:00</updated>
+    <link href="https://restaurantbusinessonline.com/financing/yes-low-income-consumers-are-cutting-back-so-everyone-else?utm_source=Yes%2C%20low-income%20consumers%20are%20cutting%20back%2C%20but%20so%20is%20everyone%20else&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
+    <summary>The Bottom Line: Technomic data shows that the lowest-income consumers have cut back on dining the most in recent years. But those cuts are more broad-based than many think.</summary>
+    <published>2026-12-10T12:12:00+00:00</published>
+  </entry>
+  <entry>
+    <id>215443</id>
+    <title>DoorDash and Grubhub stake claims in agentic ordering race</title>
+    <updated>2026-12-11T02:16:33.669795+00:00</updated>
+    <link href="https://restaurantbusinessonline.com/technology/doordash-grubhub-stake-claims-agentic-ordering-race?utm_source=DoorDash%20and%20Grubhub%20stake%20claims%20in%20agentic%20ordering%20race&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
+    <summary>The delivery apps now integrate with the AI agents Muse and Instinct, allowing customers to connect their accounts. They said it makes ordering easier and more stable.</summary>
+    <published>2026-12-10T12:12:00+00:00</published>
+  </entry>
+  <entry>
+    <id>215453</id>
+    <title>Inside the last-ditch effort to save hemp-based THC beverages</title>
+    <updated>2026-12-11T02:16:33.669751+00:00</updated>
+    <link href="https://restaurantbusinessonline.com/beverage/inside-last-ditch-effort-save-hemp-based-thc-beverages?utm_source=Inside%20the%20last-ditch%20effort%20to%20save%20hemp-based%20THC%20beverages&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
+    <summary>THC beverages could have had a future in foodservice, but if last year’s federal funding bill is passed on Dec. 11, the vast majority of them will be made illegal.</summary>
+    <published>2026-12-10T12:12:00+00:00</published>
+  </entry>
+  <entry>
+    <id>215451</id>
+    <title>Casey’s bet on Pan Pizza is paying off so far</title>
+    <updated>2026-12-11T02:16:33.669705+00:00</updated>
+    <link href="https://restaurantbusinessonline.com/food/caseys-bet-pan-pizza-paying-so-far?utm_source=Casey%E2%80%99s%20bet%20on%20Pan%20Pizza%20is%20paying%20off%20so%20far&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
+    <summary>The convenience store launched the new crust in October, which helped yield its biggest pizza day ever.</summary>
+    <published>2026-12-10T12:12:00+00:00</published>
+  </entry>
+  <entry>
+    <id>215444</id>
+    <title>Feds eye black box of third-party delivery pricing</title>
+    <updated>2026-12-11T02:16:33.669642+00:00</updated>
+    <link href="https://restaurantbusinessonline.com/technology/feds-eye-black-box-third-party-delivery-pricing?utm_source=Feds%20eye%20black%20box%20of%20third-party%20delivery%20pricing&amp;utm_medium=rb-feed&amp;utm_campaign=RSS-Feeds"/>
+    <summary>Regulators are stepping up scrutiny of digital pricing, with food delivery one part of a broader consumer protection effort. But improving transparency may be more realistic than bringing down costs.</summary>
+    <published>2026-12-11T12:12:00+00:00</published>
   </entry>
 </feed>

@@ -2,87 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:foodnavigator</id>
   <title>FoodNavigator USA</title>
-  <updated>2026-12-10T08:56:42.125949+00:00</updated>
+  <updated>2026-12-11T02:16:34.652514+00:00</updated>
   <link href="file:///feeds/foodnavigator.xml" rel="self"/>
   <link href="https://www.foodnavigator-usa.com/arc/outboundfeeds/rss/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: food / Mode: rss</subtitle>
   <entry>
-    <id>https://www.foodmanufacture.co.uk/Article/2026/12/08/nestle-hit-by-suspected-cyberattack-after-80m-ransom-demand/</id>
-    <title>Nestlé investigates cyberattack as ransomware gang demands $80M</title>
-    <updated>2026-12-10T08:56:42.127889+00:00</updated>
-    <link href="https://www.foodmanufacture.co.uk/Article/2026/12/08/nestle-hit-by-suspected-cyberattack-after-80m-ransom-demand/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Nestlé investigates cyberattack as ransomware gang demands $80M</summary>
-    <published>2026-12-08T10:25:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/08/nestle-investigates-cyberattack-amid-ransom-claim/</id>
-    <title>Nestlé cyberattack: What we know so far</title>
-    <updated>2026-12-10T08:56:42.127805+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/08/nestle-investigates-cyberattack-amid-ransom-claim/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Nestlé investigates cybersecurity incident amid reports of $80m ransom demand. The food and beverage giant says operations remain unaffected, but questions remain over the scope of the breach and potential impact on data and systems.</summary>
-    <published>2026-12-08T10:30:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/08/sweet-proteins-gain-regulatory-wins-but-scale-and-cost-remain-hurdles/</id>
-    <title>Sweet proteins show promise, but the path to sugar parity remains long</title>
-    <updated>2026-12-10T08:56:42.127718+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/08/sweet-proteins-gain-regulatory-wins-but-scale-and-cost-remain-hurdles/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Backed by recent regulatory wins and growing manufacturing capacity, sweet proteins are edging toward the mainstream, but their success will depend on whether producers can scale quickly enough to compete with established sweeteners.</summary>
-    <published>2026-12-08T13:26:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/08/heinz-mms-kraft-top-yougov-food-brand-rankings/</id>
-    <title>Heinz, M&amp;M’s, Kraft, Lay’s and Doritos lead YouGov’s CPG food brand rankings</title>
-    <updated>2026-12-10T08:56:42.127632+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/08/heinz-mms-kraft-top-yougov-food-brand-rankings/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Heinz leads YouGov's 2026 ranking of US food brands consumers would consider buying, ahead of M&amp;M's, Kraft, Lay's, Doritos, Land O'Lakes and Cheerios.</summary>
-    <published>2026-12-08T13:26:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/08/walmart-seeks-to-grow-its-grocery-market-share/</id>
-    <title>Walmart tests 3 strategies to win more of consumers’ grocery spending</title>
-    <updated>2026-12-10T08:56:42.127546+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/08/walmart-seeks-to-grow-its-grocery-market-share/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Walmart is targeting grocery market share growth with lower prices, faster delivery, its AI shopping assistant Sparky and a bundled Walmart+ and Sam’s Club Plus membership.</summary>
-    <published>2026-12-08T13:27:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.confectionerynews.com/Article/2026/12/08/barry-callebaut-appoints-philippe-huet-to-lead-global-cocoa-amid-market-turmoil/</id>
-    <title>Barry Callebaut appoints industry heavyweight as cocoa pressures mount</title>
-    <updated>2026-12-10T08:56:42.127463+00:00</updated>
-    <link href="https://www.confectionerynews.com/Article/2026/12/08/barry-callebaut-appoints-philippe-huet-to-lead-global-cocoa-amid-market-turmoil/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Barry Callebaut appoints Philippe Huet to lead global cocoa business as the industry grapples with supply constraints, record price volatility and mounting sustainability pressures across the cocoa value chain.</summary>
-    <published>2026-12-08T14:02:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/08/danone-usa-mars-launch-5-year-regenerative-dairy-partnership/</id>
-    <title>Danone USA, Mars launch regenerative dairy partnership</title>
-    <updated>2026-12-10T08:56:42.127379+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/08/danone-usa-mars-launch-5-year-regenerative-dairy-partnership/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Danone USA and Mars' five-year pilot program will implement regenerative agriculture practices across two farms that supply milk and cream for its products.</summary>
-    <published>2026-12-08T15:19:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dairyreporter.com/Article/2026/12/08/raw-milk-misinformation-on-tiktok-and-instagram-raises-public-health-concerns-us-study-finds/</id>
-    <title>Raw milk misinformation on TikTok and Instagram raises public health concerns</title>
-    <updated>2026-12-10T08:56:42.127293+00:00</updated>
-    <link href="https://www.dairyreporter.com/Article/2026/12/08/raw-milk-misinformation-on-tiktok-and-instagram-raises-public-health-concerns-us-study-finds/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Raw milk misinformation on TikTok and Instagram raises public health concerns</summary>
-    <published>2026-12-08T15:56:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/08/eu-china-trade-tension-exposes-ingredient-risks/</id>
-    <title>China’s grip on food ingredient supply: How vulnerable is Europe?</title>
-    <updated>2026-12-10T08:56:42.127196+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/08/eu-china-trade-tension-exposes-ingredient-risks/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Europe's food industry is heavily reliant on Chinese ingredient supplies, leaving manufacturers exposed as EU-China trade tensions escalate and supply chain risks grow</summary>
-    <published>2026-12-08T16:15:03+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/08/early-christmas-food-does-it-pay-off/</id>
     <title>Can early Christmas food cause festive fatigue?</title>
-    <updated>2026-12-10T08:56:42.127095+00:00</updated>
+    <updated>2026-12-11T02:16:34.653490+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/08/early-christmas-food-does-it-pay-off/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>Many supermarkets release Christmas food long before the Christmas season itself begins. Does this pay off for retailers and food companies?</summary>
     <published>2026-12-08T17:11:04+00:00</published>
@@ -90,7 +18,7 @@
   <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/09/202526-review-ii-five-forces-reshaping-the-food-operating-landscape/</id>
     <title>2025–26 review II: Five forces reshaping the food operating landscape</title>
-    <updated>2026-12-10T08:56:42.127011+00:00</updated>
+    <updated>2026-12-11T02:16:34.653450+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/09/202526-review-ii-five-forces-reshaping-the-food-operating-landscape/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>Climate risks, regulatory changes and new technologies are pushing food manufacturers to rethink how they source ingredients, develop products and run their businesses.</summary>
     <published>2026-12-09T01:33:01+00:00</published>
@@ -98,7 +26,7 @@
   <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/09/a-look-back-our-top-10-stories-on-the-iran-war-this-year/</id>
     <title>Iran war fallout: 10 stories that shaped the global food sector this year</title>
-    <updated>2026-12-10T08:56:42.126927+00:00</updated>
+    <updated>2026-12-11T02:16:34.653409+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/09/a-look-back-our-top-10-stories-on-the-iran-war-this-year/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>We take a look back at the impacts that the Iran war has had on the food industry since Day 1.</summary>
     <published>2026-12-09T01:34:26+00:00</published>
@@ -106,7 +34,7 @@
   <entry>
     <id>https://www.foodmanufacture.co.uk/Article/2026/12/09/how-supreme-is-reinventing-slimfast-beyond-weight-loss/</id>
     <title>Inside SlimFast’s reinvention</title>
-    <updated>2026-12-10T08:56:42.126842+00:00</updated>
+    <updated>2026-12-11T02:16:34.653368+00:00</updated>
     <link href="https://www.foodmanufacture.co.uk/Article/2026/12/09/how-supreme-is-reinventing-slimfast-beyond-weight-loss/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>Inside SlimFast’s reinvention</summary>
     <published>2026-12-09T07:00:00+00:00</published>
@@ -114,7 +42,7 @@
   <entry>
     <id>https://www.bakeryandsnacks.com/Article/2026/12/09/uk-hfss-update-the-cost-of-changing-nutrition-scores/</id>
     <title>What will Britain’s new snack rules cost?</title>
-    <updated>2026-12-10T08:56:42.126754+00:00</updated>
+    <updated>2026-12-11T02:16:34.653327+00:00</updated>
     <link href="https://www.bakeryandsnacks.com/Article/2026/12/09/uk-hfss-update-the-cost-of-changing-nutrition-scores/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>Britain’s proposed nutrient profiling update could mean fresh costs for food manufacturers, with industry and government estimates sharply at odds.</summary>
     <published>2026-12-09T08:53:43+00:00</published>
@@ -122,7 +50,7 @@
   <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/09/nestles-deep-tech-revolution-ai-robotics-and-the-future-of-food/</id>
     <title>Nestlé’s deep tech investment marks new era for Big Food</title>
-    <updated>2026-12-10T08:56:42.126665+00:00</updated>
+    <updated>2026-12-11T02:16:34.653288+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/09/nestles-deep-tech-revolution-ai-robotics-and-the-future-of-food/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>Nestlé is investing in AI, robotics and deep tech to transform food and beverage manufacturing. But do these advancements leave the world's biggest CPG vulnerable to cyber attacks?</summary>
     <published>2026-12-09T12:06:22+00:00</published>
@@ -130,7 +58,7 @@
   <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/09/ai-grocery-shopping-37-of-us-adults-use-it-nfra-survey/</id>
     <title>Gen Z drives AI grocery use as 37% of US adults turn to the tech</title>
-    <updated>2026-12-10T08:56:42.126577+00:00</updated>
+    <updated>2026-12-11T02:16:34.653249+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/09/ai-grocery-shopping-37-of-us-adults-use-it-nfra-survey/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>More than a third of US adults used AI for grocery decisions in six months, and 53% of Gen Z did, per an NFRA-commissioned Morning Consult survey.</summary>
     <published>2026-12-09T14:36:05+00:00</published>
@@ -138,7 +66,7 @@
   <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/09/maha-and-the-future-of-food-as-medicine-in-the-us/</id>
     <title>MAHA’s food agenda: Turning political momentum into lasting change</title>
-    <updated>2026-12-10T08:56:42.126490+00:00</updated>
+    <updated>2026-12-11T02:16:34.653209+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/09/maha-and-the-future-of-food-as-medicine-in-the-us/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>MAHA is boosting food-as-medicine momentum in the US. But can policymakers redirect healthcare spending, improve food procurement and make healthy food more affordable?</summary>
     <published>2026-12-09T14:42:23+00:00</published>
@@ -146,7 +74,7 @@
   <entry>
     <id>https://www.confectionerynews.com/Article/2026/12/09/mars-and-nestle-team-up-to-tackle-flexible-plastic-packaging/</id>
     <title>Mars and Nestlé join forces to reinvent flexible packaging</title>
-    <updated>2026-12-10T08:56:42.126401+00:00</updated>
+    <updated>2026-12-11T02:16:34.653171+00:00</updated>
     <link href="https://www.confectionerynews.com/Article/2026/12/09/mars-and-nestle-team-up-to-tackle-flexible-plastic-packaging/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>Mars is accelerating efforts to reduce flexible plastic packaging waste through new materials, real-world trials and collaboration with Nestlé, PepsiCo and Unilever.</summary>
     <published>2026-12-09T16:18:38+00:00</published>
@@ -154,7 +82,7 @@
   <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/09/food-ingredients-at-risk-in-2027/</id>
     <title>Which ingredients will be most at risk in 2027?</title>
-    <updated>2026-12-10T08:56:42.126297+00:00</updated>
+    <updated>2026-12-11T02:16:34.653132+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/09/food-ingredients-at-risk-in-2027/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>The food industry faces a tough year in 2027, with the impacts of climate change, supply shocks from war, and the current 'super El Niño', the worst effects of which may be felt in the early months of the year. From cocoa to palm oil to sugar, which ingredients are most at risk?</summary>
     <published>2026-12-09T16:51:38+00:00</published>
@@ -162,9 +90,81 @@
   <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/09/scientists-challenge-ultra-processed-food-policy-approach/</id>
     <title>Experts warn against demonising all processed foods</title>
-    <updated>2026-12-10T08:56:42.126154+00:00</updated>
+    <updated>2026-12-11T02:16:34.653094+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/09/scientists-challenge-ultra-processed-food-policy-approach/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>Experts behind the Rome Declaration challenge UPF-focused policy, arguing nutrient profiling should prioritise composition, evidence and outcomes</summary>
     <published>2026-12-09T18:06:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/10/nestle-confirms-employee-and-consumer-data-stolen-in-cyberattack/</id>
+    <title>Nestlé confirms hackers stole sensitive data in cyberattack</title>
+    <updated>2026-12-11T02:16:34.653055+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/10/nestle-confirms-employee-and-consumer-data-stolen-in-cyberattack/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>Nestlé confirms hackers accessed sensitive employee, consumer and partner data in a cyberattack, raising concerns over the scale and business impact of the breach.</summary>
+    <published>2026-12-10T09:37:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/10/campbells-q1-earnings-beat-amid-cost-and-sales-pressures/</id>
+    <title>Campbell’s earnings beat masks ongoing CPG industry pressures</title>
+    <updated>2026-12-11T02:16:34.653016+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/10/campbells-q1-earnings-beat-amid-cost-and-sales-pressures/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>Campbell’s beat Q1 earnings estimates, but freight inflation, weak snack sales and pricing pressures highlight challenges facing the food maker and broader CPG industry.</summary>
+    <published>2026-12-10T11:36:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/10/snap-household-participation-drops-165-circanas-cpg-strategy/</id>
+    <title>SNAP participation plummets, forcing CPG and retailers to rethink strategy</title>
+    <updated>2026-12-11T02:16:34.652976+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/10/snap-household-participation-drops-165-circanas-cpg-strategy/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>State SNAP waivers are pulling EBT dollars from soda and candy toward meal ingredients. Circana explains what it means for CPG.</summary>
+    <published>2026-12-10T11:41:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/10/uk-food-exports-hit-record-low/</id>
+    <title>UK food exports fall to lowest level on record</title>
+    <updated>2026-12-11T02:16:34.652936+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/10/uk-food-exports-hit-record-low/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>UK food exports fall to record lows as imports remain historically high, pushing the food and drink trade deficit to a record £31bn.</summary>
+    <published>2026-12-10T12:34:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/10/how-the-food-and-beverage-industry-will-change-by-2036/</id>
+    <title>Food and beverage braces for a decade of change</title>
+    <updated>2026-12-11T02:16:34.652873+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/10/how-the-food-and-beverage-industry-will-change-by-2036/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>Discover the biggest challenges facing the global food and beverage industry, and how AI, supply chain disruption and rising costs will reshape manufacturing by 2030.</summary>
+    <published>2026-12-10T12:56:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/10/eu-proposes-poultry-cage-ban/</id>
+    <title>EU proposes ban on cages for poultry</title>
+    <updated>2026-12-11T02:16:34.652830+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/10/eu-proposes-poultry-cage-ban/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>The EU has proposed a regulation which would ban the use of cages for farming poultry, as well as the premature killing of chicks in some cases. This comes as several EU Member States have implemented bans of their own.</summary>
+    <published>2026-12-10T13:16:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.confectionerynews.com/Article/2026/12/10/ferrero-and-warner-bros-team-up-for-harry-potter-kinder-joy/</id>
+    <title>Ferrero and Warner Bros give Kinder a magical makeover</title>
+    <updated>2026-12-11T02:16:34.652787+00:00</updated>
+    <link href="https://www.confectionerynews.com/Article/2026/12/10/ferrero-and-warner-bros-team-up-for-harry-potter-kinder-joy/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>Ferrero teams up with Warner Bros to launch Harry Potter Kinder Joy collectables, tapping into nostalgia and the growing confectionery entertainment trend.</summary>
+    <published>2026-12-10T16:18:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/10/pepsico-uses-sound-to-assess-regenerative-agriculture-soil-health/</id>
+    <title>PepsiCo uses sound to assess soil health for regenerative agriculture</title>
+    <updated>2026-12-11T02:16:34.652741+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/10/pepsico-uses-sound-to-assess-regenerative-agriculture-soil-health/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>According to technology provider Soil Acoustics, which gauges soil health through the noise and vibrations of invertebrate activity, "healthy soil is noisy soil". PepsiCo, working with Soil Acoustics, has found that soil from fields farmed using practices associated with regenerative agriculture is "noisier" than that of conventionally farmed fields.</summary>
+    <published>2026-12-10T17:10:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/11/how-could-the-proposed-ultra-processed-food-definition-shape-policy/</id>
+    <title>Proposed ultra-processed food definition could trigger wider policy implications</title>
+    <updated>2026-12-11T02:16:34.652679+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/11/how-could-the-proposed-ultra-processed-food-definition-shape-policy/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>The US proposed ultra-processed food definition is intended for research, but experts say it could influence state laws, food labeling and litigation.</summary>
+    <published>2026-12-11T00:13:25+00:00</published>
   </entry>
 </feed>

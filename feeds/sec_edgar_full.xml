@@ -2,249 +2,249 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:sec_edgar_full</id>
   <title>SEC EDGAR - Form 8-K (full-text via API)</title>
-  <updated>2026-12-10T08:56:29.191897+00:00</updated>
+  <updated>2026-12-11T02:16:18.053981+00:00</updated>
   <link href="file:///feeds/sec_edgar_full.xml" rel="self"/>
   <link href="https://efts.sec.gov/LATEST/search-index" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: government / Mode: api</subtitle>
   <entry>
-    <id>edgar:000162828026078197</id>
-    <title>DLH Holdings Corp.  (DLHC)  (CIK 0000785557) - 8-K</title>
-    <updated>2026-12-10T08:56:29.193187+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000785557&amp;type=8-K"/>
-    <summary>0001628280-26-078197:dlhc-20261209.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000162828026078313</id>
+    <title>CASTLE BIOSCIENCES INC  (CSTL)  (CIK 0001447362) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054601+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001447362&amp;type=8-K"/>
+    <summary>0001628280-26-078313:cstl-20261209.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000162828026078200</id>
-    <title>Alliance Laundry Holdings Inc.  (ALH)  (CIK 0001317685) - 8-K</title>
-    <updated>2026-12-10T08:56:29.193128+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001317685&amp;type=8-K"/>
-    <summary>0001628280-26-078200:all-20261207.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000162828026078322</id>
+    <title>Philip Morris International Inc.  (PM)  (CIK 0001413329) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054588+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001413329&amp;type=8-K"/>
+    <summary>0001628280-26-078322:pm-20261210.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000162828026078203</id>
-    <title>Lucky Strike Entertainment Corp  (LUCK)  (CIK 0001840572) - 8-K</title>
-    <updated>2026-12-10T08:56:29.193088+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001840572&amp;type=8-K"/>
-    <summary>0001628280-26-078203:bowl-20261208.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000162828026078384</id>
+    <title>Carlyle Credit Income Fund  (CCID, CCIF)  (CIK 0001517767) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054574+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001517767&amp;type=8-K"/>
+    <summary>0001628280-26-078384:ccif-20261210.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000162828026078223</id>
-    <title>Oil-Dri Corp of America  (ODC)  (CIK 0000074046) - 8-K</title>
-    <updated>2026-12-10T08:56:29.193054+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000074046&amp;type=8-K"/>
-    <summary>0001628280-26-078223:odc-20261208.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000162828026078385</id>
+    <title>MONOLITHIC POWER SYSTEMS, INC.  (MPWR)  (CIK 0001280452) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054559+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001280452&amp;type=8-K"/>
+    <summary>0001628280-26-078385:mpwr-20261210.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000162828026078226</id>
-    <title>ADT Inc.  (ADT)  (CIK 0001703056) - 8-K</title>
-    <updated>2026-12-10T08:56:29.193020+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001703056&amp;type=8-K"/>
-    <summary>0001628280-26-078226:adt-20261208.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000162828026078396</id>
+    <title>GeneDx Holdings Corp.  (WGS)  (CIK 0001818331) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054545+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001818331&amp;type=8-K"/>
+    <summary>0001628280-26-078396:wgs-20261209.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000165856626000128</id>
-    <title>Permian Resources Corp  (PR)  (CIK 0001658566) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192987+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001658566&amp;type=8-K"/>
-    <summary>0001658566-26-000128:pr-20261203.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000162828026078397</id>
+    <title>Marvell Technology, Inc.  (MRVL)  (CIK 0001835632) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054531+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001835632&amp;type=8-K"/>
+    <summary>0001628280-26-078397:mrvl-20261210.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000166357726000385</id>
-    <title>Stewards, Inc.  (SWRD)  (CIK 0001795851) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192953+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001795851&amp;type=8-K"/>
-    <summary>0001663577-26-000385:swrd_8k120926.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000162828026078398</id>
+    <title>Stitch Fix, Inc.  (SFIX)  (CIK 0001576942) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054514+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001576942&amp;type=8-K"/>
+    <summary>0001628280-26-078398:sfix-20261210.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000167054126000153</id>
-    <title>Adient plc  (ADNT)  (CIK 0001670541) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192918+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001670541&amp;type=8-K"/>
-    <summary>0001670541-26-000153:adnt-20261209.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000162828026078399</id>
+    <title>Limbach Holdings, Inc.  (LMB)  (CIK 0001606163) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054500+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001606163&amp;type=8-K"/>
+    <summary>0001628280-26-078399:lmb-20261209.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000167564426000093</id>
-    <title>FVCBankcorp, Inc.  (FVCB)  (CIK 0001675644) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192883+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001675644&amp;type=8-K"/>
-    <summary>0001675644-26-000093:fvcb-20261208.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000162828026078401</id>
+    <title>ERIE INDEMNITY CO  (ERIE)  (CIK 0000922621) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054486+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000922621&amp;type=8-K"/>
+    <summary>0001628280-26-078401:erie-20261204.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000168316826009371</id>
-    <title>United KSK Corp  (UKSK)  (CIK 0001439264) - 8-K/A</title>
-    <updated>2026-12-10T08:56:29.192842+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001439264&amp;type=8-K"/>
-    <summary>0001683168-26-009371:unitedksk_8ka1.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000162828026078403</id>
+    <title>BILL Holdings, Inc.  (BILL)  (CIK 0001786352) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054470+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001786352&amp;type=8-K"/>
+    <summary>0001628280-26-078403:bill-20261210.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000168316826009383</id>
-    <title>Sonoma Pharmaceuticals, Inc.  (SNOA)  (CIK 0001367083) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192807+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001367083&amp;type=8-K"/>
-    <summary>0001683168-26-009383:sonoma_8k.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000162828026078424</id>
+    <title>GOODYEAR TIRE &amp; RUBBER CO /OH/  (GT)  (CIK 0000042582) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054455+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000042582&amp;type=8-K"/>
+    <summary>0001628280-26-078424:gt-20261207.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000169058526000051</id>
-    <title>Dianthus Therapeutics, Inc. /DE/  (DNTH)  (CIK 0001690585) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192772+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001690585&amp;type=8-K"/>
-    <summary>0001690585-26-000051:dnth-20261209.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000162828026078453</id>
+    <title>Bakkt, Inc.  (BKKT)  (CIK 0001820302) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054440+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001820302&amp;type=8-K"/>
+    <summary>0001628280-26-078453:bakkt-20261209.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000169295126000238</id>
-    <title>Cottonwood Communities, Inc.  (CIK 0001692951) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192737+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001692951&amp;type=8-K"/>
-    <summary>0001692951-26-000238:cci-20261203.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000163411726000129</id>
+    <title>Barnes &amp; Noble Education, Inc.  (BNED)  (CIK 0001634117) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054424+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001634117&amp;type=8-K"/>
+    <summary>0001634117-26-000129:bned-20261206.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000173016826000089</id>
-    <title>Broadcom Inc.  (AVGO)  (CIK 0001730168) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192702+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001730168&amp;type=8-K"/>
-    <summary>0001730168-26-000089:avgo-20261209.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000165495426010486</id>
+    <title>Federal Home Loan Bank of New York  (CIK 0001329842) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054409+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001329842&amp;type=8-K"/>
+    <summary>0001654954-26-010486:fhlbny_8k.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000176401326000138</id>
-    <title>Immunovant, Inc.  (IMVT)  (CIK 0001764013) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192668+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001764013&amp;type=8-K"/>
-    <summary>0001764013-26-000138:imvt-20261209.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000168316826009393</id>
+    <title>Forward Industries, Inc.  (FWDI)  (CIK 0000038264) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054393+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000038264&amp;type=8-K"/>
+    <summary>0001683168-26-009393:forward_8k.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000176962826000490</id>
-    <title>CoreWeave, Inc.  (CRWV)  (CIK 0001769628) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192633+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001769628&amp;type=8-K"/>
-    <summary>0001769628-26-000490:crwv-20261207.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000168316826009414</id>
+    <title>FRANKLIN WIRELESS CORP  (FKWL)  (CIK 0000722572) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054376+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000722572&amp;type=8-K"/>
+    <summary>0001683168-26-009414:franklin_8k.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000182912626013251</id>
-    <title>Vesicor Therapeutics Holdings, Inc.  (VESI)  (CIK 0002000775) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192599+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0002000775&amp;type=8-K"/>
-    <summary>0001829126-26-013251:vesicortherapeutics_8k.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000168316826009415</id>
+    <title>INSEEGO CORP.  (INSG)  (CIK 0001022652) - 8-K/A</title>
+    <updated>2026-12-11T02:16:18.054360+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001022652&amp;type=8-K"/>
+    <summary>0001683168-26-009415:inseego_8ka.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000182912626013264</id>
-    <title>STARRY SEA ACQUISITION CORP  (SSEA, SSEAR, SSEAU)  (CIK 0002059165) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192565+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0002059165&amp;type=8-K"/>
-    <summary>0001829126-26-013264:starryseaacq_8k.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000168316826009417</id>
+    <title>ACTUATE THERAPEUTICS, INC.  (ACTU)  (CIK 0001652935) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054344+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001652935&amp;type=8-K"/>
+    <summary>0001683168-26-009417:actuate_8k.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000182912626013270</id>
-    <title>Sound Point Meridian Capital, Inc.  (SPMA, SPMC, SPME)  (CIK 0001930147) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192531+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001930147&amp;type=8-K"/>
-    <summary>0001829126-26-013270:soundpoint_8k.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000170364426000048</id>
+    <title>Granite Point Mortgage Trust Inc.  (GPMT, GPMTP, GPMT-PA)  (CIK 0001703644) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054329+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001703644&amp;type=8-K"/>
+    <summary>0001703644-26-000048:gpmt-20261207.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000183319726000041</id>
-    <title>Latham Group, Inc.  (SWIM)  (CIK 0001833197) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192498+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001833197&amp;type=8-K"/>
-    <summary>0001833197-26-000041:swim-20261209.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000173112226001524</id>
+    <title>Sadot Group Inc.  (SDOT)  (CIK 0001701756) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054313+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001701756&amp;type=8-K"/>
+    <summary>0001731122-26-001524:e8115_8k.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000183437626000062</id>
-    <title>InnovAge Holding Corp.  (INNV)  (CIK 0001834376) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192464+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001834376&amp;type=8-K"/>
-    <summary>0001834376-26-000062:innv-20261209.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000173112226001526</id>
+    <title>Endovia Health Sciences, Inc.  (EDVA)  (CIK 0001553788) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054298+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001553788&amp;type=8-K"/>
+    <summary>0001731122-26-001526:e8114_8k.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000183687526000100</id>
-    <title>Nuvve Holding Corp.  (NVVE)  (CIK 0001836875) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192429+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001836875&amp;type=8-K"/>
-    <summary>0001836875-26-000100:nvve-20261125.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000181643126000088</id>
+    <title>Quantum-Si Inc  (QSI)  (CIK 0001816431) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054282+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001816431&amp;type=8-K"/>
+    <summary>0001816431-26-000088:qsi-20261210.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000185574726000077</id>
-    <title>Blend Labs, Inc.  (BLND)  (CIK 0001855747) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192394+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001855747&amp;type=8-K"/>
-    <summary>0001855747-26-000077:blnd-20261209.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000182912626013313</id>
+    <title>Nexalin Technology, Inc.  (NXL)  (CIK 0001527352) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054266+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001527352&amp;type=8-K"/>
+    <summary>0001829126-26-013313:nexalintech_8k.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000185868126000074</id>
-    <title>Apollo Global Management, Inc.  (APO, APOS)  (CIK 0001858681) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192360+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001858681&amp;type=8-K"/>
-    <summary>0001858681-26-000074:apo-20261208.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000182912626013357</id>
+    <title>NEONC TECHNOLOGIES HOLDINGS, INC.  (NTHI)  (CIK 0001979414) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054250+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001979414&amp;type=8-K"/>
+    <summary>0001829126-26-013357:neonctechnologies_8k.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000186827526000125</id>
-    <title>Constellation Energy Corp  (CEG)  (CIK 0001868275) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192320+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001868275&amp;type=8-K"/>
-    <summary>0001868275-26-000125:ceg-20261209.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000182912626013358</id>
+    <title>Berto Acquisition Corp.  (TACO, TACOU, TACOW)  (CIK 0002033122) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054232+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0002033122&amp;type=8-K"/>
+    <summary>0001829126-26-013358:bertoacquisition_8k.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000187417826000076</id>
-    <title>Rivian Automotive, Inc. / DE  (RIVN)  (CIK 0001874178) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192283+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001874178&amp;type=8-K"/>
-    <summary>0001874178-26-000076:rivn-20261208.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000182912626013362</id>
+    <title>Vivakor, Inc.  (VIVK)  (CIK 0001450704) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054207+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001450704&amp;type=8-K"/>
+    <summary>0001829126-26-013362:vivakor_8k.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000188066126000067</id>
-    <title>TPG Inc.  (TPG, TPGXL)  (CIK 0001880661) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192238+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001880661&amp;type=8-K"/>
-    <summary>0001880661-26-000067:tpg-20261208.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000182912626013364</id>
+    <title>Hall Chadwick Acquisition Corp  (HCAC, HCACR, HCACU)  (CIK 0002079013) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054182+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0002079013&amp;type=8-K"/>
+    <summary>0001829126-26-013364:hallchadwick_8k.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000188852426022415</id>
-    <title>JPMCC Commercial Mortgage Securities Trust 2016-JP3  (CIK 0001683300) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192146+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001683300&amp;type=8-K"/>
-    <summary>0001888524-26-022415:jpc16jp3_8k-12082026.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000189879526000141</id>
+    <title>LiveWire Group, Inc.  (LVWR, LVWRW)  (CIK 0001898795) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054155+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001898795&amp;type=8-K"/>
+    <summary>0001898795-26-000141:lvwr-20261209.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000208889626000012</id>
-    <title>X-Energy, Inc.  (XE)  (CIK 0002088896) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192084+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0002088896&amp;type=8-K"/>
-    <summary>0002088896-26-000012:xe-20261208.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000199937126027429</id>
+    <title>CASEYS GENERAL STORES INC  (CASY)  (CIK 0000726958) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054127+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000726958&amp;type=8-K"/>
+    <summary>0001999371-26-027429:casey-8k_121026.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id>edgar:000210539826000011</id>
-    <title>Csquare, Inc.  (CSQR)  (CIK 0002105398) - 8-K</title>
-    <updated>2026-12-10T08:56:29.192012+00:00</updated>
-    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0002105398&amp;type=8-K"/>
-    <summary>0002105398-26-000011:csqr-20261207.htm</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
+    <id>edgar:000212408026000003</id>
+    <title>Aspen Neuroscience, Inc.  (ASPE)  (CIK 0002124080) - 8-K</title>
+    <updated>2026-12-11T02:16:18.054085+00:00</updated>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0002124080&amp;type=8-K"/>
+    <summary>0002124080-26-000003:na-20261210.htm</summary>
+    <published>2026-12-10T00:00:00+00:00</published>
   </entry>
 </feed>
