@@ -2,105 +2,137 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:fcc</id>
   <title>FCC Recent Releases (Combined)</title>
-  <updated>2026-12-11T18:28:42.393042+00:00</updated>
+  <updated>2026-12-12T09:52:21.577207+00:00</updated>
   <link href="file:///feeds/fcc.xml" rel="self"/>
   <link href="https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: telecom / Mode: rss</subtitle>
   <entry>
+    <id>428299</id>
+    <title>Comments Invited On Kinsman Mutual Telephone Company's Section 214 Application To Discontinue Domestic Legacy Voice Service As Part Of A Technology Transition</title>
+    <updated>2026-12-12T09:52:21.577284+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428299"/>
+    <summary>.</summary>
+    <published>2026-12-12T09:52:21.577284+00:00</published>
+  </entry>
+  <entry>
+    <id>428296</id>
+    <title>Comments Invited On Section 214 Application To Discontinue Domestic Telecommunications And/Or Interconnected VOIP Services</title>
+    <updated>2026-12-12T09:52:21.577280+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428296"/>
+    <summary>.</summary>
+    <published>2026-12-12T09:52:21.577280+00:00</published>
+  </entry>
+  <entry>
+    <id>428294</id>
+    <title>Secure and Trusted Communications Networks Reimbursement Program Ninth Report</title>
+    <updated>2026-12-12T09:52:21.577277+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428294"/>
+    <summary>As directed by Congress, the Wireline Competition Bureau submits this report on the implementation of the Reimbursement Program and the work done by recipients to permanently remove, replace, and dispose of covered communications equipment or services.</summary>
+    <published>2026-12-12T09:52:21.577276+00:00</published>
+  </entry>
+  <entry>
     <id>428278</id>
     <title>Table of FM Allotments, San Diego, TX</title>
-    <updated>2026-12-11T18:28:42.393143+00:00</updated>
+    <updated>2026-12-12T09:52:21.577273+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428278"/>
     <summary>Media Bureau proposes the substitution of Channel 295A for vacant Channel 273A at San Diego, Texas.</summary>
-    <published>2026-12-11T18:28:42.393142+00:00</published>
+    <published>2026-12-12T09:52:21.577272+00:00</published>
   </entry>
   <entry>
     <id>428275</id>
     <title>Pleadings</title>
-    <updated>2026-12-11T18:28:42.393137+00:00</updated>
+    <updated>2026-12-12T09:52:21.577269+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428275"/>
     <summary>.</summary>
-    <published>2026-12-11T18:28:42.393136+00:00</published>
+    <published>2026-12-12T09:52:21.577269+00:00</published>
   </entry>
   <entry>
     <id>428276</id>
     <title>Actions</title>
-    <updated>2026-12-11T18:28:42.393131+00:00</updated>
+    <updated>2026-12-12T09:52:21.577266+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428276"/>
     <summary>.</summary>
-    <published>2026-12-11T18:28:42.393131+00:00</published>
+    <published>2026-12-12T09:52:21.577265+00:00</published>
   </entry>
   <entry>
     <id>428277</id>
     <title>Applications</title>
-    <updated>2026-12-11T18:28:42.393126+00:00</updated>
+    <updated>2026-12-12T09:52:21.577262+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428277"/>
     <summary>.</summary>
-    <published>2026-12-11T18:28:42.393125+00:00</published>
+    <published>2026-12-12T09:52:21.577261+00:00</published>
   </entry>
   <entry>
     <id>428286</id>
     <title>Satellite Licensing Division and Satellite Programs and Policy Division Information - SAT - Accepted for Filing</title>
-    <updated>2026-12-11T18:28:42.393120+00:00</updated>
+    <updated>2026-12-12T09:52:21.577257+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428286"/>
     <summary>.</summary>
-    <published>2026-12-11T18:28:42.393120+00:00</published>
+    <published>2026-12-12T09:52:21.577257+00:00</published>
   </entry>
   <entry>
     <id>428293</id>
     <title>CGB Announces Comment and Reply Dates for Eliminating Accessibility Barriers NPRM</title>
-    <updated>2026-12-11T18:28:42.393115+00:00</updated>
+    <updated>2026-12-12T09:52:21.577253+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428293"/>
     <summary>.</summary>
-    <published>2026-12-11T18:28:42.393114+00:00</published>
+    <published>2026-12-12T09:52:21.577253+00:00</published>
   </entry>
   <entry>
     <id>428179</id>
     <title>Notice of Domestic Section 214 Application Granted</title>
-    <updated>2026-12-11T18:28:42.393109+00:00</updated>
+    <updated>2026-12-12T09:52:21.577250+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428179"/>
     <summary>.</summary>
-    <published>2026-12-11T18:28:42.393108+00:00</published>
+    <published>2026-12-12T09:52:21.577249+00:00</published>
   </entry>
   <entry>
     <id>428287</id>
     <title>Satellite Licensing Division and Satellite Programs and Policy Division Information - SAT - Actions Taken</title>
-    <updated>2026-12-11T18:28:42.393103+00:00</updated>
+    <updated>2026-12-12T09:52:21.577247+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428287"/>
     <summary>.</summary>
-    <published>2026-12-11T18:28:42.393102+00:00</published>
+    <published>2026-12-12T09:52:21.577246+00:00</published>
   </entry>
   <entry>
     <id>428282</id>
     <title>International Authorizations Granted - ITC</title>
-    <updated>2026-12-11T18:28:42.393097+00:00</updated>
+    <updated>2026-12-12T09:52:21.577243+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428282"/>
     <summary>.</summary>
-    <published>2026-12-11T18:28:42.393096+00:00</published>
+    <published>2026-12-12T09:52:21.577242+00:00</published>
   </entry>
   <entry>
     <id>428280</id>
     <title>Section 1.767(a) Submarine Cable Landing Licenses, Modifications, and Assignments or Transfers of Control of Interests in Submarine Cable Landing Licenses (47 C.F.R. § 1.767(a)) - SCL</title>
-    <updated>2026-12-11T18:28:42.393090+00:00</updated>
+    <updated>2026-12-12T09:52:21.577239+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428280"/>
     <summary>.</summary>
-    <published>2026-12-11T18:28:42.393088+00:00</published>
+    <published>2026-12-12T09:52:21.577239+00:00</published>
   </entry>
   <entry>
     <id>428178</id>
     <title>Notice of Domestic Section 214 Application Granted</title>
-    <updated>2026-12-11T18:28:42.393076+00:00</updated>
+    <updated>2026-12-12T09:52:21.577236+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428178"/>
     <summary>.</summary>
-    <published>2026-12-11T18:28:42.393073+00:00</published>
+    <published>2026-12-12T09:52:21.577235+00:00</published>
   </entry>
   <entry>
     <id>428285</id>
     <title>Wireless Telecommunications Bureau Seeks Comment on Polaris Wireless, Inc.'s Contraband Interdiction System Certification Application and Waiver Request</title>
-    <updated>2026-12-11T18:28:42.393052+00:00</updated>
+    <updated>2026-12-12T09:52:21.577231+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428285"/>
     <summary>Public Notice seeking comment on Polaris Wireless, Inc.'s contraband interdiction system certification application and accompanying waiver request.</summary>
-    <published>2026-12-11T18:28:42.393048+00:00</published>
+    <published>2026-12-12T09:52:21.577230+00:00</published>
+  </entry>
+  <entry>
+    <id>428301</id>
+    <title>Interconnected VoIP Numbering Authorization Application Filed By Smart Voice Telecom Corp. Pursuant To Section 52.15(g)(3) of the Commission's Rules</title>
+    <updated>2026-12-12T09:52:21.577214+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428301"/>
+    <summary>.</summary>
+    <published>2026-12-12T09:52:21.577210+00:00</published>
   </entry>
 </feed>
