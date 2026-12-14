@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:census_newresconst</id>
   <title>Census - New Residential Construction (scrape)</title>
-  <updated>2026-12-13T15:16:39.380764+00:00</updated>
+  <updated>2026-12-14T05:48:12.643256+00:00</updated>
   <link href="file:///feeds/census_newresconst.xml" rel="self"/>
   <link href="https://www.census.gov/construction/nrc/index.html" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -10,17 +10,17 @@
   <entry>
     <id>https://www.census.gov/construction/pdf/soc_redesign_2027_faqs.pdf</id>
     <title>FAQ</title>
-    <updated>2026-12-13T15:16:39.380788+00:00</updated>
+    <updated>2026-12-14T05:48:12.643272+00:00</updated>
     <link href="https://www.census.gov/construction/pdf/soc_redesign_2027_faqs.pdf"/>
     <summary>Census PDF</summary>
-    <published>2026-12-13T15:16:39.380786+00:00</published>
+    <published>2026-12-14T05:48:12.643271+00:00</published>
   </entry>
   <entry>
     <id>https://www.census.gov/construction/nrc/pdf/quarterly_starts_completions.pdf</id>
     <title>Quarterly Starts and Completions by Purpose and Design</title>
-    <updated>2026-12-13T15:16:39.380774+00:00</updated>
+    <updated>2026-12-14T05:48:12.643262+00:00</updated>
     <link href="https://www.census.gov/construction/nrc/pdf/quarterly_starts_completions.pdf"/>
     <summary>Census PDF</summary>
-    <published>2026-12-13T15:16:39.380769+00:00</published>
+    <published>2026-12-14T05:48:12.643260+00:00</published>
   </entry>
 </feed>
