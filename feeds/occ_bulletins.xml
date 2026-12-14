@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:occ_bulletins</id>
   <title>OCC Bulletins (scrape)</title>
-  <updated>2026-12-14T05:48:02.268883+00:00</updated>
+  <updated>2026-12-14T23:58:22.414461+00:00</updated>
   <link href="file:///feeds/occ_bulletins.xml" rel="self"/>
   <link href="https://www.occ.gov/news-events/index-news-events.html" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: financial / Mode: scrape</subtitle>
   <entry>
-    <id>https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-61.html</id>
-    <title>Consumer Compliance: âConsumer Leasing Actâ Booklet of the Comptrollerâs Handbook and Rescissions</title>
-    <updated>2026-12-14T05:48:02.268916+00:00</updated>
-    <link href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-61.html"/>
-    <summary>OCC Bulletin</summary>
-    <published>2026-12-14T05:48:02.268915+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-62.html</id>
-    <title>Bank Activities: National Bank Investment in Venture Capital Funds</title>
-    <updated>2026-12-14T05:48:02.268911+00:00</updated>
-    <link href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-62.html"/>
-    <summary>OCC Bulletin</summary>
-    <published>2026-12-14T05:48:02.268910+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-63.html</id>
     <title>Regulatory Capital Rule: Regulatory Capital, Standardized Approach, Expanded Risk-based Approach, Market Risk, and Credit Valuation Adjustment Risk Requirements</title>
-    <updated>2026-12-14T05:48:02.268905+00:00</updated>
+    <updated>2026-12-14T23:58:22.414513+00:00</updated>
     <link href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-63.html"/>
     <summary>OCC Bulletin</summary>
-    <published>2026-12-14T05:48:02.268904+00:00</published>
+    <published>2026-12-14T23:58:22.414511+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-64.html</id>
+    <title>GENIUS Act: Comptrollerâs Licensing Manual on Payment Stablecoin Issuers</title>
+    <updated>2026-12-14T23:58:22.414503+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-64.html"/>
+    <summary>OCC Bulletin</summary>
+    <published>2026-12-14T23:58:22.414501+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-65.html</id>
+    <title>GENIUS Act: OCC Signals Readiness to Accept Applications and Waiver Requests</title>
+    <updated>2026-12-14T23:58:22.414489+00:00</updated>
+    <link href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-65.html"/>
+    <summary>OCC Bulletin</summary>
+    <published>2026-12-14T23:58:22.414486+00:00</published>
   </entry>
   <entry>
     <id>https://www.occ.gov/news-issuances/bulletins/2023/bulletin-2023-17.html</id>
     <title>Third-Party Relationships: Interagency Guidance on Risk Management</title>
-    <updated>2026-12-14T05:48:02.268891+00:00</updated>
+    <updated>2026-12-14T23:58:22.414469+00:00</updated>
     <link href="https://www.occ.gov/news-issuances/bulletins/2023/bulletin-2023-17.html"/>
     <summary>OCC Bulletin</summary>
-    <published>2026-12-14T05:48:02.268887+00:00</published>
+    <published>2026-12-14T23:58:22.414465+00:00</published>
   </entry>
 </feed>

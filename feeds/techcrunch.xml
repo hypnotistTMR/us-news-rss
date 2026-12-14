@@ -2,135 +2,31 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:techcrunch</id>
   <title>TechCrunch - All</title>
-  <updated>2026-12-14T05:48:12.086661+00:00</updated>
+  <updated>2026-12-14T23:58:33.497304+00:00</updated>
   <link href="file:///feeds/techcrunch.xml" rel="self"/>
   <link href="https://techcrunch.com/feed/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: tech / Mode: rss</subtitle>
   <entry>
-    <id>https://techcrunch.com/?p=3197947</id>
-    <title>SpaceX-inspired heat pump startup raises $320M to cool data centers</title>
-    <updated>2026-12-14T05:48:12.087682+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"/>
-    <summary>Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.</summary>
-    <published>2026-12-11T16:10:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3197954</id>
-    <title>Threads gets its own version of Instagram’s ‘Close Friends’</title>
-    <updated>2026-12-14T05:48:12.087640+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"/>
-    <summary>Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.</summary>
-    <published>2026-12-11T17:45:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198033</id>
-    <title>Anthropic co-founder Tom Brown is giving kids a piece of the AI boom</title>
-    <updated>2026-12-14T05:48:12.087598+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"/>
-    <summary>Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.</summary>
-    <published>2026-12-11T18:35:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198112</id>
-    <title>SpaceX is building a 64-foot wall around its data center. Will it stop complaints?</title>
-    <updated>2026-12-14T05:48:12.087556+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"/>
-    <summary>SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?</summary>
-    <published>2026-12-11T20:57:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198032</id>
-    <title>Zoox co-founder’s newest project is a shape-shifting delivery robot</title>
-    <updated>2026-12-14T05:48:12.087515+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"/>
-    <summary>Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.</summary>
-    <published>2026-12-12T00:11:21+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3197983</id>
-    <title>Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game</title>
-    <updated>2026-12-14T05:48:12.087474+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/"/>
-    <summary>Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.</summary>
-    <published>2026-12-12T16:12:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=2463158</id>
-    <title>The best apps for tracking your reading and discovering new books</title>
-    <updated>2026-12-14T05:48:12.087434+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/"/>
-    <summary>There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.</summary>
-    <published>2026-12-12T16:35:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198263</id>
-    <title>OpenAI reportedly sees major revenue slowdown</title>
-    <updated>2026-12-14T05:48:12.087393+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"/>
-    <summary>OpenAI reportedly missed most of its revenue targets in November.</summary>
-    <published>2026-12-12T17:27:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198240</id>
-    <title>Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</title>
-    <updated>2026-12-14T05:48:12.087352+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"/>
-    <summary>Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.</summary>
-    <published>2026-12-12T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3197824</id>
-    <title>Can Rivian’s adventurous spirit survive the robotaxi era?</title>
-    <updated>2026-12-14T05:48:12.087311+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/"/>
-    <summary>Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.</summary>
-    <published>2026-12-12T18:06:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3195386</id>
-    <title>Done obsessing over Spotify Wrapped? Meet the copycats</title>
-    <updated>2026-12-14T05:48:12.087268+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/"/>
-    <summary>Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.</summary>
-    <published>2026-12-12T20:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198274</id>
-    <title>Google may have paused its work with data labeling startup Mercor</title>
-    <updated>2026-12-14T05:48:12.087222+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"/>
-    <summary>The news is ostensibly unrelated to accusations about Mercor's business in China.</summary>
-    <published>2026-12-12T20:50:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198278</id>
-    <title>Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party</title>
-    <updated>2026-12-14T05:48:12.087175+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/"/>
-    <summary>Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.</summary>
-    <published>2026-12-12T22:10:44+00:00</published>
-  </entry>
-  <entry>
     <id>https://techcrunch.com/?p=3198282</id>
     <title>Researchers found that video games like Tetris can hinder AI cyberattacks</title>
-    <updated>2026-12-14T05:48:12.087114+00:00</updated>
+    <updated>2026-12-14T23:58:33.499315+00:00</updated>
     <link href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"/>
     <summary>Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.</summary>
     <published>2026-12-13T15:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://techcrunch.com/?p=3197984</id>
-    <title>There’s more to the AI viking slop that’s circulating the internet</title>
-    <updated>2026-12-14T05:48:12.087070+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"/>
+    <title>There’s more to the AI Viking slop that’s circulating on the internet</title>
+    <updated>2026-12-14T23:58:33.499228+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/"/>
     <summary>These videos echo Viking-inspired imagery that lingers around far-right political movements.</summary>
     <published>2026-12-13T16:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://techcrunch.com/?p=3198161</id>
     <title>TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off</title>
-    <updated>2026-12-14T05:48:12.087026+00:00</updated>
+    <updated>2026-12-14T23:58:33.499142+00:00</updated>
     <link href="https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/"/>
     <summary>Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.</summary>
     <published>2026-12-13T17:05:00+00:00</published>
@@ -138,15 +34,15 @@
   <entry>
     <id>https://techcrunch.com/?p=3198284</id>
     <title>The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’</title>
-    <updated>2026-12-14T05:48:12.086980+00:00</updated>
+    <updated>2026-12-14T23:58:33.499054+00:00</updated>
     <link href="https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"/>
-    <summary>A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.</summary>
+    <summary>A 60-person Washington, D.C., group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.</summary>
     <published>2026-12-13T18:46:34+00:00</published>
   </entry>
   <entry>
     <id>https://techcrunch.com/?p=3198302</id>
     <title>Claude users’ biggest request is AI safety</title>
-    <updated>2026-12-14T05:48:12.086934+00:00</updated>
+    <updated>2026-12-14T23:58:33.498966+00:00</updated>
     <link href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"/>
     <summary>Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.</summary>
     <published>2026-12-13T19:33:17+00:00</published>
@@ -154,7 +50,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3050440</id>
     <title>The best apps to make new friends right now</title>
-    <updated>2026-12-14T05:48:12.086886+00:00</updated>
+    <updated>2026-12-14T23:58:33.498881+00:00</updated>
     <link href="https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/"/>
     <summary>We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.</summary>
     <published>2026-12-13T20:00:00+00:00</published>
@@ -162,9 +58,113 @@
   <entry>
     <id>https://techcrunch.com/?p=3198310</id>
     <title>In 2027, Apple could launch smart glasses and so many iPhones</title>
-    <updated>2026-12-14T05:48:12.086822+00:00</updated>
+    <updated>2026-12-14T23:58:33.498791+00:00</updated>
     <link href="https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"/>
     <summary>Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.</summary>
     <published>2026-12-13T21:51:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3198347</id>
+    <title>This iPhone app re-creates the iPod — and turns the Duo into an iTunes library</title>
+    <updated>2026-12-14T23:58:33.498704+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/"/>
+    <summary>PodTunes re-creates four iPod designs on the iPhone and uses the Duo’s foldable screen to turn its music library into a desktop-style interface.</summary>
+    <published>2026-12-14T16:21:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3198375</id>
+    <title>A fresh wave of AI-led hacks hit dozens of US government websites</title>
+    <updated>2026-12-14T23:58:33.498614+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"/>
+    <summary>A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds of exposed systems.</summary>
+    <published>2026-12-14T16:38:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3198319</id>
+    <title>Vay is bringing its remotely driven cars to robotaxi country</title>
+    <updated>2026-12-14T23:58:33.498503+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/"/>
+    <summary>The startup is expanding its driverless car-sharing business beyond Las Vegas to Austin.</summary>
+    <published>2026-12-14T16:42:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3198333</id>
+    <title>Google’s new Gemini agent takes on Muse and Instinct</title>
+    <updated>2026-12-14T23:58:33.498414+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"/>
+    <summary>Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.</summary>
+    <published>2026-12-14T17:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3198218</id>
+    <title>Kara raises $8.2M to cool AI chips with lab-grown diamonds</title>
+    <updated>2026-12-14T23:58:33.498324+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"/>
+    <summary>Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.</summary>
+    <published>2026-12-14T17:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3198389</id>
+    <title>Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams</title>
+    <updated>2026-12-14T23:58:33.498232+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"/>
+    <summary>Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.</summary>
+    <published>2026-12-14T17:49:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3198412</id>
+    <title>Disney+ will soon include TikTok videos from fans and creators</title>
+    <updated>2026-12-14T23:58:33.498143+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/"/>
+    <summary>The partnership kicks off with fan videos about "Avengers: Doomsday." Select creators will also be invited to Disney’s Creator Ambassador Program.</summary>
+    <published>2026-12-14T18:17:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3198460</id>
+    <title>Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise</title>
+    <updated>2026-12-14T23:58:33.498053+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/"/>
+    <summary>Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.</summary>
+    <published>2026-12-14T19:13:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3198441</id>
+    <title>ClickHouse raises $500M at $25B valuation from Goldman Sachs</title>
+    <updated>2026-12-14T23:58:33.497962+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"/>
+    <summary>With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.</summary>
+    <published>2026-12-14T19:20:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3198439</id>
+    <title>Apple says Siri Recap and Live Rewind won’t ship with its latest software update</title>
+    <updated>2026-12-14T23:58:33.497871+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"/>
+    <summary>Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.</summary>
+    <published>2026-12-14T19:32:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3198446</id>
+    <title>OpenAI’s Skydive offers high-speed voice-controlled computer use</title>
+    <updated>2026-12-14T23:58:33.497776+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"/>
+    <summary>Skydive allows you to control your computer by speaking to OpenAI's models directly.</summary>
+    <published>2026-12-14T19:38:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3198430</id>
+    <title>Perplexity raises at $35 billion valuation with participation from Nvidia</title>
+    <updated>2026-12-14T23:58:33.497676+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"/>
+    <summary>Perplexity's pivot to enterprise AI is working.</summary>
+    <published>2026-12-14T20:41:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3198576</id>
+    <title>Kodiak AI makes the leap to commercial driverless trucking on public highways</title>
+    <updated>2026-12-14T23:58:33.497524+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"/>
+    <summary>A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.</summary>
+    <published>2026-12-14T23:13:28+00:00</published>
   </entry>
 </feed>
