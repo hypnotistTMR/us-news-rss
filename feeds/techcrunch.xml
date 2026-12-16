@@ -2,111 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:techcrunch</id>
   <title>TechCrunch - All</title>
-  <updated>2026-12-15T18:33:57.061725+00:00</updated>
+  <updated>2026-12-16T08:52:33.481296+00:00</updated>
   <link href="file:///feeds/techcrunch.xml" rel="self"/>
   <link href="https://techcrunch.com/feed/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: tech / Mode: rss</subtitle>
   <entry>
-    <id>https://techcrunch.com/?p=3198412</id>
-    <title>Disney+ will soon include TikTok videos from fans and creators</title>
-    <updated>2026-12-15T18:33:57.063066+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/"/>
-    <summary>The partnership kicks off with fan videos about "Avengers: Doomsday." Select creators will also be invited to Disney’s Creator Ambassador Program.</summary>
-    <published>2026-12-14T18:17:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198460</id>
-    <title>Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise</title>
-    <updated>2026-12-15T18:33:57.063014+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/"/>
-    <summary>Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.</summary>
-    <published>2026-12-14T19:13:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198441</id>
-    <title>ClickHouse raises $500M at $25B valuation from Goldman Sachs</title>
-    <updated>2026-12-15T18:33:57.062952+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"/>
-    <summary>With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.</summary>
-    <published>2026-12-14T19:20:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198439</id>
-    <title>Apple says Siri Recap and Live Rewind won’t ship with its latest software update</title>
-    <updated>2026-12-15T18:33:57.062900+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"/>
-    <summary>Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.</summary>
-    <published>2026-12-14T19:32:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198446</id>
-    <title>OpenAI’s Skydive offers high-speed voice-controlled computer use</title>
-    <updated>2026-12-15T18:33:57.062848+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"/>
-    <summary>Skydive allows you to control your computer by speaking to OpenAI's models directly.</summary>
-    <published>2026-12-14T19:38:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198430</id>
-    <title>Perplexity raises at $35B valuation with participation from Nvidia</title>
-    <updated>2026-12-15T18:33:57.062772+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"/>
-    <summary>Perplexity's pivot to enterprise AI is working.</summary>
-    <published>2026-12-14T20:41:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198576</id>
-    <title>Kodiak AI makes the leap to commercial driverless trucking on public highways</title>
-    <updated>2026-12-15T18:33:57.062723+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"/>
-    <summary>A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.</summary>
-    <published>2026-12-14T23:13:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198614</id>
-    <title>Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out</title>
-    <updated>2026-12-15T18:33:57.062668+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"/>
-    <summary>Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.</summary>
-    <published>2026-12-15T00:46:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198672</id>
-    <title>Oracle said it immediately sold Microsoft’s abandoned GPUs</title>
-    <updated>2026-12-15T18:33:57.062619+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"/>
-    <summary>Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.</summary>
-    <published>2026-12-15T01:06:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198582</id>
-    <title>Shine Fusion raises over $300M for its unorthodox path to fusion power</title>
-    <updated>2026-12-15T18:33:57.062567+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/"/>
-    <summary>Shine Fusion isn't building a demonstration power plant, and it doesn't plan to anytime soon. But investors like its approach to fusion power anyway.</summary>
-    <published>2026-12-15T11:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198487</id>
-    <title>Neuralwatt says it can double inference capacity without new power plants — here’s how</title>
-    <updated>2026-12-15T18:33:57.062514+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"/>
-    <summary>Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.</summary>
-    <published>2026-12-15T12:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198723</id>
-    <title>Claude now lets you create widgets on iOS and Android</title>
-    <updated>2026-12-15T18:33:57.062458+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"/>
-    <summary>The company says users can simply describe the widget to Claude, and it'll put one together for you.</summary>
-    <published>2026-12-15T12:24:20+00:00</published>
-  </entry>
-  <entry>
     <id>https://techcrunch.com/?p=3198726</id>
     <title>UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct</title>
-    <updated>2026-12-15T18:33:57.062406+00:00</updated>
+    <updated>2026-12-16T08:52:33.482546+00:00</updated>
     <link href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"/>
     <summary>CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.</summary>
     <published>2026-12-15T12:41:58+00:00</published>
@@ -114,7 +18,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3198486</id>
     <title>Freebuff raises $15M as it bets ads can pay for free AI tools</title>
-    <updated>2026-12-15T18:33:57.062351+00:00</updated>
+    <updated>2026-12-16T08:52:33.482496+00:00</updated>
     <link href="https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"/>
     <summary>The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.</summary>
     <published>2026-12-15T14:00:00+00:00</published>
@@ -122,7 +26,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3198779</id>
     <title>MetLife confirms data breach after November cyberattack</title>
-    <updated>2026-12-15T18:33:57.062295+00:00</updated>
+    <updated>2026-12-16T08:52:33.482444+00:00</updated>
     <link href="https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"/>
     <summary>The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.</summary>
     <published>2026-12-15T14:28:43+00:00</published>
@@ -130,7 +34,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3198784</id>
     <title>Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays</title>
-    <updated>2026-12-15T18:33:57.062235+00:00</updated>
+    <updated>2026-12-16T08:52:33.482392+00:00</updated>
     <link href="https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/"/>
     <summary>The discount for the new convenience option could help Amazon push people to buy or renew their Prime subscriptions, the retailer hopes.</summary>
     <published>2026-12-15T15:02:42+00:00</published>
@@ -138,7 +42,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3198785</id>
     <title>Nvidia reportedly pauses AI chip shipments to China</title>
-    <updated>2026-12-15T18:33:57.062174+00:00</updated>
+    <updated>2026-12-16T08:52:33.482338+00:00</updated>
     <link href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"/>
     <summary>Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.</summary>
     <published>2026-12-15T15:11:14+00:00</published>
@@ -146,7 +50,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3198804</id>
     <title>Apple expands the App Store’s business model by letting devs offer group subscriptions</title>
-    <updated>2026-12-15T18:33:57.062112+00:00</updated>
+    <updated>2026-12-16T08:52:33.482274+00:00</updated>
     <link href="https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/"/>
     <summary>Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.</summary>
     <published>2026-12-15T16:07:47+00:00</published>
@@ -154,17 +58,113 @@
   <entry>
     <id>https://techcrunch.com/?p=3198823</id>
     <title>GM’s CEO succession plans are being shaped by AI, autonomy, and robotics</title>
-    <updated>2026-12-15T18:33:57.062037+00:00</updated>
+    <updated>2026-12-16T08:52:33.482222+00:00</updated>
     <link href="https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/"/>
-    <summary>Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to Chair and CEO Mary Barra.</summary>
+    <summary>Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.</summary>
     <published>2026-12-15T16:50:53+00:00</published>
   </entry>
   <entry>
     <id>https://techcrunch.com/?p=3198855</id>
-    <title>Tesla gets green light to sell its assisted driving software across the EU</title>
-    <updated>2026-12-15T18:33:57.061931+00:00</updated>
+    <title>Tesla gets green light to sell its assisted-driving software across the EU</title>
+    <updated>2026-12-16T08:52:33.482172+00:00</updated>
     <link href="https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"/>
     <summary>The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.</summary>
     <published>2026-12-15T17:25:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3198899</id>
+    <title>As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund</title>
+    <updated>2026-12-16T08:52:33.482118+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/"/>
+    <summary>The fund will value Stripe at $159 billion.</summary>
+    <published>2026-12-15T18:44:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3198864</id>
+    <title>Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog</title>
+    <updated>2026-12-16T08:52:33.482052+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/"/>
+    <summary>The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.</summary>
+    <published>2026-12-15T18:55:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3199101</id>
+    <title>AI agents are running into a busywork problem</title>
+    <updated>2026-12-16T08:52:33.482002+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"/>
+    <summary>AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.</summary>
+    <published>2026-12-15T19:48:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3197985</id>
+    <title>Will a cuter robot get physical AI into homes faster?</title>
+    <updated>2026-12-16T08:52:33.481951+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"/>
+    <summary>Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.</summary>
+    <published>2026-12-15T20:28:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3199191</id>
+    <title>A new kind of cyberattack is targeting coding agents</title>
+    <updated>2026-12-16T08:52:33.481899+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"/>
+    <summary>The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.</summary>
+    <published>2026-12-15T20:49:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3199070</id>
+    <title>Nvidia is latest to challenge Jev with its first open weight decision model</title>
+    <updated>2026-12-16T08:52:33.481844+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"/>
+    <summary>While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.</summary>
+    <published>2026-12-15T21:34:10+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3199281</id>
+    <title>Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation</title>
+    <updated>2026-12-16T08:52:33.481791+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"/>
+    <summary>Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.</summary>
+    <published>2026-12-15T23:35:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3199338</id>
+    <title>Allstate finally admits massive tech outage was caused by AI-driven cyberattacks</title>
+    <updated>2026-12-16T08:52:33.481735+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"/>
+    <summary>The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.</summary>
+    <published>2026-12-15T23:48:41+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3199373</id>
+    <title>Cash cow? Halter’s smart collars now have it valued at $5.3B</title>
+    <updated>2026-12-16T08:52:33.481680+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/"/>
+    <summary>Investors have fled agtech for years, but they're apparently still happy to bet on the cow.</summary>
+    <published>2026-12-16T00:28:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3198989</id>
+    <title>Three former Sequoia investors raise $335M to make 20 bets on Indian founders</title>
+    <updated>2026-12-16T08:52:33.481619+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"/>
+    <summary>The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.</summary>
+    <published>2026-12-16T00:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3198325</id>
+    <title>Meta brings Muse to India after forcing Instinct off WhatsApp</title>
+    <updated>2026-12-16T08:52:33.481558+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"/>
+    <summary>Muse app will be available only on iOS in India at launch</summary>
+    <published>2026-12-16T03:42:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3199455</id>
+    <title>Vanta lays off 16% of staff, CEO says company got more sluggish as it grew</title>
+    <updated>2026-12-16T08:52:33.481470+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"/>
+    <summary>Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.</summary>
+    <published>2026-12-16T06:45:18+00:00</published>
   </entry>
 </feed>
