@@ -2,81 +2,209 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:fcc</id>
   <title>FCC Recent Releases (Combined)</title>
-  <updated>2026-12-15T18:34:01.938943+00:00</updated>
+  <updated>2026-12-16T19:14:03.181883+00:00</updated>
   <link href="file:///feeds/fcc.xml" rel="self"/>
   <link href="https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: telecom / Mode: rss</subtitle>
   <entry>
-    <id>428348</id>
-    <title>Wireless Emergency Alerts</title>
-    <updated>2026-12-15T18:34:01.939004+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428348"/>
-    <summary>In this Declaratory Ruling, the Public Safety and Homeland Security Bureau implements Lulu's Law by concluding that a shark attack is an event for which a Wireless Emergency Alert (WEA) may be transmitted.</summary>
-    <published>2026-12-15T18:34:01.939003+00:00</published>
+    <id>428369</id>
+    <title>Wireless Telecommunications Bureau Assignment of License Authorization Applications, Transfer of Control of Licensee Applications, and De Facto Transfer Lease Applications, and Designated Entity Repor</title>
+    <updated>2026-12-16T19:14:03.182028+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428369"/>
+    <summary>Filing</summary>
+    <published>2026-12-16T19:14:03.182027+00:00</published>
   </entry>
   <entry>
-    <id>428351</id>
-    <title>Domestic Section 214 Application Granted For The Transfer Of Control Of Visionary Communications, LLC To Point Broadband Holdings, LLC</title>
-    <updated>2026-12-15T18:34:01.938997+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428351"/>
+    <id>428406</id>
+    <title>Chairman Carr Highlights Wins Delivered in 2026</title>
+    <updated>2026-12-16T19:14:03.182023+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428406"/>
+    <summary>Thanks FCC Staff for Delivering Results for the American People</summary>
+    <published>2026-12-16T19:14:03.182022+00:00</published>
+  </entry>
+  <entry>
+    <id>428375</id>
+    <title>Public Safety and Homeland Security Bureau Assignment of License authorization Applications, Transfer of Control of Licensee Applications, De Facto Transfer Lease Applications and Spectrum Manager Lea</title>
+    <updated>2026-12-16T19:14:03.182018+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428375"/>
+    <summary>Eligibility Event Applications, And Designated Entity Annual Reports Action</summary>
+    <published>2026-12-16T19:14:03.182018+00:00</published>
+  </entry>
+  <entry>
+    <id>428371</id>
+    <title>Public Safety and Homeland Security Bureau Assignment of License Authorization Applications, Transfer of Control of Licensee Applications, and De Facto Transfer Lease Applications, and Designated Enti</title>
+    <updated>2026-12-16T19:14:03.182014+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428371"/>
+    <summary>For Filing</summary>
+    <published>2026-12-16T19:14:03.182013+00:00</published>
+  </entry>
+  <entry>
+    <id>428408</id>
+    <title>Comments Invited On Section 214 Applications To Discontinue Domestic Telecommunications And/Or Interconnected VOIP Services</title>
+    <updated>2026-12-16T19:14:03.182009+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428408"/>
     <summary>.</summary>
-    <published>2026-12-15T18:34:01.938992+00:00</published>
+    <published>2026-12-16T19:14:03.182008+00:00</published>
   </entry>
   <entry>
-    <id>428346</id>
+    <id>428373</id>
+    <title>Wireless Telecommunications Bureau Assignment of License Authorization Applications, Transfer of Control of Licensee Applications, De Facto Transfer Lease Applications and Spectrum Manager Lease Notif</title>
+    <updated>2026-12-16T19:14:03.182003+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428373"/>
+    <summary>Event Applications, And Designated Entity Annual Reports Action</summary>
+    <published>2026-12-16T19:14:03.182002+00:00</published>
+  </entry>
+  <entry>
+    <id>428403</id>
+    <title>Satellite Communications Services - SES</title>
+    <updated>2026-12-16T19:14:03.181998+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428403"/>
+    <summary>.</summary>
+    <published>2026-12-16T19:14:03.181998+00:00</published>
+  </entry>
+  <entry>
+    <id>428402</id>
+    <title>Satellite Communications Services - SES</title>
+    <updated>2026-12-16T19:14:03.181993+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428402"/>
+    <summary>.</summary>
+    <published>2026-12-16T19:14:03.181992+00:00</published>
+  </entry>
+  <entry>
+    <id>428386</id>
+    <title>Wireless Telecommunications Bureau Site-By-Site Accepted for Filing</title>
+    <updated>2026-12-16T19:14:03.181988+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428386"/>
+    <summary>.</summary>
+    <published>2026-12-16T19:14:03.181987+00:00</published>
+  </entry>
+  <entry>
+    <id>428385</id>
+    <title>Public Safety and Homeland Security Bureau Site-By-Site Accepted for Filing</title>
+    <updated>2026-12-16T19:14:03.181983+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428385"/>
+    <summary>.</summary>
+    <published>2026-12-16T19:14:03.181982+00:00</published>
+  </entry>
+  <entry>
+    <id>428379</id>
+    <title>Wireless Telecommunications Bureau Site Based Licenses Termination Pending Public Notice</title>
+    <updated>2026-12-16T19:14:03.181979+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428379"/>
+    <summary>.</summary>
+    <published>2026-12-16T19:14:03.181978+00:00</published>
+  </entry>
+  <entry>
+    <id>428354</id>
+    <title>Public Safety and Homeland Security Bureau Market-Based Applications Accepted for Filing</title>
+    <updated>2026-12-16T19:14:03.181974+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428354"/>
+    <summary>.</summary>
+    <published>2026-12-16T19:14:03.181973+00:00</published>
+  </entry>
+  <entry>
+    <id>428355</id>
+    <title>Wireless Telecommunications Bureau Market-Based Applications Accepted for Filing</title>
+    <updated>2026-12-16T19:14:03.181970+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428355"/>
+    <summary>.</summary>
+    <published>2026-12-16T19:14:03.181969+00:00</published>
+  </entry>
+  <entry>
+    <id>428388</id>
+    <title>Wireless Telecommunications Bureau Site-By-Site Action</title>
+    <updated>2026-12-16T19:14:03.181965+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428388"/>
+    <summary>.</summary>
+    <published>2026-12-16T19:14:03.181964+00:00</published>
+  </entry>
+  <entry>
+    <id>428387</id>
+    <title>Public Safety and Homeland Security Bureau Site-By-Site Action</title>
+    <updated>2026-12-16T19:14:03.181960+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428387"/>
+    <summary>.</summary>
+    <published>2026-12-16T19:14:03.181959+00:00</published>
+  </entry>
+  <entry>
+    <id>428383</id>
+    <title>Public Safety and Homeland Security Bureau Site Based Licenses Termination Pending Public Notice</title>
+    <updated>2026-12-16T19:14:03.181956+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428383"/>
+    <summary>.</summary>
+    <published>2026-12-16T19:14:03.181955+00:00</published>
+  </entry>
+  <entry>
+    <id>428381</id>
+    <title>Public Safety and Homeland Security Bureau Market Based Licenses Termination Pending Public Notice</title>
+    <updated>2026-12-16T19:14:03.181952+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428381"/>
+    <summary>.</summary>
+    <published>2026-12-16T19:14:03.181951+00:00</published>
+  </entry>
+  <entry>
+    <id>428400</id>
     <title>Actions</title>
-    <updated>2026-12-15T18:34:01.938988+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428346"/>
+    <updated>2026-12-16T19:14:03.181948+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428400"/>
     <summary>.</summary>
-    <published>2026-12-15T18:34:01.938987+00:00</published>
+    <published>2026-12-16T19:14:03.181947+00:00</published>
   </entry>
   <entry>
-    <id>428347</id>
-    <title>Applications</title>
-    <updated>2026-12-15T18:34:01.938983+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428347"/>
-    <summary>.</summary>
-    <published>2026-12-15T18:34:01.938982+00:00</published>
-  </entry>
-  <entry>
-    <id>428345</id>
+    <id>428399</id>
     <title>Pleadings</title>
-    <updated>2026-12-15T18:34:01.938978+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428345"/>
+    <updated>2026-12-16T19:14:03.181943+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428399"/>
     <summary>.</summary>
-    <published>2026-12-15T18:34:01.938977+00:00</published>
+    <published>2026-12-16T19:14:03.181942+00:00</published>
   </entry>
   <entry>
-    <id>428353</id>
-    <title>FCC Implements Lulu's Law, Advancing Public Safety</title>
-    <updated>2026-12-15T18:34:01.938973+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428353"/>
-    <summary>Today's Declaratory Ruling authorizes new event code for Wireless Emergency Alerts</summary>
-    <published>2026-12-15T18:34:01.938972+00:00</published>
+    <id>428401</id>
+    <title>Applications</title>
+    <updated>2026-12-16T19:14:03.181936+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428401"/>
+    <summary>.</summary>
+    <published>2026-12-16T19:14:03.181934+00:00</published>
   </entry>
   <entry>
-    <id>428158</id>
-    <title>Wireless Telecommunications Bureau Refreshes the Record on Potential NHPA Reforms Following the Enactment of Bipartisan Infrastructure Legislation</title>
-    <updated>2026-12-15T18:34:01.938968+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428158"/>
-    <summary>Public Notice refreshing the record on whether and how the revised definition of "undertaking" informs the Commission's FNPRM seeking comment on the Commission's National Historic Preservation Act framework.</summary>
-    <published>2026-12-15T18:34:01.938967+00:00</published>
+    <id>428357</id>
+    <title>Wireless Telecommunications Bureau Market-Based Applications Action</title>
+    <updated>2026-12-16T19:14:03.181929+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428357"/>
+    <summary>.</summary>
+    <published>2026-12-16T19:14:03.181928+00:00</published>
   </entry>
   <entry>
-    <id>428365</id>
-    <title>FCC Begins Implementation of Bipartisan Permitting Reform Law</title>
-    <updated>2026-12-15T18:34:01.938962+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428365"/>
-    <summary>The FCC has begun implementation of BAAJA.  The historic legislation brings significant regulatory relief to the buildout of broadband infrastructure projects.</summary>
-    <published>2026-12-15T18:34:01.938961+00:00</published>
+    <id>428356</id>
+    <title>Public Safety and Homeland Security Bureau Market-Based Applications Action</title>
+    <updated>2026-12-16T19:14:03.181919+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428356"/>
+    <summary>.</summary>
+    <published>2026-12-16T19:14:03.181918+00:00</published>
   </entry>
   <entry>
-    <id>428337</id>
-    <title>In the Matter of SDK Franco LLC, Licensee of Station K287BQ, Houston, Texas</title>
-    <updated>2026-12-15T18:34:01.938950+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428337"/>
-    <summary>Notice of Violation for unauthorized antenna system</summary>
-    <published>2026-12-15T18:34:01.938947+00:00</published>
+    <id>428377</id>
+    <title>Wireless Telecommunications Bureau Market Based Licenses Termination Pending Public Notice</title>
+    <updated>2026-12-16T19:14:03.181913+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428377"/>
+    <summary>.</summary>
+    <published>2026-12-16T19:14:03.181912+00:00</published>
+  </entry>
+  <entry>
+    <id>428360</id>
+    <title>Wireless Telecommunications Bureau Announces Grant of All Licenses for Auction 113, Totaling $3.57 Billion in Winning Bids</title>
+    <updated>2026-12-16T19:14:03.181904+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428360"/>
+    <summary>Public Notice announcing that all 113 licenses are granted</summary>
+    <published>2026-12-16T19:14:03.181903+00:00</published>
+  </entry>
+  <entry>
+    <id>428410</id>
+    <title>What Stakeholders Are Saying About Modernizing Local Ownership Rules</title>
+    <updated>2026-12-16T19:14:03.181891+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428410"/>
+    <summary>FCC to Vote Tomorrow on Rules for Radio and TV Broadcasters, as Part of the 2022 Quadrennial Review</summary>
+    <published>2026-12-16T19:14:03.181887+00:00</published>
   </entry>
 </feed>

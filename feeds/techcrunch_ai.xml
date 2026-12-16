@@ -2,63 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:techcrunch_ai</id>
   <title>TechCrunch - AI</title>
-  <updated>2026-12-16T08:52:33.501920+00:00</updated>
+  <updated>2026-12-16T19:13:57.999797+00:00</updated>
   <link href="file:///feeds/techcrunch_ai.xml" rel="self"/>
   <link href="https://techcrunch.com/category/artificial-intelligence/feed/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: tech / Mode: rss</subtitle>
   <entry>
-    <id>https://techcrunch.com/?p=3198302</id>
-    <title>Claude users’ biggest request is AI safety</title>
-    <updated>2026-12-16T08:52:33.503139+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"/>
-    <summary>Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.</summary>
-    <published>2026-12-13T19:33:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198310</id>
-    <title>In 2027, Apple could launch smart glasses and so many iPhones</title>
-    <updated>2026-12-16T08:52:33.503070+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"/>
-    <summary>Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.</summary>
-    <published>2026-12-13T21:51:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198333</id>
-    <title>Google’s new Gemini agent takes on Muse and Instinct</title>
-    <updated>2026-12-16T08:52:33.503019+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"/>
-    <summary>Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.</summary>
-    <published>2026-12-14T17:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198218</id>
-    <title>Kara raises $8.2M to cool AI chips with lab-grown diamonds</title>
-    <updated>2026-12-16T08:52:33.502968+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"/>
-    <summary>Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.</summary>
-    <published>2026-12-14T17:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198439</id>
-    <title>Apple says Siri Recap and Live Rewind won’t ship with its latest software update</title>
-    <updated>2026-12-16T08:52:33.502918+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"/>
-    <summary>Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.</summary>
-    <published>2026-12-14T19:32:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3198446</id>
-    <title>OpenAI’s Skydive offers high-speed voice-controlled computer use</title>
-    <updated>2026-12-16T08:52:33.502868+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"/>
-    <summary>Skydive allows you to control your computer by speaking to OpenAI's models directly.</summary>
-    <published>2026-12-14T19:38:11+00:00</published>
-  </entry>
-  <entry>
     <id>https://techcrunch.com/?p=3198430</id>
     <title>Perplexity raises at $35B valuation with participation from Nvidia</title>
-    <updated>2026-12-16T08:52:33.502819+00:00</updated>
+    <updated>2026-12-16T19:13:58.001654+00:00</updated>
     <link href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"/>
     <summary>Perplexity's pivot to enterprise AI is working.</summary>
     <published>2026-12-14T20:41:52+00:00</published>
@@ -66,7 +18,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3198614</id>
     <title>Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out</title>
-    <updated>2026-12-16T08:52:33.502768+00:00</updated>
+    <updated>2026-12-16T19:13:58.001585+00:00</updated>
     <link href="https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"/>
     <summary>Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.</summary>
     <published>2026-12-15T00:46:47+00:00</published>
@@ -74,7 +26,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3198487</id>
     <title>Neuralwatt says it can double inference capacity without new power plants — here’s how</title>
-    <updated>2026-12-16T08:52:33.502717+00:00</updated>
+    <updated>2026-12-16T19:13:58.001513+00:00</updated>
     <link href="https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"/>
     <summary>Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.</summary>
     <published>2026-12-15T12:00:00+00:00</published>
@@ -82,7 +34,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3198723</id>
     <title>Claude now lets you create widgets on iOS and Android</title>
-    <updated>2026-12-16T08:52:33.502667+00:00</updated>
+    <updated>2026-12-16T19:13:58.001441+00:00</updated>
     <link href="https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"/>
     <summary>The company says users can simply describe the widget to Claude, and it'll put one together for you.</summary>
     <published>2026-12-15T12:24:20+00:00</published>
@@ -90,7 +42,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3198726</id>
     <title>UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct</title>
-    <updated>2026-12-16T08:52:33.502617+00:00</updated>
+    <updated>2026-12-16T19:13:58.001391+00:00</updated>
     <link href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"/>
     <summary>CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.</summary>
     <published>2026-12-15T12:41:58+00:00</published>
@@ -98,7 +50,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3198486</id>
     <title>Freebuff raises $15M as it bets ads can pay for free AI tools</title>
-    <updated>2026-12-16T08:52:33.502566+00:00</updated>
+    <updated>2026-12-16T19:13:58.001340+00:00</updated>
     <link href="https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"/>
     <summary>The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.</summary>
     <published>2026-12-15T14:00:00+00:00</published>
@@ -106,7 +58,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3198785</id>
     <title>Nvidia reportedly pauses AI chip shipments to China</title>
-    <updated>2026-12-16T08:52:33.502515+00:00</updated>
+    <updated>2026-12-16T19:13:58.001290+00:00</updated>
     <link href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"/>
     <summary>Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.</summary>
     <published>2026-12-15T15:11:14+00:00</published>
@@ -114,7 +66,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3199101</id>
     <title>AI agents are running into a busywork problem</title>
-    <updated>2026-12-16T08:52:33.502463+00:00</updated>
+    <updated>2026-12-16T19:13:58.001239+00:00</updated>
     <link href="https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"/>
     <summary>AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.</summary>
     <published>2026-12-15T19:48:51+00:00</published>
@@ -122,7 +74,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3197985</id>
     <title>Will a cuter robot get physical AI into homes faster?</title>
-    <updated>2026-12-16T08:52:33.502411+00:00</updated>
+    <updated>2026-12-16T19:13:58.001172+00:00</updated>
     <link href="https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"/>
     <summary>Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.</summary>
     <published>2026-12-15T20:28:45+00:00</published>
@@ -130,7 +82,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3199191</id>
     <title>A new kind of cyberattack is targeting coding agents</title>
-    <updated>2026-12-16T08:52:33.502354+00:00</updated>
+    <updated>2026-12-16T19:13:58.001115+00:00</updated>
     <link href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"/>
     <summary>The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.</summary>
     <published>2026-12-15T20:49:47+00:00</published>
@@ -138,7 +90,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3199070</id>
     <title>Nvidia is latest to challenge Jev with its first open weight decision model</title>
-    <updated>2026-12-16T08:52:33.502285+00:00</updated>
+    <updated>2026-12-16T19:13:58.000986+00:00</updated>
     <link href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"/>
     <summary>While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.</summary>
     <published>2026-12-15T21:34:10+00:00</published>
@@ -146,7 +98,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3199281</id>
     <title>Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation</title>
-    <updated>2026-12-16T08:52:33.502232+00:00</updated>
+    <updated>2026-12-16T19:13:58.000917+00:00</updated>
     <link href="https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"/>
     <summary>Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.</summary>
     <published>2026-12-15T23:35:00+00:00</published>
@@ -154,7 +106,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3199338</id>
     <title>Allstate finally admits massive tech outage was caused by AI-driven cyberattacks</title>
-    <updated>2026-12-16T08:52:33.502174+00:00</updated>
+    <updated>2026-12-16T19:13:58.000707+00:00</updated>
     <link href="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"/>
     <summary>The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.</summary>
     <published>2026-12-15T23:48:41+00:00</published>
@@ -162,9 +114,57 @@
   <entry>
     <id>https://techcrunch.com/?p=3198325</id>
     <title>Meta brings Muse to India after forcing Instinct off WhatsApp</title>
-    <updated>2026-12-16T08:52:33.502061+00:00</updated>
+    <updated>2026-12-16T19:13:58.000638+00:00</updated>
     <link href="https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"/>
-    <summary>Muse app will be available only on iOS in India at launch</summary>
+    <summary>The Muse app will be available only on iOS in India at launch.</summary>
     <published>2026-12-16T03:42:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3199471</id>
+    <title>Adobe will let Photoshop and Lightroom users turn off generative AI</title>
+    <updated>2026-12-16T19:13:58.000568+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"/>
+    <summary>Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.</summary>
+    <published>2026-12-16T14:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3199490</id>
+    <title>Meta adds teen safety features, including 15-minute break reminders, after $18B settlement</title>
+    <updated>2026-12-16T19:13:58.000486+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"/>
+    <summary>Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.</summary>
+    <published>2026-12-16T15:34:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3199606</id>
+    <title>Ramp’s valuation nearly doubles in 6 months with $3B raise</title>
+    <updated>2026-12-16T19:13:58.000392+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"/>
+    <summary>Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.</summary>
+    <published>2026-12-16T15:54:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3199719</id>
+    <title>Google will let schools switch off AI in Search after $1B FTC settlement</title>
+    <updated>2026-12-16T19:13:58.000334+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"/>
+    <summary>Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.</summary>
+    <published>2026-12-16T17:39:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3199710</id>
+    <title>Cognition acquires Zellic, its second cyber acquisition in as many months</title>
+    <updated>2026-12-16T19:13:58.000261+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"/>
+    <summary>The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.</summary>
+    <published>2026-12-16T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3199744</id>
+    <title>Cyera, a cybersecurity startup focused on agent safety, raises $1B</title>
+    <updated>2026-12-16T19:13:58.000078+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"/>
+    <summary>Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.</summary>
+    <published>2026-12-16T19:13:34+00:00</published>
   </entry>
 </feed>
