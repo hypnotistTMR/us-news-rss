@@ -2,135 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:foodnavigator</id>
   <title>FoodNavigator USA</title>
-  <updated>2026-12-17T13:54:38.173570+00:00</updated>
+  <updated>2026-12-17T18:46:43.508494+00:00</updated>
   <link href="file:///feeds/foodnavigator.xml" rel="self"/>
   <link href="https://www.foodnavigator-usa.com/arc/outboundfeeds/rss/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: food / Mode: rss</subtitle>
   <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/15/fooditive-plans-rochester-hq-after-grow-ny-win/</id>
-    <title>Precision fermentation startup Fooditive moves to New York, citing EU hurdles</title>
-    <updated>2026-12-17T13:54:38.174792+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/15/fooditive-plans-rochester-hq-after-grow-ny-win/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Precision fermentation company Fooditive plans to move its HQ from Rotterdam to Rochester after winning $500,000 at Grow-NY, citing EU regulatory delays.</summary>
-    <published>2026-12-15T14:22:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/15/almost-one-in-five-glp-1-users-plan-to-pause-treatment-over-christmas/</id>
-    <title>Almost one in five GLP-1 users plan to pause treatment over Christmas</title>
-    <updated>2026-12-17T13:54:38.174742+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/15/almost-one-in-five-glp-1-users-plan-to-pause-treatment-over-christmas/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Almost one in five GLP-1 users plan to pause treatment over Christmas</summary>
-    <published>2026-12-15T14:26:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.confectionerynews.com/Article/2026/12/15/mondelez-unveils-christmas-oreos-powered-by-new-technology/</id>
-    <title>Mondelēz reveals high-tech secret behind latest Oreo launch</title>
-    <updated>2026-12-17T13:54:38.174671+00:00</updated>
-    <link href="https://www.confectionerynews.com/Article/2026/12/15/mondelez-unveils-christmas-oreos-powered-by-new-technology/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Mondelēz International brings Rudolph to Oreo for Christmas, combining nostalgia, festive snacking trends and digital innovation to drive excitement.</summary>
-    <published>2026-12-15T16:26:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/15/dead-plants-accelerate-crop-disease-spread-study-claims/</id>
-    <title>Dead plants can accelerate the spread of crop disease</title>
-    <updated>2026-12-17T13:54:38.174623+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/15/dead-plants-accelerate-crop-disease-spread-study-claims/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Dead plants can accelerate the spread of the crop disease bacterial wilt, a new study claims, spreading bacteria into the soil. The researchers have developed a mathematical model to prevent infections.</summary>
-    <published>2026-12-15T17:46:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/16/our-top-10-apac-fb-policy-stories-from-2026/</id>
-    <title>Regulatory recap: Our Top 10 APAC F&amp;B policy stories from 2026</title>
-    <updated>2026-12-17T13:54:38.174574+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/16/our-top-10-apac-fb-policy-stories-from-2026/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Regulatory recap: Our Top 10 APAC F&amp;B policy stories from 2026</summary>
-    <published>2026-12-16T05:20:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/16/why-nestle-is-betting-240m-on-malaysia/</id>
-    <title>Why Nestlé is betting $240m on Malaysia</title>
-    <updated>2026-12-17T13:54:38.174528+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/16/why-nestle-is-betting-240m-on-malaysia/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Nestlé is pushing for Malaysia to expand halal food manufacturing capabilities</summary>
-    <published>2026-12-16T05:22:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/16/nestle-faces-us-lawsuit-after-cyberattack-and-80m-ransom-demand/</id>
-    <title>Nestlé hit with lawsuit as cyberattack fallout escalates</title>
-    <updated>2026-12-17T13:54:38.174478+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/16/nestle-faces-us-lawsuit-after-cyberattack-and-80m-ransom-demand/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Nestlé faces legal action following a major cyberattack that exposed sensitive personal data, with hackers reportedly demanding an $80 million ransom.</summary>
-    <published>2026-12-16T09:50:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/16/us-state-laws-on-ultra-processed-foods-what-to-know/</id>
-    <title>US states take different approaches to defining ultra-processed foods</title>
-    <updated>2026-12-17T13:54:38.174428+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/16/us-state-laws-on-ultra-processed-foods-what-to-know/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>A proposed US federal UPF definition adds to a patchwork of state laws and proposals, with varying definitions and implications for food policy.</summary>
-    <published>2026-12-16T14:13:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/16/why-cpg-giants-are-buying-and-building-functional-foods/</id>
-    <title>Build or buy? How Hershey, PepsiCo and Danone are betting on functional nutrition</title>
-    <updated>2026-12-17T13:54:38.174379+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/16/why-cpg-giants-are-buying-and-building-functional-foods/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>From protein bars to prebiotic sodas, major food manufacturers are pursuing internal innovation and acquisitions to capitalize on functional nutrition trends, but building lasting consumer loyalty remains a challenge.</summary>
-    <published>2026-12-16T14:14:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/16/cultivated-meat-industry-rejects-usda-call-for-state-bans/</id>
-    <title>Cultivated meat industry fires back at Rollins over state ban push</title>
-    <updated>2026-12-17T13:54:38.174332+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/16/cultivated-meat-industry-rejects-usda-call-for-state-bans/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>AMPS says cultivated meat already faces strict federal oversight after USDA Secretary Brooke Rollins urged states to ban the products.</summary>
-    <published>2026-12-16T14:28:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.confectionerynews.com/Article/2026/12/16/pladis-launches-global-food-tech-challenge-for-healthier-sustainable-snacks/</id>
-    <title>Pladis wants to rewrite the rules of snacking</title>
-    <updated>2026-12-17T13:54:38.174286+00:00</updated>
-    <link href="https://www.confectionerynews.com/Article/2026/12/16/pladis-launches-global-food-tech-challenge-for-healthier-sustainable-snacks/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Pladis launches global food-tech challenge, seeking start-ups to develop healthier, more sustainable snacks without compromising on taste or texture.</summary>
-    <published>2026-12-16T14:58:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/16/upf-fears-rise-across-european-consumers/</id>
-    <title>UPF paradox: Why protein bars don’t always win over chocolate</title>
-    <updated>2026-12-17T13:54:38.174239+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/16/upf-fears-rise-across-european-consumers/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Why are some consumers choosing chocolate over protein bars? New research reveals growing UPF fears, confusion and opportunities for food and beverage</summary>
-    <published>2026-12-16T17:43:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/16/upf-definition-will-eu-take-inspiration-from-us/</id>
-    <title>Will the EU be influenced by the US UPF definition?</title>
-    <updated>2026-12-17T13:54:38.174190+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/16/upf-definition-will-eu-take-inspiration-from-us/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>The US has proposed a federal definition of ultra-processed foods (UPFs). But how much will the European Union, which is in the initial stages of regulating UPFs, be influenced by this?</summary>
-    <published>2026-12-16T17:58:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/17/functional-food-innovation-from-gut-and-mental-health-to-metabolic-nutrition/</id>
-    <title>Functional food innovation: From gut and mental health to metabolic nutrition</title>
-    <updated>2026-12-17T13:54:38.174139+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/17/functional-food-innovation-from-gut-and-mental-health-to-metabolic-nutrition/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>Functional food innovation is seeing more focus on delivering targeted health benefits through daily eating and drinking occasions, with food firms exploring protein and fibre fortification, and ingredients supporting gut health, mental wellbeing and healthy ageing.</summary>
-    <published>2026-12-17T00:05:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.foodnavigator.com/Article/2026/12/17/drink-wholesome-from-stomach-upsets-to-protein-shakes-for-sensitive-guts/</id>
-    <title>Drink Wholesome: From stomach upsets to protein shakes for sensitive guts</title>
-    <updated>2026-12-17T13:54:38.174089+00:00</updated>
-    <link href="https://www.foodnavigator.com/Article/2026/12/17/drink-wholesome-from-stomach-upsets-to-protein-shakes-for-sensitive-guts/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
-    <summary>US firm Drink Wholesome turned a problem into a business opportunity, targeting sensitive guts with protein shakes made from egg whites, fruits, and spices.</summary>
-    <published>2026-12-17T00:13:36+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/17/beyond-mushrooms-spacegoods-bets-on-functional-coffee-for-growth/</id>
     <title>Beyond mushrooms: Spacegoods bets on functional coffee for growth</title>
-    <updated>2026-12-17T13:54:38.174041+00:00</updated>
+    <updated>2026-12-17T18:46:43.509722+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/17/beyond-mushrooms-spacegoods-bets-on-functional-coffee-for-growth/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>UK-based Spacegoods is repositioning around functional coffee, targeting focus, energy, and sleep with its blend of Arabica beans, mushroom nootropics and plant-based adaptogens.</summary>
     <published>2026-12-17T00:15:29+00:00</published>
@@ -138,7 +18,7 @@
   <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/17/twinings-expands-tea-range-with-wellness-and-packaging-updates/</id>
     <title>Twinings expands tea range with wellness and packaging updates</title>
-    <updated>2026-12-17T13:54:38.173990+00:00</updated>
+    <updated>2026-12-17T18:46:43.509670+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/17/twinings-expands-tea-range-with-wellness-and-packaging-updates/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>Twinings is expanding its tea portfolio with wellness-focused products, cold beverage formats and packaging updates targeting convenience and accessibility.</summary>
     <published>2026-12-17T00:17:42+00:00</published>
@@ -146,7 +26,7 @@
   <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/17/foodnavigators-top-10-most-read-apac-stories-from-2026/</id>
     <title>Big news 2026: FoodNavigator’s Top 10 most-read APAC stories this year</title>
-    <updated>2026-12-17T13:54:38.173934+00:00</updated>
+    <updated>2026-12-17T18:46:43.509619+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/17/foodnavigators-top-10-most-read-apac-stories-from-2026/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>We bring to you our top 10 most viewed stories from the APAC food and beverage sector in 2026</summary>
     <published>2026-12-17T00:30:11+00:00</published>
@@ -154,7 +34,7 @@
   <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/17/antimicrobial-resistance-down-in-eu/</id>
     <title>Antimicrobial resistance in the EU: How it can be combatted</title>
-    <updated>2026-12-17T13:54:38.173873+00:00</updated>
+    <updated>2026-12-17T18:46:43.509566+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/17/antimicrobial-resistance-down-in-eu/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>A new report from several European organisations highlights the importance of reducing antibiotic use in order to mitigate the impact of antimicrobial resistance (AMR). AMR saw reductions in European countries where the rate of consumption among food-producing animals was reduced.</summary>
     <published>2026-12-17T08:24:11+00:00</published>
@@ -162,9 +42,129 @@
   <entry>
     <id>https://www.foodnavigator.com/Article/2026/12/17/nestle-cyberattack-what-happened-when-and-why-it-matters/</id>
     <title>Nestlé cyberattack: What happened, when and why it matters</title>
-    <updated>2026-12-17T13:54:38.173797+00:00</updated>
+    <updated>2026-12-17T18:46:43.509515+00:00</updated>
     <link href="https://www.foodnavigator.com/Article/2026/12/17/nestle-cyberattack-what-happened-when-and-why-it-matters/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
     <summary>Nestlé's cyberattack exposes growing cybersecurity risks across the food and beverage industry, from data theft and ransom demands to legal action.</summary>
     <published>2026-12-17T10:40:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/17/what-do-glp-1-users-want-from-food-and-beverage-brands/</id>
+    <title>GLP-1 users want more than protein and smaller portions</title>
+    <updated>2026-12-17T18:46:43.509463+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/17/what-do-glp-1-users-want-from-food-and-beverage-brands/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>What do GLP-1 users want from grocery products? New research reveals consumer priorities for protein, fiber, portion sizes, beverages and alcohol alternatives.</summary>
+    <published>2026-12-17T14:02:16+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/17/the-rise-of-beautrition-can-food-deliver-beauty-from-within/</id>
+    <title>Beautrition: Is the beauty-from-within trend more than skin deep?</title>
+    <updated>2026-12-17T18:46:43.509413+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/17/the-rise-of-beautrition-can-food-deliver-beauty-from-within/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>Can beauty nutrition deliver healthier hair and skin? Explore the rise of collagen-infused foods, supplements and drinks, and what science says about their benefits.</summary>
+    <published>2026-12-17T14:03:25+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/17/whole-foods-picks-zero-waste-as-a-2027-food-trend/</id>
+    <title>Whole Foods declares 2027 the year of Zero Waste 2.0</title>
+    <updated>2026-12-17T18:46:43.509363+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/17/whole-foods-picks-zero-waste-as-a-2027-food-trend/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>Consumers are cutting food waste as prices rise. Whole Foods named zero waste a top 2027 trend, citing Wasted, Graza, Fancypants and more.</summary>
+    <published>2026-12-17T14:04:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/17/soup-to-nuts-podcast-flavors-to-watch-in-2027/</id>
+    <title>Flavor trends for 2027: From comforting twists to complex heat, botanicals and hojicha</title>
+    <updated>2026-12-17T18:46:43.509313+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/17/soup-to-nuts-podcast-flavors-to-watch-in-2027/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>Discover the top food and beverage flavor trends for 2027, from hojicha and botanicals to nuanced spice, fermented flavors and better-for-you innovation.</summary>
+    <published>2026-12-17T14:04:30+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/17/2027-beverage-trends-reshaping-how-consumers-drink/</id>
+    <title>5 ways sipping is shifting in 2027</title>
+    <updated>2026-12-17T18:46:43.509264+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/17/2027-beverage-trends-reshaping-how-consumers-drink/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>From standalone drink purchases to functional beverages, customizable formats and global flavors, five trends show how consumer drinking habits are changing in 2027.</summary>
+    <published>2026-12-17T14:08:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/17/nutrient-density-leads-2027-food-and-beverage-trends/</id>
+    <title>How will nutrient-dense foods drive 2027 product innovation?</title>
+    <updated>2026-12-17T18:46:43.509214+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/17/nutrient-density-leads-2027-food-and-beverage-trends/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>Why does nutrient density lead 2027 food trends? Innova, McKinsey and Kemin point to GLP-1s, protein and consumers reading labels.</summary>
+    <published>2026-12-17T14:09:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/17/how-food-brands-can-navigate-pantones-2027-color-trend/</id>
+    <title>Pantone’s Aqua Fresh signals more than a color trend in food</title>
+    <updated>2026-12-17T18:46:43.509164+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/17/how-food-brands-can-navigate-pantones-2027-color-trend/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>As Pantone’s Aqua Splash captures evolving consumer priorities around wellness and authenticity, food and beverage brands face the challenge of embracing color trends without compromising their identity.</summary>
+    <published>2026-12-17T14:13:25+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/17/protein-packed-desserts-gain-popularity-spate-finds/</id>
+    <title>Beyond the protein craze: What’s shaping the next generation of functional desserts?</title>
+    <updated>2026-12-17T18:46:43.509113+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/17/protein-packed-desserts-gain-popularity-spate-finds/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>Beyond the protein craze: What’s shaping the next generation of functional desserts?</summary>
+    <published>2026-12-17T14:17:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/17/letter-from-the-editor-8-food-trends-shaping-the-industry/</id>
+    <title>Trendspotting 2027: More fun and function, less waste and unnecessary expense</title>
+    <updated>2026-12-17T18:46:43.509062+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/17/letter-from-the-editor-8-food-trends-shaping-the-industry/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>Discover the top food and beverage trends for 2027, from GLP-1-friendly foods and functional desserts to nutrient density, emerging flavors and zero-waste innovation.</summary>
+    <published>2026-12-17T14:25:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dairyreporter.com/Article/2026/12/17/global-milk-production-growth-set-to-slow-unevenly-in-2027/</id>
+    <title>Milk production to fall in Europe as US output and China recover in 2027</title>
+    <updated>2026-12-17T18:46:43.509011+00:00</updated>
+    <link href="https://www.dairyreporter.com/Article/2026/12/17/global-milk-production-growth-set-to-slow-unevenly-in-2027/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>Rabobank forecasts slower global milk production growth in 2027, with European dairy supply declining as the US, China and New Zealand see growth.</summary>
+    <published>2026-12-17T14:26:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/17/doordash-acquisition-of-instacart-needs-more-consideration/</id>
+    <title>FutureShop: DoorDash’s Instacart deal needs scrutiny</title>
+    <updated>2026-12-17T18:46:43.508957+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/17/doordash-acquisition-of-instacart-needs-more-consideration/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>Independent grocers warn that delivery platforms aren't neutral. Lawmakers now want DoorDash to explain how buying Instacart won't worsen that.</summary>
+    <published>2026-12-17T14:43:07+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/17/cereal-brands-add-protein-cut-sugar-amid-scrutiny/</id>
+    <title>How General Mills, Post and WK Kellogg are reinventing cereal</title>
+    <updated>2026-12-17T18:46:43.508877+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/17/cereal-brands-add-protein-cut-sugar-amid-scrutiny/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>General Mills, Post and WK Kellogg are rolling out protein cereals, lower-sugar reformulations and nostalgic co-brands as scrutiny of cereal grows.</summary>
+    <published>2026-12-17T14:43:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/17/sensory-innovation-shapes-2027-beverage-trends/</id>
+    <title>Functional beverages enter a new era of sensory innovation</title>
+    <updated>2026-12-17T18:46:43.508815+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/17/sensory-innovation-shapes-2027-beverage-trends/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>Functional beverages enter a new era of sensory innovation</summary>
+    <published>2026-12-17T14:43:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.confectionerynews.com/Article/2026/12/17/mondelez-unveils-easter-2027-range-with-cadbury-and-toblerone-chocolate-eggs/</id>
+    <title>Mondelēz gets head start on Easter 2027</title>
+    <updated>2026-12-17T18:46:43.508737+00:00</updated>
+    <link href="https://www.confectionerynews.com/Article/2026/12/17/mondelez-unveils-easter-2027-range-with-cadbury-and-toblerone-chocolate-eggs/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>Mondelēz unveils its Easter 2027 confectionery range, featuring Cadbury and Toblerone chocolate eggs, in innovative flavours and sharing treats.</summary>
+    <published>2026-12-17T15:32:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.foodnavigator.com/Article/2026/12/17/la-nina-impact-on-food-industry/</id>
+    <title>After El Niño ends, La Niña could hit food</title>
+    <updated>2026-12-17T18:46:43.508647+00:00</updated>
+    <link href="https://www.foodnavigator.com/Article/2026/12/17/la-nina-impact-on-food-industry/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS"/>
+    <summary>In the aftermath of the largest incidents of El Niño, La Niña has followed. This weather event could also impact food production due to heatwaves and droughts.</summary>
+    <published>2026-12-17T17:34:57+00:00</published>
   </entry>
 </feed>
