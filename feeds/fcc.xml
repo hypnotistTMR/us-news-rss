@@ -2,113 +2,121 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:fcc</id>
   <title>FCC Recent Releases (Combined)</title>
-  <updated>2026-12-17T18:46:47.710679+00:00</updated>
+  <updated>2026-12-17T22:37:47.154278+00:00</updated>
   <link href="file:///feeds/fcc.xml" rel="self"/>
   <link href="https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: telecom / Mode: rss</subtitle>
   <entry>
-    <id>428439</id>
-    <title>Comments Invited On CenturyLink's Section 214 Applications To Discontinue Domestic Legacy Voice Service As Part Of A Technology Transition</title>
-    <updated>2026-12-17T18:46:47.710752+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428439"/>
+    <id>428422</id>
+    <title>FCC Launches Proceeding to Prepare 7 GHz Band for Auction</title>
+    <updated>2026-12-17T22:37:47.154397+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428422"/>
     <summary>.</summary>
-    <published>2026-12-17T18:46:47.710751+00:00</published>
-  </entry>
-  <entry>
-    <id>428418</id>
-    <title>Office of Economics and Analytics and Broadband Data Task Force Announce Opening of Broadband Data Collection Filing Window</title>
-    <updated>2026-12-17T18:46:47.710747+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428418"/>
-    <summary>The Broadband Data Task Force and OEA announce the opening of the BDC filing window on January 4, 2027, for data as-of December 31, 2026 and the deadline for Fabric challenges to be reviewed ahead of the June 2027 Fabric update.</summary>
-    <published>2026-12-17T18:46:47.710746+00:00</published>
-  </entry>
-  <entry>
-    <id>428434</id>
-    <title>FCC Streamlines Telecommunications Relay Services Requirements</title>
-    <updated>2026-12-17T18:46:47.710741+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428434"/>
-    <summary>.</summary>
-    <published>2026-12-17T18:46:47.710740+00:00</published>
-  </entry>
-  <entry>
-    <id>428432</id>
-    <title>FCC Votes to Modernize Intercarrier Compensation Framework for Voice Telecommunications Services</title>
-    <updated>2026-12-17T18:46:47.710737+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428432"/>
-    <summary>.</summary>
-    <published>2026-12-17T18:46:47.710736+00:00</published>
-  </entry>
-  <entry>
-    <id>428430</id>
-    <title>FCC Proposes Stronger Robocall Blocking Rules to Prevent More Scam Calls from Reaching Consumers</title>
-    <updated>2026-12-17T18:46:47.710732+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428430"/>
-    <summary>.</summary>
-    <published>2026-12-17T18:46:47.710732+00:00</published>
+    <published>2026-12-17T22:37:47.154396+00:00</published>
   </entry>
   <entry>
     <id>428426</id>
     <title>FCC Establishes 'Light Licensing' Framework for Spectrum Sharing</title>
-    <updated>2026-12-17T18:46:47.710729+00:00</updated>
+    <updated>2026-12-17T22:37:47.154391+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428426"/>
     <summary>.</summary>
-    <published>2026-12-17T18:46:47.710728+00:00</published>
+    <published>2026-12-17T22:37:47.154390+00:00</published>
   </entry>
   <entry>
-    <id>428424</id>
-    <title>FCC Reviews Framework for Foreign Satellite Systems Operating in America</title>
-    <updated>2026-12-17T18:46:47.710725+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428424"/>
+    <id>428439</id>
+    <title>Comments Invited On CenturyLink's Section 214 Applications To Discontinue Domestic Legacy Voice Service As Part Of A Technology Transition</title>
+    <updated>2026-12-17T22:37:47.154384+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428439"/>
     <summary>.</summary>
-    <published>2026-12-17T18:46:47.710724+00:00</published>
+    <published>2026-12-17T22:37:47.154383+00:00</published>
   </entry>
   <entry>
-    <id>428422</id>
-    <title>FCC Launches Proceeding to Prepare 7 GHz Band for Auction</title>
-    <updated>2026-12-17T18:46:47.710720+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428422"/>
-    <summary>.</summary>
-    <published>2026-12-17T18:46:47.710720+00:00</published>
+    <id>428418</id>
+    <title>Office of Economics and Analytics and Broadband Data Task Force Announce Opening of Broadband Data Collection Filing Window</title>
+    <updated>2026-12-17T22:37:47.154377+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428418"/>
+    <summary>The Broadband Data Task Force and OEA announce the opening of the BDC filing window on January 4, 2027, for data as-of December 31, 2026 and the deadline for Fabric challenges to be reviewed ahead of the June 2027 Fabric update.</summary>
+    <published>2026-12-17T22:37:47.154376+00:00</published>
   </entry>
   <entry>
     <id>428416</id>
     <title>Actions</title>
-    <updated>2026-12-17T18:46:47.710716+00:00</updated>
+    <updated>2026-12-17T22:37:47.154370+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428416"/>
     <summary>.</summary>
-    <published>2026-12-17T18:46:47.710715+00:00</published>
+    <published>2026-12-17T22:37:47.154369+00:00</published>
   </entry>
   <entry>
     <id>428417</id>
     <title>Applications</title>
-    <updated>2026-12-17T18:46:47.710711+00:00</updated>
+    <updated>2026-12-17T22:37:47.154363+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428417"/>
     <summary>.</summary>
-    <published>2026-12-17T18:46:47.710710+00:00</published>
+    <published>2026-12-17T22:37:47.154362+00:00</published>
   </entry>
   <entry>
     <id>428436</id>
     <title>Trusty 2026 DoW Commercial SATCOM Workshop Keynote</title>
-    <updated>2026-12-17T18:46:47.710706+00:00</updated>
+    <updated>2026-12-17T22:37:47.154357+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428436"/>
     <summary>Trusty 2026 DoW Commercial SATCOM Workshop Keynote</summary>
-    <published>2026-12-17T18:46:47.710705+00:00</published>
+    <published>2026-12-17T22:37:47.154355+00:00</published>
   </entry>
   <entry>
-    <id>428428</id>
-    <title>FCC to Modernize Radio and TV Broadcast Ownership Rules</title>
-    <updated>2026-12-17T18:46:47.710700+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428428"/>
+    <id>428432</id>
+    <title>FCC Votes to Modernize Intercarrier Compensation Framework for Voice Telecommunications Services</title>
+    <updated>2026-12-17T22:37:47.154350+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428432"/>
     <summary>.</summary>
-    <published>2026-12-17T18:46:47.710699+00:00</published>
+    <published>2026-12-17T22:37:47.154349+00:00</published>
   </entry>
   <entry>
     <id>428415</id>
     <title>Pleadings</title>
-    <updated>2026-12-17T18:46:47.710687+00:00</updated>
+    <updated>2026-12-17T22:37:47.154343+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428415"/>
     <summary>.</summary>
-    <published>2026-12-17T18:46:47.710682+00:00</published>
+    <published>2026-12-17T22:37:47.154342+00:00</published>
+  </entry>
+  <entry>
+    <id>428433</id>
+    <title>Wireless Telecommunications Bureau Seeks Comment on Whether Proposed Upper C-Band Clearinghouse Selectee Satisfies Selection Criteria</title>
+    <updated>2026-12-17T22:37:47.154336+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428433"/>
+    <summary>WTB seeks comment on whether the Upper C-band Clearinghouse selected by a committee of stakeholders satisfies the requisite criteria.</summary>
+    <published>2026-12-17T22:37:47.154334+00:00</published>
+  </entry>
+  <entry>
+    <id>428428</id>
+    <title>FCC to Modernize Radio and TV Broadcast Ownership Rules</title>
+    <updated>2026-12-17T22:37:47.154316+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428428"/>
+    <summary>.</summary>
+    <published>2026-12-17T22:37:47.154314+00:00</published>
+  </entry>
+  <entry>
+    <id>428430</id>
+    <title>FCC Proposes Stronger Robocall Blocking Rules to Prevent More Scam Calls from Reaching Consumers</title>
+    <updated>2026-12-17T22:37:47.154309+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428430"/>
+    <summary>.</summary>
+    <published>2026-12-17T22:37:47.154307+00:00</published>
+  </entry>
+  <entry>
+    <id>428424</id>
+    <title>FCC Reviews Framework for Foreign Satellite Systems Operating in America</title>
+    <updated>2026-12-17T22:37:47.154300+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428424"/>
+    <summary>.</summary>
+    <published>2026-12-17T22:37:47.154299+00:00</published>
+  </entry>
+  <entry>
+    <id>428434</id>
+    <title>FCC Streamlines Telecommunications Relay Services Requirements</title>
+    <updated>2026-12-17T22:37:47.154286+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428434"/>
+    <summary>.</summary>
+    <published>2026-12-17T22:37:47.154282+00:00</published>
   </entry>
 </feed>

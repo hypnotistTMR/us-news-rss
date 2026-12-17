@@ -2,55 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:techcrunch_ai</id>
   <title>TechCrunch - AI</title>
-  <updated>2026-12-17T18:46:40.727996+00:00</updated>
+  <updated>2026-12-17T22:37:41.776896+00:00</updated>
   <link href="file:///feeds/techcrunch_ai.xml" rel="self"/>
   <link href="https://techcrunch.com/category/artificial-intelligence/feed/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: tech / Mode: rss</subtitle>
   <entry>
-    <id>https://techcrunch.com/?p=3199490</id>
-    <title>Meta adds teen safety features, including 15-minute break reminders, after $18B settlement</title>
-    <updated>2026-12-17T18:46:40.729161+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"/>
-    <summary>Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.</summary>
-    <published>2026-12-16T15:34:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3199606</id>
-    <title>Ramp’s valuation nearly doubles in 6 months with $3B raise</title>
-    <updated>2026-12-17T18:46:40.729104+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"/>
-    <summary>Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.</summary>
-    <published>2026-12-16T15:54:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3199719</id>
-    <title>Google will let schools switch off AI in Search after $1B FTC settlement</title>
-    <updated>2026-12-17T18:46:40.729053+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"/>
-    <summary>Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.</summary>
-    <published>2026-12-16T17:39:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3199710</id>
-    <title>Cognition acquires Zellic, its second cyber acquisition in as many months</title>
-    <updated>2026-12-17T18:46:40.729001+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"/>
-    <summary>The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.</summary>
-    <published>2026-12-16T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/?p=3199744</id>
-    <title>Cyera, a cybersecurity startup focused on agent safety, raises $1B</title>
-    <updated>2026-12-17T18:46:40.728949+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"/>
-    <summary>Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.</summary>
-    <published>2026-12-16T19:13:34+00:00</published>
-  </entry>
-  <entry>
     <id>https://techcrunch.com/?p=3199861</id>
     <title>Muse arrives on Meta AI glasses in the US</title>
-    <updated>2026-12-17T18:46:40.728871+00:00</updated>
+    <updated>2026-12-17T22:37:41.778711+00:00</updated>
     <link href="https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"/>
     <summary>The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.</summary>
     <published>2026-12-16T20:38:07+00:00</published>
@@ -58,7 +18,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3186475</id>
     <title>The unfolding Jensen Huang scandal: a timeline</title>
-    <updated>2026-12-17T18:46:40.728822+00:00</updated>
+    <updated>2026-12-17T22:37:41.778634+00:00</updated>
     <link href="https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"/>
     <summary>Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.</summary>
     <published>2026-12-16T20:40:00+00:00</published>
@@ -66,7 +26,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3199892</id>
     <title>State AGs say they don’t need new laws to rein in frontier AI</title>
-    <updated>2026-12-17T18:46:40.728773+00:00</updated>
+    <updated>2026-12-17T22:37:41.778531+00:00</updated>
     <link href="https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"/>
     <summary>Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.</summary>
     <published>2026-12-16T20:48:54+00:00</published>
@@ -74,7 +34,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3199841</id>
     <title>Google launches Titanium, its first dedicated frontier cyber model</title>
-    <updated>2026-12-17T18:46:40.728724+00:00</updated>
+    <updated>2026-12-17T22:37:41.778435+00:00</updated>
     <link href="https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"/>
     <summary>Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.</summary>
     <published>2026-12-16T22:01:11+00:00</published>
@@ -82,7 +42,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3200117</id>
     <title>Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive</title>
-    <updated>2026-12-17T18:46:40.728675+00:00</updated>
+    <updated>2026-12-17T22:37:41.778356+00:00</updated>
     <link href="https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"/>
     <summary>Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.</summary>
     <published>2026-12-17T00:21:58+00:00</published>
@@ -90,7 +50,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3200114</id>
     <title>Meta’s Muse can now make images and videos, so brace for holiday AI slop</title>
-    <updated>2026-12-17T18:46:40.728625+00:00</updated>
+    <updated>2026-12-17T22:37:41.778260+00:00</updated>
     <link href="https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"/>
     <summary>Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.</summary>
     <published>2026-12-17T01:09:22+00:00</published>
@@ -98,7 +58,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3199837</id>
     <title>How Higgsfield built a fast-growing business around AI video</title>
-    <updated>2026-12-17T18:46:40.728575+00:00</updated>
+    <updated>2026-12-17T22:37:41.778186+00:00</updated>
     <link href="https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"/>
     <summary>Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.</summary>
     <published>2026-12-17T04:53:24+00:00</published>
@@ -106,7 +66,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3200349</id>
     <title>Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’</title>
-    <updated>2026-12-17T18:46:40.728526+00:00</updated>
+    <updated>2026-12-17T22:37:41.778109+00:00</updated>
     <link href="https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"/>
     <summary>Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.</summary>
     <published>2026-12-17T14:30:22+00:00</published>
@@ -114,7 +74,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3200332</id>
     <title>Frontier labs aren’t opening up AI chatbots for user safety testing</title>
-    <updated>2026-12-17T18:46:40.728477+00:00</updated>
+    <updated>2026-12-17T22:37:41.778031+00:00</updated>
     <link href="https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"/>
     <summary>AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.</summary>
     <published>2026-12-17T15:21:16+00:00</published>
@@ -122,7 +82,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3200252</id>
     <title>Pocket says it has sold 600k devices as it preps to launch an agent for work automation</title>
-    <updated>2026-12-17T18:46:40.728426+00:00</updated>
+    <updated>2026-12-17T22:37:41.777954+00:00</updated>
     <link href="https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"/>
     <summary>Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.</summary>
     <published>2026-12-17T17:00:00+00:00</published>
@@ -130,7 +90,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3200536</id>
     <title>Nvidia’s board told to testify publicly about chip smuggling next year</title>
-    <updated>2026-12-17T18:46:40.728357+00:00</updated>
+    <updated>2026-12-17T22:37:41.777875+00:00</updated>
     <link href="https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"/>
     <summary>Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.</summary>
     <published>2026-12-17T17:42:57+00:00</published>
@@ -138,7 +98,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3200560</id>
     <title>Claude will now let you trigger tasks and write emails by voice</title>
-    <updated>2026-12-17T18:46:40.728304+00:00</updated>
+    <updated>2026-12-17T22:37:41.777797+00:00</updated>
     <link href="https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"/>
     <summary>Claude can also now live translate a conversation with another person</summary>
     <published>2026-12-17T18:00:08+00:00</published>
@@ -146,7 +106,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3200570</id>
     <title>Meta’s Muse wants to be the voice of your app</title>
-    <updated>2026-12-17T18:46:40.728249+00:00</updated>
+    <updated>2026-12-17T22:37:41.777720+00:00</updated>
     <link href="https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"/>
     <summary>The same model powering Muse's voice interactions is now available to developers.</summary>
     <published>2026-12-17T18:00:31+00:00</published>
@@ -154,7 +114,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3200528</id>
     <title>Lovable now lets you vibe-code native iOS and Android apps</title>
-    <updated>2026-12-17T18:46:40.728191+00:00</updated>
+    <updated>2026-12-17T22:37:41.777639+00:00</updated>
     <link href="https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"/>
     <summary>The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.</summary>
     <published>2026-12-17T18:09:35+00:00</published>
@@ -162,9 +122,49 @@
   <entry>
     <id>https://techcrunch.com/?p=3200622</id>
     <title>Mistral takes aim at China’s open AI dominance with two new models</title>
-    <updated>2026-12-17T18:46:40.728122+00:00</updated>
+    <updated>2026-12-17T22:37:41.777561+00:00</updated>
     <link href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"/>
     <summary>French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.</summary>
     <published>2026-12-17T18:29:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3199724</id>
+    <title>Small pipes could be a big business—if Autofac can automate it</title>
+    <updated>2026-12-17T22:37:41.777479+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/"/>
+    <summary>Venture capital&amp;#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries [&amp;#8230;]</summary>
+    <published>2026-12-17T19:30:32+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3200578</id>
+    <title>Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China</title>
+    <updated>2026-12-17T22:37:41.777394+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"/>
+    <summary>Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.</summary>
+    <published>2026-12-17T19:55:41+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3200603</id>
+    <title>Lutnick stands by embattled Nvidia CEO Jensen Huang</title>
+    <updated>2026-12-17T22:37:41.777286+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"/>
+    <summary>"You realize how crazy this is," one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.</summary>
+    <published>2026-12-17T20:52:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3200773</id>
+    <title>Mercor acknowledges customers paused projects after security incident</title>
+    <updated>2026-12-17T22:37:41.777202+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"/>
+    <summary>The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.</summary>
+    <published>2026-12-17T20:58:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3200768</id>
+    <title>Grok offered suicide advice to a man who gambled away his savings, lawsuit says</title>
+    <updated>2026-12-17T22:37:41.777100+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"/>
+    <summary>The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.</summary>
+    <published>2026-12-17T22:16:36+00:00</published>
   </entry>
 </feed>
