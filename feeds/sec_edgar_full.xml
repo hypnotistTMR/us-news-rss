@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:sec_edgar_full</id>
   <title>SEC EDGAR - Form 8-K (full-text via API)</title>
-  <updated>2026-12-20T08:57:36.746333+00:00</updated>
+  <updated>2026-12-20T15:01:46.093705+00:00</updated>
   <link href="file:///feeds/sec_edgar_full.xml" rel="self"/>
   <link href="https://efts.sec.gov/LATEST/search-index" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -10,7 +10,7 @@
   <entry>
     <id>edgar:000072312526000042</id>
     <title>MICRON TECHNOLOGY INC  (MU)  (CIK 0000723125) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746998+00:00</updated>
+    <updated>2026-12-20T15:01:46.094384+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000723125&amp;type=8-K"/>
     <summary>0000723125-26-000042:mu-20261217.htm</summary>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -18,7 +18,7 @@
   <entry>
     <id>edgar:000072325426000052</id>
     <title>CINTAS CORP  (CTAS)  (CIK 0000723254) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746981+00:00</updated>
+    <updated>2026-12-20T15:01:46.094365+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000723254&amp;type=8-K"/>
     <summary>0000723254-26-000052:ctas-20261217.htm</summary>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -26,7 +26,7 @@
   <entry>
     <id>edgar:000086672926000029</id>
     <title>SCHOLASTIC CORP  (SCHL)  (CIK 0000866729) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746962+00:00</updated>
+    <updated>2026-12-20T15:01:46.094343+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000866729&amp;type=8-K"/>
     <summary>0000866729-26-000029:schl-20261217.htm</summary>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -34,7 +34,7 @@
   <entry>
     <id>edgar:000087616726000145</id>
     <title>PROGRESS SOFTWARE CORP /MA  (PRGS)  (CIK 0000876167) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746943+00:00</updated>
+    <updated>2026-12-20T15:01:46.094324+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000876167&amp;type=8-K"/>
     <summary>0000876167-26-000145:prgs-20261217.htm</summary>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -42,7 +42,7 @@
   <entry>
     <id>edgar:000107023526000164</id>
     <title>BLACKBERRY Ltd  (BB)  (CIK 0001070235) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746924+00:00</updated>
+    <updated>2026-12-20T15:01:46.094305+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001070235&amp;type=8-K"/>
     <summary>0001070235-26-000164:bbry-20261217.htm</summary>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -50,7 +50,7 @@
   <entry>
     <id>edgar:000110465926138076</id>
     <title>FUELCELL ENERGY INC  (FCEL, FCELB)  (CIK 0000886128) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746906+00:00</updated>
+    <updated>2026-12-20T15:01:46.094287+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000886128&amp;type=8-K"/>
     <summary>0001104659-26-138076:fcel-20261217x8k.htm</summary>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -58,7 +58,7 @@
   <entry>
     <id>edgar:000110465926138117</id>
     <title>INNOVATIVE SOLUTIONS &amp; SUPPORT INC  (IA)  (CIK 0000836690) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746888+00:00</updated>
+    <updated>2026-12-20T15:01:46.094268+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000836690&amp;type=8-K"/>
     <summary>0001104659-26-138117:tm2632106d1_8k.htm</summary>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -66,7 +66,7 @@
   <entry>
     <id>edgar:000117001026000114</id>
     <title>CARMAX INC  (KMX)  (CIK 0001170010) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746869+00:00</updated>
+    <updated>2026-12-20T15:01:46.094250+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001170010&amp;type=8-K"/>
     <summary>0001170010-26-000114:kmx-20261217.htm</summary>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -74,7 +74,7 @@
   <entry>
     <id>edgar:000119312526500385</id>
     <title>Avere Therapeutics, Inc.  (AVRX, NXTC)  (CIK 0001661059) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746851+00:00</updated>
+    <updated>2026-12-20T15:01:46.094232+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001661059&amp;type=8-K"/>
     <summary>0001193125-26-500385:d190678d8k.htm</summary>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -82,7 +82,7 @@
   <entry>
     <id>edgar:000119312526501372</id>
     <title>WORTHINGTON ENTERPRISES, INC.  (WOR)  (CIK 0000108516) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746832+00:00</updated>
+    <updated>2026-12-20T15:01:46.094213+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000108516&amp;type=8-K"/>
     <summary>0001193125-26-501372:wor-20261216.htm</summary>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -90,7 +90,7 @@
   <entry>
     <id>edgar:000121390026130282</id>
     <title>NEUROONE MEDICAL TECHNOLOGIES Corp  (NMTC)  (CIK 0001500198) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746813+00:00</updated>
+    <updated>2026-12-20T15:01:46.094193+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001500198&amp;type=8-K"/>
     <summary>0001213900-26-130282:ea0315623-8k_neuroone.htm</summary>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -98,7 +98,7 @@
   <entry>
     <id>edgar:000121390026130560</id>
     <title>LiveOne, Inc.  (LVO)  (CIK 0001491419) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746794+00:00</updated>
+    <updated>2026-12-20T15:01:46.094174+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001491419&amp;type=8-K"/>
     <summary>0001213900-26-130560:ea0315904-8k_liveone.htm</summary>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -106,7 +106,7 @@
   <entry>
     <id>edgar:000121465926015578</id>
     <title>Good Times Restaurants Inc.  (GTIM)  (CIK 0000825324) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746774+00:00</updated>
+    <updated>2026-12-20T15:01:46.094153+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000825324&amp;type=8-K"/>
     <summary>0001214659-26-015578:gtim12152618k.htm</summary>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -114,7 +114,7 @@
   <entry>
     <id>edgar:000146737326000056</id>
     <title>Accenture plc  (ACN)  (CIK 0001467373) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746755+00:00</updated>
+    <updated>2026-12-20T15:01:46.094134+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001467373&amp;type=8-K"/>
     <summary>0001467373-26-000056:acn-20261217.htm</summary>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -122,7 +122,7 @@
   <entry>
     <id>edgar:000162828026079908</id>
     <title>GENERAL MILLS INC  (GIS)  (CIK 0000040704) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746735+00:00</updated>
+    <updated>2026-12-20T15:01:46.094116+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000040704&amp;type=8-K"/>
     <summary>0001628280-26-079908:gis-20261217.htm</summary>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -130,7 +130,7 @@
   <entry>
     <id>edgar:000162828026079909</id>
     <title>FACTSET RESEARCH SYSTEMS INC  (FDS)  (CIK 0001013237) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746714+00:00</updated>
+    <updated>2026-12-20T15:01:46.094091+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001013237&amp;type=8-K"/>
     <summary>0001628280-26-079909:fds-20261216.htm</summary>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -138,7 +138,7 @@
   <entry>
     <id>edgar:000168316826009621</id>
     <title>Forward Industries, Inc.  (FWDI)  (CIK 0000038264) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746689+00:00</updated>
+    <updated>2026-12-20T15:01:46.094072+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000038264&amp;type=8-K"/>
     <summary>0001683168-26-009621:forward_8k.htm</summary>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -146,7 +146,7 @@
   <entry>
     <id>edgar:000180297426000053</id>
     <title>Mission Produce, Inc.  (AVO)  (CIK 0001802974) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746667+00:00</updated>
+    <updated>2026-12-20T15:01:46.094054+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001802974&amp;type=8-K"/>
     <summary>0001802974-26-000053:avo-20261217.htm</summary>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -154,7 +154,7 @@
   <entry>
     <id>edgar:000081509726000121</id>
     <title>Carnival Corp Ltd.  (CCL)  (CIK 0000815097) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746621+00:00</updated>
+    <updated>2026-12-20T15:01:46.094035+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000815097&amp;type=8-K"/>
     <summary>0000815097-26-000121:ccl-20261218.htm</summary>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -162,7 +162,7 @@
   <entry>
     <id>edgar:000094094426000079</id>
     <title>DARDEN RESTAURANTS INC  (DRI)  (CIK 0000940944) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746603+00:00</updated>
+    <updated>2026-12-20T15:01:46.094014+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000940944&amp;type=8-K"/>
     <summary>0000940944-26-000079:dri-20261218.htm</summary>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -170,7 +170,7 @@
   <entry>
     <id>edgar:000110465926139113</id>
     <title>MESA ROYALTY TRUST/TX  (MTR)  (CIK 0000313364) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746585+00:00</updated>
+    <updated>2026-12-20T15:01:46.093995+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000313364&amp;type=8-K"/>
     <summary>0001104659-26-139113:tm2632275d1_8k.htm</summary>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -178,7 +178,7 @@
   <entry>
     <id>edgar:000110465926139116</id>
     <title>Permianville Royalty Trust  (PVL)  (CIK 0001520048) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746566+00:00</updated>
+    <updated>2026-12-20T15:01:46.093969+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001520048&amp;type=8-K"/>
     <summary>0001104659-26-139116:tm2632332d1_8k.htm</summary>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -186,7 +186,7 @@
   <entry>
     <id>edgar:000110465926139197</id>
     <title>CSP INC /MA/  (CSPI)  (CIK 0000356037) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746548+00:00</updated>
+    <updated>2026-12-20T15:01:46.093945+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000356037&amp;type=8-K"/>
     <summary>0001104659-26-139197:cspi-20261218x8k.htm</summary>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -194,7 +194,7 @@
   <entry>
     <id>edgar:000114036126048643</id>
     <title>BARNWELL INDUSTRIES INC  (BRN)  (CIK 0000010048) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746528+00:00</updated>
+    <updated>2026-12-20T15:01:46.093921+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000010048&amp;type=8-K"/>
     <summary>0001140361-26-048643:ef20087890_form8k.htm</summary>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -202,7 +202,7 @@
   <entry>
     <id>edgar:000119312526502461</id>
     <title>SAN JUAN BASIN ROYALTY TRUST  (SJT)  (CIK 0000319655) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746508+00:00</updated>
+    <updated>2026-12-20T15:01:46.093895+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000319655&amp;type=8-K"/>
     <summary>0001193125-26-502461:december_2026_8-k.htm</summary>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -210,7 +210,7 @@
   <entry>
     <id>edgar:000119312526502578</id>
     <title>PermRock Royalty Trust  (PRT)  (CIK 0001724009) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746482+00:00</updated>
+    <updated>2026-12-20T15:01:46.093875+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001724009&amp;type=8-K"/>
     <summary>0001193125-26-502578:2026-12_permrock_8-k.htm</summary>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -218,7 +218,7 @@
   <entry>
     <id>edgar:000119312526502649</id>
     <title>CROSS TIMBERS ROYALTY TRUST  (CRT)  (CIK 0000881787) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746457+00:00</updated>
+    <updated>2026-12-20T15:01:46.093855+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000881787&amp;type=8-K"/>
     <summary>0001193125-26-502649:crt_8-k_2612_distributio.htm</summary>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -226,7 +226,7 @@
   <entry>
     <id>edgar:000119312526502660</id>
     <title>HUGOTON ROYALTY TRUST  (CIK 0000862022) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746436+00:00</updated>
+    <updated>2026-12-20T15:01:46.093834+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000862022&amp;type=8-K"/>
     <summary>0001193125-26-502660:hgt_8-k_2612_distributio.htm</summary>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -234,7 +234,7 @@
   <entry>
     <id>edgar:000119312526503413</id>
     <title>Fulcrum Therapeutics, Inc.  (FULC, SLTE)  (CIK 0001680581) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746412+00:00</updated>
+    <updated>2026-12-20T15:01:46.093809+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001680581&amp;type=8-K"/>
     <summary>0001193125-26-503413:d189469d8k.htm</summary>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -242,7 +242,7 @@
   <entry>
     <id>edgar:000162828026080245</id>
     <title>WINNEBAGO INDUSTRIES INC  (WGO)  (CIK 0000107687) - 8-K</title>
-    <updated>2026-12-20T08:57:36.746382+00:00</updated>
+    <updated>2026-12-20T15:01:46.093776+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000107687&amp;type=8-K"/>
     <summary>0001628280-26-080245:wgo-20261218.htm</summary>
     <published>2026-12-18T00:00:00+00:00</published>

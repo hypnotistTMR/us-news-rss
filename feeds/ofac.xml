@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:ofac</id>
   <title>Treasury OFAC Recent Actions (scrape, RSS retired 2025-01)</title>
-  <updated>2026-12-20T08:57:50.382576+00:00</updated>
+  <updated>2026-12-20T15:02:38.629572+00:00</updated>
   <link href="file:///feeds/ofac.xml" rel="self"/>
   <link href="https://ofac.treasury.gov/recent-actions" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -10,49 +10,49 @@
   <entry>
     <id>https://ofac.treasury.gov/recent-actions/sanctions-list-updates/</id>
     <title>Sanctions List Updates</title>
-    <updated>2026-12-20T08:57:50.382609+00:00</updated>
+    <updated>2026-12-20T15:02:38.629608+00:00</updated>
     <link href="https://ofac.treasury.gov/recent-actions/sanctions-list-updates/"/>
     <summary>OFAC Recent Action</summary>
-    <published>2026-12-20T08:57:50.382609+00:00</published>
+    <published>2026-12-20T15:02:38.629607+00:00</published>
   </entry>
   <entry>
     <id>https://ofac.treasury.gov/recent-actions/regulations-and-guidance/</id>
     <title>Regulations and Guidance</title>
-    <updated>2026-12-20T08:57:50.382606+00:00</updated>
+    <updated>2026-12-20T15:02:38.629603+00:00</updated>
     <link href="https://ofac.treasury.gov/recent-actions/regulations-and-guidance/"/>
     <summary>OFAC Recent Action</summary>
-    <published>2026-12-20T08:57:50.382605+00:00</published>
+    <published>2026-12-20T15:02:38.629603+00:00</published>
   </entry>
   <entry>
     <id>https://ofac.treasury.gov/recent-actions/miscellaneous/</id>
     <title>Miscellaneous</title>
-    <updated>2026-12-20T08:57:50.382602+00:00</updated>
+    <updated>2026-12-20T15:02:38.629599+00:00</updated>
     <link href="https://ofac.treasury.gov/recent-actions/miscellaneous/"/>
     <summary>OFAC Recent Action</summary>
-    <published>2026-12-20T08:57:50.382601+00:00</published>
+    <published>2026-12-20T15:02:38.629598+00:00</published>
   </entry>
   <entry>
     <id>https://ofac.treasury.gov/recent-actions/general-licenses/</id>
     <title>General Licenses</title>
-    <updated>2026-12-20T08:57:50.382598+00:00</updated>
+    <updated>2026-12-20T15:02:38.629595+00:00</updated>
     <link href="https://ofac.treasury.gov/recent-actions/general-licenses/"/>
     <summary>OFAC Recent Action</summary>
-    <published>2026-12-20T08:57:50.382597+00:00</published>
+    <published>2026-12-20T15:02:38.629594+00:00</published>
   </entry>
   <entry>
     <id>https://ofac.treasury.gov/recent-actions/enforcement-actions/</id>
     <title>Enforcement Actions</title>
-    <updated>2026-12-20T08:57:50.382593+00:00</updated>
+    <updated>2026-12-20T15:02:38.629589+00:00</updated>
     <link href="https://ofac.treasury.gov/recent-actions/enforcement-actions/"/>
     <summary>OFAC Recent Action</summary>
-    <published>2026-12-20T08:57:50.382592+00:00</published>
+    <published>2026-12-20T15:02:38.629588+00:00</published>
   </entry>
   <entry>
     <id>https://ofac.treasury.gov/recent-actions/</id>
     <title>All Recent Actions</title>
-    <updated>2026-12-20T08:57:50.382582+00:00</updated>
+    <updated>2026-12-20T15:02:38.629578+00:00</updated>
     <link href="https://ofac.treasury.gov/recent-actions/"/>
     <summary>OFAC Recent Action</summary>
-    <published>2026-12-20T08:57:50.382579+00:00</published>
+    <published>2026-12-20T15:02:38.629575+00:00</published>
   </entry>
 </feed>
