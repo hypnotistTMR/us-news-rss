@@ -2,17 +2,25 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:fcc</id>
   <title>FCC Recent Releases (Combined)</title>
-  <updated>2026-12-18T14:32:03.498573+00:00</updated>
+  <updated>2026-12-22T15:11:21.956144+00:00</updated>
   <link href="file:///feeds/fcc.xml" rel="self"/>
   <link href="https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: telecom / Mode: rss</subtitle>
   <entry>
-    <id>428449</id>
-    <title>OGC Announces OMB Approval of Modernized Suspension and Debarment Rules</title>
-    <updated>2026-12-18T14:32:03.498581+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428449"/>
+    <id>428542</id>
+    <title>FCC Announces Fast-Track Spectrum Licensing for Recurring Public Events</title>
+    <updated>2026-12-22T15:11:21.956172+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428542"/>
+    <summary>Allows Sports, Music, and Entertainment Productions to Hold Flexible Experimental Licenses for Up to Two Years, Cutting Down on Unnecessary Paperwork</summary>
+    <published>2026-12-22T15:11:21.956170+00:00</published>
+  </entry>
+  <entry>
+    <id>428510</id>
+    <title>Office of Engineering and Technology Provides Guidance On Streamlined Processing For Experimental Licensing</title>
+    <updated>2026-12-22T15:11:21.956151+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428510"/>
     <summary>.</summary>
-    <published>2026-12-18T14:32:03.498577+00:00</published>
+    <published>2026-12-22T15:11:21.956148+00:00</published>
   </entry>
 </feed>
