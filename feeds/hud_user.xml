@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:hud_user</id>
   <title>HUD User Research Reports (scrape)</title>
-  <updated>2026-12-22T20:55:55.998562+00:00</updated>
+  <updated>2026-12-23T00:56:35.465058+00:00</updated>
   <link href="file:///feeds/hud_user.xml" rel="self"/>
   <link href="https://www.huduser.gov/portal/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -10,241 +10,241 @@
   <entry>
     <id>https://www.huduser.gov/portal/datasets/nchs-hud-data-linkage.html</id>
     <title>NCHS - HUD Data Linkage</title>
-    <updated>2026-12-22T20:55:55.998773+00:00</updated>
+    <updated>2026-12-23T00:56:35.465229+00:00</updated>
     <link href="https://www.huduser.gov/portal/datasets/nchs-hud-data-linkage.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998772+00:00</published>
+    <published>2026-12-23T00:56:35.465229+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/datasets/lihtc.html</id>
     <title>Low-Income Housing Tax Credit</title>
-    <updated>2026-12-22T20:55:55.998768+00:00</updated>
+    <updated>2026-12-23T00:56:35.465225+00:00</updated>
     <link href="https://www.huduser.gov/portal/datasets/lihtc.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998767+00:00</published>
+    <published>2026-12-23T00:56:35.465224+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/datasets/update-schedule.html</id>
     <title>Dataset Update Schedule</title>
-    <updated>2026-12-22T20:55:55.998763+00:00</updated>
+    <updated>2026-12-23T00:56:35.465220+00:00</updated>
     <link href="https://www.huduser.gov/portal/datasets/update-schedule.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998762+00:00</published>
+    <published>2026-12-23T00:56:35.465220+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/datasets/cp.html</id>
     <title>Consolidated Planning/CHAS Data</title>
-    <updated>2026-12-22T20:55:55.998757+00:00</updated>
+    <updated>2026-12-23T00:56:35.465216+00:00</updated>
     <link href="https://www.huduser.gov/portal/datasets/cp.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998756+00:00</published>
+    <published>2026-12-23T00:56:35.465216+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/datasets/50per.html</id>
     <title>50th Percentile Rent Estimates</title>
-    <updated>2026-12-22T20:55:55.998752+00:00</updated>
+    <updated>2026-12-23T00:56:35.465212+00:00</updated>
     <link href="https://www.huduser.gov/portal/datasets/50per.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998751+00:00</published>
+    <published>2026-12-23T00:56:35.465211+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/research/pdr_data-license.html</id>
     <title>Data License for Access to Restricted Data</title>
-    <updated>2026-12-22T20:55:55.998747+00:00</updated>
+    <updated>2026-12-23T00:56:35.465208+00:00</updated>
     <link href="https://www.huduser.gov/portal/research/pdr_data-license.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998746+00:00</published>
+    <published>2026-12-23T00:56:35.465207+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/datasets/ahar.html</id>
     <title>Annual Homelessness Assessment Report (AHAR)</title>
-    <updated>2026-12-22T20:55:55.998742+00:00</updated>
+    <updated>2026-12-23T00:56:35.465203+00:00</updated>
     <link href="https://www.huduser.gov/portal/datasets/ahar.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998741+00:00</published>
+    <published>2026-12-23T00:56:35.465203+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/datasets/ahs.html</id>
     <title>American Housing Survey</title>
-    <updated>2026-12-22T20:55:55.998737+00:00</updated>
+    <updated>2026-12-23T00:56:35.465200+00:00</updated>
     <link href="https://www.huduser.gov/portal/datasets/ahs.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998735+00:00</published>
+    <published>2026-12-23T00:56:35.465199+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/datasets/acs-hud-data-linkage.html</id>
     <title>ACS-HUD Data Linkage</title>
-    <updated>2026-12-22T20:55:55.998732+00:00</updated>
+    <updated>2026-12-23T00:56:35.465196+00:00</updated>
     <link href="https://www.huduser.gov/portal/datasets/acs-hud-data-linkage.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998731+00:00</published>
+    <published>2026-12-23T00:56:35.465195+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/publications/workpapr.html</id>
     <title>Staff Working Papers</title>
-    <updated>2026-12-22T20:55:55.998727+00:00</updated>
+    <updated>2026-12-23T00:56:35.465192+00:00</updated>
     <link href="https://www.huduser.gov/portal/publications/workpapr.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998726+00:00</published>
+    <published>2026-12-23T00:56:35.465192+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/rbc/home.html</id>
     <title>Regulatory Barriers Clearinghouse</title>
-    <updated>2026-12-22T20:55:55.998722+00:00</updated>
+    <updated>2026-12-23T00:56:35.465188+00:00</updated>
     <link href="https://www.huduser.gov/portal/rbc/home.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998721+00:00</published>
+    <published>2026-12-23T00:56:35.465187+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/publications/mdrt_reports.html</id>
     <title>Multidisciplinary Research Team</title>
-    <updated>2026-12-22T20:55:55.998717+00:00</updated>
+    <updated>2026-12-23T00:56:35.465178+00:00</updated>
     <link href="https://www.huduser.gov/portal/publications/mdrt_reports.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998715+00:00</published>
+    <published>2026-12-23T00:56:35.465178+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/ushmc/home.html</id>
     <title>U.S. Housing Market Conditions</title>
-    <updated>2026-12-22T20:55:55.998711+00:00</updated>
+    <updated>2026-12-23T00:56:35.465173+00:00</updated>
     <link href="https://www.huduser.gov/portal/ushmc/home.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998710+00:00</published>
+    <published>2026-12-23T00:56:35.465172+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/rp/home.html</id>
     <title>Research Partnerships</title>
-    <updated>2026-12-22T20:55:55.998706+00:00</updated>
+    <updated>2026-12-23T00:56:35.465169+00:00</updated>
     <link href="https://www.huduser.gov/portal/rp/home.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998705+00:00</published>
+    <published>2026-12-23T00:56:35.465168+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/msi/centers-of-excellence.html</id>
     <title>Research Centers of Excellence</title>
-    <updated>2026-12-22T20:55:55.998701+00:00</updated>
+    <updated>2026-12-23T00:56:35.465164+00:00</updated>
     <link href="https://www.huduser.gov/portal/msi/centers-of-excellence.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998700+00:00</published>
+    <published>2026-12-23T00:56:35.465163+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/ongoing/homepage.html</id>
     <title>Ongoing Research Activities</title>
-    <updated>2026-12-22T20:55:55.998696+00:00</updated>
+    <updated>2026-12-23T00:56:35.465158+00:00</updated>
     <link href="https://www.huduser.gov/portal/ongoing/homepage.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998695+00:00</published>
+    <published>2026-12-23T00:56:35.465157+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/publications/pdrpubli.html</id>
     <title>RESEARCH &amp; PUBLICATIONS</title>
-    <updated>2026-12-22T20:55:55.998690+00:00</updated>
+    <updated>2026-12-23T00:56:35.465138+00:00</updated>
     <link href="https://www.huduser.gov/portal/publications/pdrpubli.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998689+00:00</published>
+    <published>2026-12-23T00:56:35.465137+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/about/evaluation-policy.html</id>
     <title>HUD Evaluation Policy Statement</title>
-    <updated>2026-12-22T20:55:55.998685+00:00</updated>
+    <updated>2026-12-23T00:56:35.465133+00:00</updated>
     <link href="https://www.huduser.gov/portal/about/evaluation-policy.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998684+00:00</published>
+    <published>2026-12-23T00:56:35.465132+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/about/secaward.html</id>
     <title>HUD Secretary's Awards</title>
-    <updated>2026-12-22T20:55:55.998679+00:00</updated>
+    <updated>2026-12-23T00:56:35.465128+00:00</updated>
     <link href="https://www.huduser.gov/portal/about/secaward.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998678+00:00</published>
+    <published>2026-12-23T00:56:35.465128+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/ocdo/homepage.html</id>
     <title>Office of the Chief Data Officer</title>
-    <updated>2026-12-22T20:55:55.998657+00:00</updated>
+    <updated>2026-12-23T00:56:35.465124+00:00</updated>
     <link href="https://www.huduser.gov/portal/ocdo/homepage.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998656+00:00</published>
+    <published>2026-12-23T00:56:35.465123+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/ota/homepage.html</id>
     <title>Office of Technical Assistance</title>
-    <updated>2026-12-22T20:55:55.998650+00:00</updated>
+    <updated>2026-12-23T00:56:35.465118+00:00</updated>
     <link href="https://www.huduser.gov/portal/ota/homepage.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998649+00:00</published>
+    <published>2026-12-23T00:56:35.465118+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/ipad/home.html</id>
     <title>International and Philanthropic Affairs Division</title>
-    <updated>2026-12-22T20:55:55.998642+00:00</updated>
+    <updated>2026-12-23T00:56:35.465113+00:00</updated>
     <link href="https://www.huduser.gov/portal/ipad/home.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998641+00:00</published>
+    <published>2026-12-23T00:56:35.465112+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/challenge/home.html</id>
     <title>IAH Student Design and Planning Competition</title>
-    <updated>2026-12-22T20:55:55.998635+00:00</updated>
+    <updated>2026-12-23T00:56:35.465109+00:00</updated>
     <link href="https://www.huduser.gov/portal/challenge/home.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998634+00:00</published>
+    <published>2026-12-23T00:56:35.465108+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/eviction-protection-grant.html</id>
     <title>Eviction Protection Grant Program</title>
-    <updated>2026-12-22T20:55:55.998629+00:00</updated>
+    <updated>2026-12-23T00:56:35.465104+00:00</updated>
     <link href="https://www.huduser.gov/portal/eviction-protection-grant.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998627+00:00</published>
+    <published>2026-12-23T00:56:35.465103+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/ihs.html</id>
     <title>Innovative Housing Showcase</title>
-    <updated>2026-12-22T20:55:55.998622+00:00</updated>
+    <updated>2026-12-23T00:56:35.465099+00:00</updated>
     <link href="https://www.huduser.gov/portal/ihs.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998620+00:00</published>
+    <published>2026-12-23T00:56:35.465098+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/about/guidelines_and_brochures.html</id>
     <title>Brochures and Guides</title>
-    <updated>2026-12-22T20:55:55.998614+00:00</updated>
+    <updated>2026-12-23T00:56:35.465093+00:00</updated>
     <link href="https://www.huduser.gov/portal/about/guidelines_and_brochures.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998612+00:00</published>
+    <published>2026-12-23T00:56:35.465091+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/about/field-economist-orgchart.html</id>
     <title>Field Economist Organizational Chart</title>
-    <updated>2026-12-22T20:55:55.998607+00:00</updated>
+    <updated>2026-12-23T00:56:35.465087+00:00</updated>
     <link href="https://www.huduser.gov/portal/about/field-economist-orgchart.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998605+00:00</published>
+    <published>2026-12-23T00:56:35.465086+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/about/org_charts.html</id>
     <title>Organizational Chart</title>
-    <updated>2026-12-22T20:55:55.998600+00:00</updated>
+    <updated>2026-12-23T00:56:35.465083+00:00</updated>
     <link href="https://www.huduser.gov/portal/about/org_charts.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998599+00:00</published>
+    <published>2026-12-23T00:56:35.465082+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/about/pdrdvsn_desc.html</id>
     <title>Office/Division Descriptions</title>
-    <updated>2026-12-22T20:55:55.998593+00:00</updated>
+    <updated>2026-12-23T00:56:35.465077+00:00</updated>
     <link href="https://www.huduser.gov/portal/about/pdrdvsn_desc.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998592+00:00</published>
+    <published>2026-12-23T00:56:35.465076+00:00</published>
   </entry>
   <entry>
     <id>https://www.huduser.gov/portal/ota/funding-opportunities.html</id>
     <title>Funding Opportunities</title>
-    <updated>2026-12-22T20:55:55.998575+00:00</updated>
+    <updated>2026-12-23T00:56:35.465065+00:00</updated>
     <link href="https://www.huduser.gov/portal/ota/funding-opportunities.html"/>
     <summary>HUD User</summary>
-    <published>2026-12-22T20:55:55.998568+00:00</published>
+    <published>2026-12-23T00:56:35.465062+00:00</published>
   </entry>
 </feed>
