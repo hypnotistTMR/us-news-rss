@@ -2,25 +2,217 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:fcc</id>
   <title>FCC Recent Releases (Combined)</title>
-  <updated>2026-12-22T15:11:21.956144+00:00</updated>
+  <updated>2026-12-23T20:20:34.515845+00:00</updated>
   <link href="file:///feeds/fcc.xml" rel="self"/>
   <link href="https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: telecom / Mode: rss</subtitle>
   <entry>
-    <id>428542</id>
-    <title>FCC Announces Fast-Track Spectrum Licensing for Recurring Public Events</title>
-    <updated>2026-12-22T15:11:21.956172+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428542"/>
-    <summary>Allows Sports, Music, and Entertainment Productions to Hold Flexible Experimental Licenses for Up to Two Years, Cutting Down on Unnecessary Paperwork</summary>
-    <published>2026-12-22T15:11:21.956170+00:00</published>
+    <id>428562</id>
+    <title>Wireless Telecommunications Bureau Site-By-Site Accepted for Filing</title>
+    <updated>2026-12-23T20:20:34.516076+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428562"/>
+    <summary>.</summary>
+    <published>2026-12-23T20:20:34.516074+00:00</published>
   </entry>
   <entry>
-    <id>428510</id>
-    <title>Office of Engineering and Technology Provides Guidance On Streamlined Processing For Experimental Licensing</title>
-    <updated>2026-12-22T15:11:21.956151+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428510"/>
+    <id>428596</id>
+    <title>Applications</title>
+    <updated>2026-12-23T20:20:34.516067+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428596"/>
     <summary>.</summary>
-    <published>2026-12-22T15:11:21.956148+00:00</published>
+    <published>2026-12-23T20:20:34.516066+00:00</published>
+  </entry>
+  <entry>
+    <id>428580</id>
+    <title>Wireless Telecommunications Bureau Market Based Licenses Termination Pending Public Notice</title>
+    <updated>2026-12-23T20:20:34.516058+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428580"/>
+    <summary>.</summary>
+    <published>2026-12-23T20:20:34.516056+00:00</published>
+  </entry>
+  <entry>
+    <id>428571</id>
+    <title>Wireless Telecommunications Bureau Assignment of License Authorization Applications, Transfer of Control of Licensee Applications, and De Facto Transfer Lease Applications, and Designated Entity Repor</title>
+    <updated>2026-12-23T20:20:34.516048+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428571"/>
+    <summary>Filing</summary>
+    <published>2026-12-23T20:20:34.516046+00:00</published>
+  </entry>
+  <entry>
+    <id>428577</id>
+    <title>Public Safety and Homeland Security Bureau Assignment of License authorization Applications, Transfer of Control of Licensee Applications, De Facto Transfer Lease Applications and Spectrum Manager Lea</title>
+    <updated>2026-12-23T20:20:34.516038+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428577"/>
+    <summary>Eligibility Event Applications, And Designated Entity Annual Reports Action</summary>
+    <published>2026-12-23T20:20:34.516036+00:00</published>
+  </entry>
+  <entry>
+    <id>428552</id>
+    <title>Public Safety and Homeland Security Bureau Market-Based Applications Accepted for Filing</title>
+    <updated>2026-12-23T20:20:34.516026+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428552"/>
+    <summary>.</summary>
+    <published>2026-12-23T20:20:34.516025+00:00</published>
+  </entry>
+  <entry>
+    <id>428610</id>
+    <title>Satellite Communications Services - SES</title>
+    <updated>2026-12-23T20:20:34.516018+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428610"/>
+    <summary>.</summary>
+    <published>2026-12-23T20:20:34.516016+00:00</published>
+  </entry>
+  <entry>
+    <id>428608</id>
+    <title>Satellite Communications Services - SES</title>
+    <updated>2026-12-23T20:20:34.516010+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428608"/>
+    <summary>.</summary>
+    <published>2026-12-23T20:20:34.516009+00:00</published>
+  </entry>
+  <entry>
+    <id>428588</id>
+    <title>Public Safety and Homeland Security Bureau Site Based Licenses Termination Pending Public Notice</title>
+    <updated>2026-12-23T20:20:34.516002+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428588"/>
+    <summary>.</summary>
+    <published>2026-12-23T20:20:34.516000+00:00</published>
+  </entry>
+  <entry>
+    <id>428586</id>
+    <title>Public Safety and Homeland Security Bureau Market Based Licenses Termination Pending Public Notice</title>
+    <updated>2026-12-23T20:20:34.515993+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428586"/>
+    <summary>.</summary>
+    <published>2026-12-23T20:20:34.515991+00:00</published>
+  </entry>
+  <entry>
+    <id>428573</id>
+    <title>Public Safety and Homeland Security Bureau Assignment of License Authorization Applications, Transfer of Control of Licensee Applications, and De Facto Transfer Lease Applications, and Designated Enti</title>
+    <updated>2026-12-23T20:20:34.515984+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428573"/>
+    <summary>For Filing</summary>
+    <published>2026-12-23T20:20:34.515982+00:00</published>
+  </entry>
+  <entry>
+    <id>428584</id>
+    <title>Wireless Telecommunications Bureau Site Based Licenses Termination Pending Public Notice</title>
+    <updated>2026-12-23T20:20:34.515975+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428584"/>
+    <summary>.</summary>
+    <published>2026-12-23T20:20:34.515974+00:00</published>
+  </entry>
+  <entry>
+    <id>428563</id>
+    <title>Public Safety and Homeland Security Bureau Site-By-Site Action</title>
+    <updated>2026-12-23T20:20:34.515968+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428563"/>
+    <summary>.</summary>
+    <published>2026-12-23T20:20:34.515966+00:00</published>
+  </entry>
+  <entry>
+    <id>428561</id>
+    <title>Public Safety and Homeland Security Bureau Site-By-Site Accepted for Filing</title>
+    <updated>2026-12-23T20:20:34.515961+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428561"/>
+    <summary>.</summary>
+    <published>2026-12-23T20:20:34.515960+00:00</published>
+  </entry>
+  <entry>
+    <id>428554</id>
+    <title>Public Safety and Homeland Security Bureau Market-Based Applications Action</title>
+    <updated>2026-12-23T20:20:34.515955+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428554"/>
+    <summary>.</summary>
+    <published>2026-12-23T20:20:34.515954+00:00</published>
+  </entry>
+  <entry>
+    <id>428553</id>
+    <title>Wireless Telecommunications Bureau Market-Based Applications Accepted for Filing</title>
+    <updated>2026-12-23T20:20:34.515946+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428553"/>
+    <summary>.</summary>
+    <published>2026-12-23T20:20:34.515945+00:00</published>
+  </entry>
+  <entry>
+    <id>428555</id>
+    <title>Wireless Telecommunications Bureau Market-Based Applications Action</title>
+    <updated>2026-12-23T20:20:34.515936+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428555"/>
+    <summary>.</summary>
+    <published>2026-12-23T20:20:34.515933+00:00</published>
+  </entry>
+  <entry>
+    <id>428593</id>
+    <title>In the Matter of Lumen Technologies, Inc.</title>
+    <updated>2026-12-23T20:20:34.515924+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428593"/>
+    <summary>FCC imposes a penalty of $867,000 against Lumen Technologies, Inc. for willful and repeated failure to transmit all 911 calls and provide timely notice to Public Safety Answering Points (PSAPs) during two 911 outages.</summary>
+    <published>2026-12-23T20:20:34.515922+00:00</published>
+  </entry>
+  <entry>
+    <id>428579</id>
+    <title>Extension of Deadlines Falling on Dec. 24 Federal Holiday</title>
+    <updated>2026-12-23T20:20:34.515916+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428579"/>
+    <summary>.</summary>
+    <published>2026-12-23T20:20:34.515915+00:00</published>
+  </entry>
+  <entry>
+    <id>428590</id>
+    <title>The Public Safety and Homeland Security Bureau Announces Conditional Approval and Exemption of Certain Uncrewed Aircraft Systems and Advanced Robotic Devices From FCC Covered List</title>
+    <updated>2026-12-23T20:20:34.515910+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428590"/>
+    <summary>.</summary>
+    <published>2026-12-23T20:20:34.515908+00:00</published>
+  </entry>
+  <entry>
+    <id>428595</id>
+    <title>Actions</title>
+    <updated>2026-12-23T20:20:34.515902+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428595"/>
+    <summary>.</summary>
+    <published>2026-12-23T20:20:34.515900+00:00</published>
+  </entry>
+  <entry>
+    <id>428606</id>
+    <title>Cable Television Relay Service (CARS) Applications</title>
+    <updated>2026-12-23T20:20:34.515894+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428606"/>
+    <summary>.</summary>
+    <published>2026-12-23T20:20:34.515893+00:00</published>
+  </entry>
+  <entry>
+    <id>428604</id>
+    <title>Antenna Structure Registration Service Information - Environmental Action</title>
+    <updated>2026-12-23T20:20:34.515888+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428604"/>
+    <summary>.</summary>
+    <published>2026-12-23T20:20:34.515886+00:00</published>
+  </entry>
+  <entry>
+    <id>428564</id>
+    <title>Wireless Telecommunications Bureau Site-By-Site Action</title>
+    <updated>2026-12-23T20:20:34.515881+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428564"/>
+    <summary>.</summary>
+    <published>2026-12-23T20:20:34.515880+00:00</published>
+  </entry>
+  <entry>
+    <id>428594</id>
+    <title>Pleadings</title>
+    <updated>2026-12-23T20:20:34.515872+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428594"/>
+    <summary>.</summary>
+    <published>2026-12-23T20:20:34.515870+00:00</published>
+  </entry>
+  <entry>
+    <id>428575</id>
+    <title>Wireless Telecommunications Bureau Assignment of License Authorization Applications, Transfer of Control of Licensee Applications, De Facto Transfer Lease Applications and Spectrum Manager Lease Notif</title>
+    <updated>2026-12-23T20:20:34.515855+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428575"/>
+    <summary>Event Applications, And Designated Entity Annual Reports Action</summary>
+    <published>2026-12-23T20:20:34.515850+00:00</published>
   </entry>
 </feed>
