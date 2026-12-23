@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:sec_edgar_full</id>
   <title>SEC EDGAR - Form 8-K (full-text via API)</title>
-  <updated>2026-12-23T00:55:38.812131+00:00</updated>
+  <updated>2026-12-23T06:47:05.004850+00:00</updated>
   <link href="file:///feeds/sec_edgar_full.xml" rel="self"/>
   <link href="https://efts.sec.gov/LATEST/search-index" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -10,7 +10,7 @@
   <entry>
     <id>edgar:000162828026080894</id>
     <title>Ares Sports, Media &amp; Entertainment Opportunities LP  (CIK 0002046946) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812879+00:00</updated>
+    <updated>2026-12-23T06:47:05.005423+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0002046946&amp;type=8-K"/>
     <summary>0001628280-26-080894:asme-20261222.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -18,7 +18,7 @@
   <entry>
     <id>edgar:000162828026080897</id>
     <title>Wingstop Inc.  (WING)  (CIK 0001636222) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812860+00:00</updated>
+    <updated>2026-12-23T06:47:05.005408+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001636222&amp;type=8-K"/>
     <summary>0001628280-26-080897:wing-20261221.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -26,7 +26,7 @@
   <entry>
     <id>edgar:000162828026080898</id>
     <title>ARES STRATEGIC INCOME FUND  (CIK 0001918712) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812840+00:00</updated>
+    <updated>2026-12-23T06:47:05.005393+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001918712&amp;type=8-K"/>
     <summary>0001628280-26-080898:asif-20261222.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -34,7 +34,7 @@
   <entry>
     <id>edgar:000162828026080918</id>
     <title>UFP TECHNOLOGIES INC  (UFPT)  (CIK 0000914156) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812820+00:00</updated>
+    <updated>2026-12-23T06:47:05.005379+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000914156&amp;type=8-K"/>
     <summary>0001628280-26-080918:ufpt-20261216.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -42,7 +42,7 @@
   <entry>
     <id>edgar:000162828026080924</id>
     <title>Cerence Inc.  (CRNC)  (CIK 0001768267) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812800+00:00</updated>
+    <updated>2026-12-23T06:47:05.005366+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001768267&amp;type=8-K"/>
     <summary>0001628280-26-080924:crnc-20261218.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -50,7 +50,7 @@
   <entry>
     <id>edgar:000162828026080928</id>
     <title>Sprout Social, Inc.  (SPT)  (CIK 0001517375) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812781+00:00</updated>
+    <updated>2026-12-23T06:47:05.005352+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001517375&amp;type=8-K"/>
     <summary>0001628280-26-080928:spt-20261217.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -58,7 +58,7 @@
   <entry>
     <id>edgar:000162828026080933</id>
     <title>Shutterstock, Inc.  (SSTK)  (CIK 0001549346) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812763+00:00</updated>
+    <updated>2026-12-23T06:47:05.005338+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001549346&amp;type=8-K"/>
     <summary>0001628280-26-080933:sstk-20261222.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -66,7 +66,7 @@
   <entry>
     <id>edgar:000162828026080957</id>
     <title>Ellington Financial Inc.  (EFC, EFC-PB, EFC-PC, EFC-PD)  (CIK 0001411342) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812744+00:00</updated>
+    <updated>2026-12-23T06:47:05.005324+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001411342&amp;type=8-K"/>
     <summary>0001628280-26-080957:efc-20261222.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -74,7 +74,7 @@
   <entry>
     <id>edgar:000162828026080962</id>
     <title>Arcutis Biotherapeutics, Inc.  (ARQT)  (CIK 0001787306) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812725+00:00</updated>
+    <updated>2026-12-23T06:47:05.005309+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001787306&amp;type=8-K"/>
     <summary>0001628280-26-080962:arqt-20261222.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -82,7 +82,7 @@
   <entry>
     <id>edgar:000165495426010714</id>
     <title>WIDEPOINT CORP  (WYY)  (CIK 0001034760) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812706+00:00</updated>
+    <updated>2026-12-23T06:47:05.005294+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001034760&amp;type=8-K"/>
     <summary>0001654954-26-010714:wyy_8k.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -90,7 +90,7 @@
   <entry>
     <id>edgar:000165495426010755</id>
     <title>Federal Home Loan Bank of New York  (CIK 0001329842) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812686+00:00</updated>
+    <updated>2026-12-23T06:47:05.005279+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001329842&amp;type=8-K"/>
     <summary>0001654954-26-010755:fhlbny_8k.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -98,7 +98,7 @@
   <entry>
     <id>edgar:000165495426010786</id>
     <title>TOMI Environmental Solutions, Inc.  (TOMZ)  (CIK 0000314227) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812667+00:00</updated>
+    <updated>2026-12-23T06:47:05.005264+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000314227&amp;type=8-K"/>
     <summary>0001654954-26-010786:tomz_8k.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -106,7 +106,7 @@
   <entry>
     <id>edgar:000168316826009718</id>
     <title>Kartoon Studios, Inc.  (TOON)  (CIK 0001355848) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812646+00:00</updated>
+    <updated>2026-12-23T06:47:05.005248+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001355848&amp;type=8-K"/>
     <summary>0001683168-26-009718:kartoon_8k.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -114,7 +114,7 @@
   <entry>
     <id>edgar:000168316826009720</id>
     <title>Edgemode, Inc.  (EDGM)  (CIK 0001652958) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812627+00:00</updated>
+    <updated>2026-12-23T06:47:05.005232+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001652958&amp;type=8-K"/>
     <summary>0001683168-26-009720:edgemode_8k.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -122,7 +122,7 @@
   <entry>
     <id>edgar:000168316826009727</id>
     <title>MAGELLAN COPPER &amp; GOLD Corp  (MAGE)  (CIK 0001515317) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812607+00:00</updated>
+    <updated>2026-12-23T06:47:05.005217+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001515317&amp;type=8-K"/>
     <summary>0001683168-26-009727:magellan_8k.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -130,7 +130,7 @@
   <entry>
     <id>edgar:000168316826009730</id>
     <title>IIOT-OXYS, Inc.  (ITOX)  (CIK 0001290658) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812586+00:00</updated>
+    <updated>2026-12-23T06:47:05.005202+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001290658&amp;type=8-K"/>
     <summary>0001683168-26-009730:iiot_8k.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -138,7 +138,7 @@
   <entry>
     <id>edgar:000168316826009736</id>
     <title>Valion Bio, Inc.  (VBIO)  (CIK 0001787740) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812566+00:00</updated>
+    <updated>2026-12-23T06:47:05.005186+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001787740&amp;type=8-K"/>
     <summary>0001683168-26-009736:valion_8k.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -146,7 +146,7 @@
   <entry>
     <id>edgar:000168316826009738</id>
     <title>Sonoma Pharmaceuticals, Inc.  (SNOA)  (CIK 0001367083) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812545+00:00</updated>
+    <updated>2026-12-23T06:47:05.005171+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001367083&amp;type=8-K"/>
     <summary>0001683168-26-009738:sonoma_8k.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -154,7 +154,7 @@
   <entry>
     <id>edgar:000171179926000113</id>
     <title>Nuveen Global Cities REIT, Inc.  (CIK 0001711799) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812521+00:00</updated>
+    <updated>2026-12-23T06:47:05.005157+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001711799&amp;type=8-K"/>
     <summary>0001711799-26-000113:nuveen-20261222.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -162,7 +162,7 @@
   <entry>
     <id>edgar:000181255426000070</id>
     <title>Blue Owl Credit Income Corp.  (CIK 0001812554) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812495+00:00</updated>
+    <updated>2026-12-23T06:47:05.005143+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001812554&amp;type=8-K"/>
     <summary>0001812554-26-000070:orcic-20261222.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -170,7 +170,7 @@
   <entry>
     <id>edgar:000182912626013724</id>
     <title>Advanced Flower Capital Inc.  (AFCG)  (CIK 0001822523) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812471+00:00</updated>
+    <updated>2026-12-23T06:47:05.005129+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001822523&amp;type=8-K"/>
     <summary>0001829126-26-013724:afc_8k.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -178,7 +178,7 @@
   <entry>
     <id>edgar:000183148126000127</id>
     <title>Sable Offshore Corp.  (SOC)  (CIK 0001831481) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812444+00:00</updated>
+    <updated>2026-12-23T06:47:05.005114+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001831481&amp;type=8-K"/>
     <summary>0001831481-26-000127:socc-20261221.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -186,7 +186,7 @@
   <entry>
     <id>edgar:000183767126000105</id>
     <title>Copper Property CTL Pass Through Trust  (CPPTL)  (CIK 0001837671) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812420+00:00</updated>
+    <updated>2026-12-23T06:47:05.005098+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001837671&amp;type=8-K"/>
     <summary>0001837671-26-000105:cpt-20261222.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -194,7 +194,7 @@
   <entry>
     <id>edgar:000185715426000060</id>
     <title>Krispy Kreme, Inc.  (DNUT)  (CIK 0001857154) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812391+00:00</updated>
+    <updated>2026-12-23T06:47:05.005062+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001857154&amp;type=8-K"/>
     <summary>0001857154-26-000060:dnut-20261218.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -202,7 +202,7 @@
   <entry>
     <id>edgar:000185939226000122</id>
     <title>Galaxy Digital Inc.  (GLXY)  (CIK 0001859392) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812365+00:00</updated>
+    <updated>2026-12-23T06:47:05.005046+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001859392&amp;type=8-K"/>
     <summary>0001859392-26-000122:glxy-20261222.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -210,7 +210,7 @@
   <entry>
     <id>edgar:000186827526000134</id>
     <title>Constellation Energy Corp  (CEG)  (CIK 0001868275) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812341+00:00</updated>
+    <updated>2026-12-23T06:47:05.005030+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001868275&amp;type=8-K"/>
     <summary>0001868275-26-000134:ceg-20261222.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -218,7 +218,7 @@
   <entry>
     <id>edgar:000186945326000074</id>
     <title>Blue Owl Technology Income Corp.  (CIK 0001869453) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812316+00:00</updated>
+    <updated>2026-12-23T06:47:05.005013+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001869453&amp;type=8-K"/>
     <summary>0001869453-26-000074:otic-20261222.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -226,7 +226,7 @@
   <entry>
     <id>edgar:000187604226000331</id>
     <title>Circle Internet Group, Inc.  (CRCL)  (CIK 0001876042) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812289+00:00</updated>
+    <updated>2026-12-23T06:47:05.004994+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001876042&amp;type=8-K"/>
     <summary>0001876042-26-000331:crcl-20261222.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -234,7 +234,7 @@
   <entry>
     <id>edgar:000203175026000095</id>
     <title>Ares Core Infrastructure Fund  (CIK 0002031750) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812259+00:00</updated>
+    <updated>2026-12-23T06:47:05.004974+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0002031750&amp;type=8-K"/>
     <summary>0002031750-26-000095:aci-20261216.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
@@ -242,7 +242,7 @@
   <entry>
     <id>edgar:000206787626000057</id>
     <title>Versant Media Group, Inc.  (VSNT)  (CIK 0002067876) - 8-K</title>
-    <updated>2026-12-23T00:55:38.812225+00:00</updated>
+    <updated>2026-12-23T06:47:05.004942+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0002067876&amp;type=8-K"/>
     <summary>0002067876-26-000057:vsnt-20261222.htm</summary>
     <published>2026-12-22T00:00:00+00:00</published>
