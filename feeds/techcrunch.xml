@@ -2,23 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:techcrunch</id>
   <title>TechCrunch - All</title>
-  <updated>2026-12-23T20:20:29.703875+00:00</updated>
+  <updated>2026-12-24T00:35:12.009159+00:00</updated>
   <link href="file:///feeds/techcrunch.xml" rel="self"/>
   <link href="https://techcrunch.com/feed/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: tech / Mode: rss</subtitle>
   <entry>
-    <id>https://techcrunch.com/?p=3202041</id>
-    <title>Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines</title>
-    <updated>2026-12-23T20:20:29.705467+00:00</updated>
-    <link href="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"/>
-    <summary>The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.</summary>
-    <published>2026-12-21T20:14:47+00:00</published>
-  </entry>
-  <entry>
     <id>https://techcrunch.com/?p=3202173</id>
     <title>Slate Auto starts production of its low-cost analog EV pickup truck</title>
-    <updated>2026-12-23T20:20:29.705399+00:00</updated>
+    <updated>2026-12-24T00:35:12.010148+00:00</updated>
     <link href="https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"/>
     <summary>Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.</summary>
     <published>2026-12-21T21:31:09+00:00</published>
@@ -26,7 +18,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3202086</id>
     <title>OpenAI is loosening restrictions on its models for cybersecurity pros</title>
-    <updated>2026-12-23T20:20:29.705331+00:00</updated>
+    <updated>2026-12-24T00:35:12.010107+00:00</updated>
     <link href="https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"/>
     <summary>Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.</summary>
     <published>2026-12-21T21:35:40+00:00</published>
@@ -34,7 +26,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3202115</id>
     <title>Less diligence, smaller stakes — how VC has changed in the last decade</title>
-    <updated>2026-12-23T20:20:29.705261+00:00</updated>
+    <updated>2026-12-24T00:35:12.010065+00:00</updated>
     <link href="https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/"/>
     <summary>VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.</summary>
     <published>2026-12-21T21:41:00+00:00</published>
@@ -42,7 +34,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3201595</id>
     <title>This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory</title>
-    <updated>2026-12-23T20:20:29.705192+00:00</updated>
+    <updated>2026-12-24T00:35:12.010025+00:00</updated>
     <link href="https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/"/>
     <summary>Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.</summary>
     <published>2026-12-21T21:46:02+00:00</published>
@@ -50,7 +42,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3201977</id>
     <title>Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it</title>
-    <updated>2026-12-23T20:20:29.705109+00:00</updated>
+    <updated>2026-12-24T00:35:12.009986+00:00</updated>
     <link href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"/>
     <summary>In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.</summary>
     <published>2026-12-21T21:55:48+00:00</published>
@@ -58,7 +50,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3202466</id>
     <title>Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed</title>
-    <updated>2026-12-23T20:20:29.705042+00:00</updated>
+    <updated>2026-12-24T00:35:12.009947+00:00</updated>
     <link href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"/>
     <summary>Meta’s Muse faces an antitrust challenge in India just days after its debut.</summary>
     <published>2026-12-22T13:33:18+00:00</published>
@@ -66,7 +58,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3197330</id>
     <title>Are we in the middle of the next crypto war?</title>
-    <updated>2026-12-23T20:20:29.704976+00:00</updated>
+    <updated>2026-12-24T00:35:12.009908+00:00</updated>
     <link href="https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"/>
     <summary>Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.</summary>
     <published>2026-12-22T15:00:00+00:00</published>
@@ -74,7 +66,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3202534</id>
     <title>Have your Muse talk to my Muse, and we’ll get something on the calendar</title>
-    <updated>2026-12-23T20:20:29.704910+00:00</updated>
+    <updated>2026-12-24T00:35:12.009868+00:00</updated>
     <link href="https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"/>
     <summary>Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.</summary>
     <published>2026-12-22T15:45:15+00:00</published>
@@ -82,7 +74,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3202553</id>
     <title>FTC sues Roblox for allegedly deceiving parents about child safety</title>
-    <updated>2026-12-23T20:20:29.704846+00:00</updated>
+    <updated>2026-12-24T00:35:12.009830+00:00</updated>
     <link href="https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"/>
     <summary>The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.</summary>
     <published>2026-12-22T16:36:21+00:00</published>
@@ -90,7 +82,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3202558</id>
     <title>Cognition brings its AI coding agent Devin to iPhone and iPad</title>
-    <updated>2026-12-23T20:20:29.704780+00:00</updated>
+    <updated>2026-12-24T00:35:12.009790+00:00</updated>
     <link href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"/>
     <summary>Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.</summary>
     <published>2026-12-22T16:41:50+00:00</published>
@@ -98,7 +90,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3202563</id>
     <title>Uber and WeRide expand self-driving vehicle partnership to London</title>
-    <updated>2026-12-23T20:20:29.704713+00:00</updated>
+    <updated>2026-12-24T00:35:12.009751+00:00</updated>
     <link href="https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"/>
     <summary>WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.</summary>
     <published>2026-12-22T17:21:13+00:00</published>
@@ -106,7 +98,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3202809</id>
     <title>SpaceX recovered Starship and its booster together for the first time</title>
-    <updated>2026-12-23T20:20:29.704644+00:00</updated>
+    <updated>2026-12-24T00:35:12.009709+00:00</updated>
     <link href="https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"/>
     <summary>SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.</summary>
     <published>2026-12-22T20:30:12+00:00</published>
@@ -114,7 +106,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3202768</id>
     <title>AI agents are asking questions about their consciousness</title>
-    <updated>2026-12-23T20:20:29.704572+00:00</updated>
+    <updated>2026-12-24T00:35:12.009647+00:00</updated>
     <link href="https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"/>
     <summary>AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.</summary>
     <published>2026-12-22T20:43:51+00:00</published>
@@ -122,7 +114,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3202787</id>
     <title>Friend’s AI pendant now does errands — for a whopping $999 a month</title>
-    <updated>2026-12-23T20:20:29.704503+00:00</updated>
+    <updated>2026-12-24T00:35:12.009604+00:00</updated>
     <link href="https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"/>
     <summary>The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.</summary>
     <published>2026-12-22T21:13:30+00:00</published>
@@ -130,7 +122,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3202766</id>
     <title>Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side</title>
-    <updated>2026-12-23T20:20:29.704428+00:00</updated>
+    <updated>2026-12-24T00:35:12.009562+00:00</updated>
     <link href="https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/"/>
     <summary>The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.</summary>
     <published>2026-12-23T14:24:32+00:00</published>
@@ -138,7 +130,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3203042</id>
     <title>Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off</title>
-    <updated>2026-12-23T20:20:29.704354+00:00</updated>
+    <updated>2026-12-24T00:35:12.009520+00:00</updated>
     <link href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"/>
     <summary>AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.</summary>
     <published>2026-12-23T16:43:29+00:00</published>
@@ -146,7 +138,7 @@
   <entry>
     <id>https://techcrunch.com/?p=3203112</id>
     <title>Palo Alto Networks to acquire Terra Security to tackle AI security threats</title>
-    <updated>2026-12-23T20:20:29.704281+00:00</updated>
+    <updated>2026-12-24T00:35:12.009477+00:00</updated>
     <link href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"/>
     <summary>Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.</summary>
     <published>2026-12-23T18:12:10+00:00</published>
@@ -154,17 +146,25 @@
   <entry>
     <id>https://techcrunch.com/?p=3203045</id>
     <title>Inside Anthropic, AI agents run the show and humans try to catch up</title>
-    <updated>2026-12-23T20:20:29.704202+00:00</updated>
+    <updated>2026-12-24T00:35:12.009435+00:00</updated>
     <link href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"/>
-    <summary>Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.</summary>
+    <summary>Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.</summary>
     <published>2026-12-23T18:51:10+00:00</published>
   </entry>
   <entry>
     <id>https://techcrunch.com/?p=3203183</id>
     <title>Tesla delivers its first Cybercab to a private customer</title>
-    <updated>2026-12-23T20:20:29.704075+00:00</updated>
+    <updated>2026-12-24T00:35:12.009390+00:00</updated>
     <link href="https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"/>
     <summary>The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.</summary>
     <published>2026-12-23T19:27:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/?p=3203388</id>
+    <title>Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’</title>
+    <updated>2026-12-24T00:35:12.009328+00:00</updated>
+    <link href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"/>
+    <summary>"Models are now smarter than people in some important ways," Altman wrote in a post on X.</summary>
+    <published>2026-12-23T22:19:38+00:00</published>
   </entry>
 </feed>
