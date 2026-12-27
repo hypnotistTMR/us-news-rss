@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:occ_bulletins</id>
   <title>OCC Bulletins (scrape)</title>
-  <updated>2026-12-27T13:45:45.825271+00:00</updated>
+  <updated>2026-12-27T18:39:17.750023+00:00</updated>
   <link href="file:///feeds/occ_bulletins.xml" rel="self"/>
   <link href="https://www.occ.gov/news-events/index-news-events.html" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -10,33 +10,33 @@
   <entry>
     <id>https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-65.html</id>
     <title>GENIUS Act: OCC Signals Readiness to Accept Applications and Waiver Requests</title>
-    <updated>2026-12-27T13:45:45.825302+00:00</updated>
+    <updated>2026-12-27T18:39:17.750060+00:00</updated>
     <link href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-65.html"/>
     <summary>OCC Bulletin</summary>
-    <published>2026-12-27T13:45:45.825301+00:00</published>
+    <published>2026-12-27T18:39:17.750059+00:00</published>
   </entry>
   <entry>
     <id>https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-66.html</id>
     <title>Home Mortgage Disclosure Act: FFIECâs 2026 'A Guide to HMDA Reporting: Getting It Right!'</title>
-    <updated>2026-12-27T13:45:45.825296+00:00</updated>
+    <updated>2026-12-27T18:39:17.750054+00:00</updated>
     <link href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-66.html"/>
     <summary>OCC Bulletin</summary>
-    <published>2026-12-27T13:45:45.825295+00:00</published>
+    <published>2026-12-27T18:39:17.750052+00:00</published>
   </entry>
   <entry>
     <id>https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html</id>
     <title>GENIUS Act: Operational Backstop Requirement</title>
-    <updated>2026-12-27T13:45:45.825290+00:00</updated>
+    <updated>2026-12-27T18:39:17.750045+00:00</updated>
     <link href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html"/>
     <summary>OCC Bulletin</summary>
-    <published>2026-12-27T13:45:45.825288+00:00</published>
+    <published>2026-12-27T18:39:17.750044+00:00</published>
   </entry>
   <entry>
     <id>https://www.occ.gov/news-issuances/bulletins/2023/bulletin-2023-17.html</id>
     <title>Third-Party Relationships: Interagency Guidance on Risk Management</title>
-    <updated>2026-12-27T13:45:45.825277+00:00</updated>
+    <updated>2026-12-27T18:39:17.750031+00:00</updated>
     <link href="https://www.occ.gov/news-issuances/bulletins/2023/bulletin-2023-17.html"/>
     <summary>OCC Bulletin</summary>
-    <published>2026-12-27T13:45:45.825274+00:00</published>
+    <published>2026-12-27T18:39:17.750027+00:00</published>
   </entry>
 </feed>
