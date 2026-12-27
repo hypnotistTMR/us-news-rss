@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:fincen_alerts</id>
   <title>FinCEN Alerts &amp; Notices (scrape)</title>
-  <updated>2026-12-26T20:35:13.996304+00:00</updated>
+  <updated>2026-12-27T00:15:28.766185+00:00</updated>
   <link href="file:///feeds/fincen_alerts.xml" rel="self"/>
   <link href="https://fincen.gov/resources/advisoriesbulletinsfact-sheets" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -10,241 +10,241 @@
   <entry>
     <id>https://fincen.gov/system/files/shared/BCS-Alert-FINAL-508C.pdf</id>
     <title>FIN-2025-Alert001</title>
-    <updated>2026-12-26T20:35:13.996431+00:00</updated>
+    <updated>2026-12-27T00:15:28.766365+00:00</updated>
     <link href="https://fincen.gov/system/files/shared/BCS-Alert-FINAL-508C.pdf"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996431+00:00</published>
+    <published>2026-12-27T00:15:28.766365+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/system/files/shared/FinCEN-Alert-Oil-Smuggling-FINAL-508C.pdf</id>
     <title>FIN-2025-Alert002</title>
-    <updated>2026-12-26T20:35:13.996428+00:00</updated>
+    <updated>2026-12-27T00:15:28.766362+00:00</updated>
     <link href="https://fincen.gov/system/files/shared/FinCEN-Alert-Oil-Smuggling-FINAL-508C.pdf"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996427+00:00</published>
+    <published>2026-12-27T00:15:28.766361+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/system/files/2025-08/FinCEN-Alert-on-Cartel-Oil-Smuggling-Spanish-508C.pdf</id>
     <title>FIN-2025-Alert002 Spanish</title>
-    <updated>2026-12-26T20:35:13.996424+00:00</updated>
+    <updated>2026-12-27T00:15:28.766358+00:00</updated>
     <link href="https://fincen.gov/system/files/2025-08/FinCEN-Alert-on-Cartel-Oil-Smuggling-Spanish-508C.pdf"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996424+00:00</published>
+    <published>2026-12-27T00:15:28.766357+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/system/files/FinCEN_Alert_Cross_Border_FINAL508.pdf</id>
     <title>FIN-2025-Alert003</title>
-    <updated>2026-12-26T20:35:13.996421+00:00</updated>
+    <updated>2026-12-27T00:15:28.766354+00:00</updated>
     <link href="https://fincen.gov/system/files/FinCEN_Alert_Cross_Border_FINAL508.pdf"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996420+00:00</published>
+    <published>2026-12-27T00:15:28.766353+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/system/files/2026-01/FinCEN-Alert-Federal-Child-Nutrition-Programs.pdf</id>
     <title>FIN-2026-Alert001</title>
-    <updated>2026-12-26T20:35:13.996417+00:00</updated>
+    <updated>2026-12-27T00:15:28.766348+00:00</updated>
     <link href="https://fincen.gov/system/files/2026-01/FinCEN-Alert-Federal-Child-Nutrition-Programs.pdf"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996417+00:00</published>
+    <published>2026-12-27T00:15:28.766347+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/system/files/2026-05/FinCEN-Alert-IRGC.pdf</id>
     <title>FIN-2026-Alert002</title>
-    <updated>2026-12-26T20:35:13.996414+00:00</updated>
+    <updated>2026-12-27T00:15:28.766342+00:00</updated>
     <link href="https://fincen.gov/system/files/2026-05/FinCEN-Alert-IRGC.pdf"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996413+00:00</published>
+    <published>2026-12-27T00:15:28.766341+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/system/files/2026-06/FinCEN-Alert-Fiscal-Fuel-Theft.pdf</id>
     <title>FIN-2026-Alert003</title>
-    <updated>2026-12-26T20:35:13.996410+00:00</updated>
+    <updated>2026-12-27T00:15:28.766336+00:00</updated>
     <link href="https://fincen.gov/system/files/2026-06/FinCEN-Alert-Fiscal-Fuel-Theft.pdf"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996409+00:00</published>
+    <published>2026-12-27T00:15:28.766335+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/system/files/2026-07/FinCEN-Alert-Fraud-Schemes-Targeting-Federal-Student-Aid.pdf</id>
     <title>FIN-2026-Alert004</title>
-    <updated>2026-12-26T20:35:13.996406+00:00</updated>
+    <updated>2026-12-27T00:15:28.766331+00:00</updated>
     <link href="https://fincen.gov/system/files/2026-07/FinCEN-Alert-Fraud-Schemes-Targeting-Federal-Student-Aid.pdf"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996405+00:00</published>
+    <published>2026-12-27T00:15:28.766330+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/system/files/2026-08/FinCEN-Alert-Scam-Centers.pdf</id>
     <title>FIN-2026-Alert005</title>
-    <updated>2026-12-26T20:35:13.996402+00:00</updated>
+    <updated>2026-12-27T00:15:28.766325+00:00</updated>
     <link href="https://fincen.gov/system/files/2026-08/FinCEN-Alert-Scam-Centers.pdf"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996402+00:00</published>
+    <published>2026-12-27T00:15:28.766324+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/system/files/2026-09/FinCEN-Alert-Iranian-Commercial-Aviation.pdf</id>
     <title>FIN-2026-Alert006</title>
-    <updated>2026-12-26T20:35:13.996399+00:00</updated>
+    <updated>2026-12-27T00:15:28.766320+00:00</updated>
     <link href="https://fincen.gov/system/files/2026-09/FinCEN-Alert-Iranian-Commercial-Aviation.pdf"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996399+00:00</published>
+    <published>2026-12-27T00:15:28.766319+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/system/files/2026-10/FinCEN-Alert-A7-Network.pdf</id>
     <title>FIN-2026-Alert007</title>
-    <updated>2026-12-26T20:35:13.996395+00:00</updated>
+    <updated>2026-12-27T00:15:28.766314+00:00</updated>
     <link href="https://fincen.gov/system/files/2026-10/FinCEN-Alert-A7-Network.pdf"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996395+00:00</published>
+    <published>2026-12-27T00:15:28.766313+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/system/files/2026-10/FinCEN-Alert-Iranian-Charity-Network-Abuse.pdf</id>
     <title>FIN-2026-Alert008</title>
-    <updated>2026-12-26T20:35:13.996392+00:00</updated>
+    <updated>2026-12-27T00:15:28.766308+00:00</updated>
     <link href="https://fincen.gov/system/files/2026-10/FinCEN-Alert-Iranian-Charity-Network-Abuse.pdf"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996391+00:00</published>
+    <published>2026-12-27T00:15:28.766307+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/system/files/2026-10/FinCEN-Alert-Foreign-Agent-Directed-Transactions.pdf</id>
     <title>FIN-2026-Alert009</title>
-    <updated>2026-12-26T20:35:13.996388+00:00</updated>
+    <updated>2026-12-27T00:15:28.766302+00:00</updated>
     <link href="https://fincen.gov/system/files/2026-10/FinCEN-Alert-Foreign-Agent-Directed-Transactions.pdf"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996387+00:00</published>
+    <published>2026-12-27T00:15:28.766301+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/system/files/2026-08/FinCEN-Alert-Fiscal-Fuel-Theft-Spanish.pdf</id>
     <title>FIN-2026-Alert003 Spanish</title>
-    <updated>2026-12-26T20:35:13.996384+00:00</updated>
+    <updated>2026-12-27T00:15:28.766297+00:00</updated>
     <link href="https://fincen.gov/system/files/2026-08/FinCEN-Alert-Fiscal-Fuel-Theft-Spanish.pdf"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996384+00:00</published>
+    <published>2026-12-27T00:15:28.766296+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/news/sar-technical-bulletins</id>
     <title>SAR Technical Bulletins</title>
-    <updated>2026-12-26T20:35:13.996380+00:00</updated>
+    <updated>2026-12-27T00:15:28.766291+00:00</updated>
     <link href="https://fincen.gov/news/sar-technical-bulletins"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996380+00:00</published>
+    <published>2026-12-27T00:15:28.766290+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/news/enforcement-actions</id>
     <title>Enforcement Actions</title>
-    <updated>2026-12-26T20:35:13.996377+00:00</updated>
+    <updated>2026-12-27T00:15:28.766285+00:00</updated>
     <link href="https://fincen.gov/news/enforcement-actions"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996376+00:00</published>
+    <published>2026-12-27T00:15:28.766284+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/news/remarks-statements</id>
     <title>Remarks and Statements</title>
-    <updated>2026-12-26T20:35:13.996373+00:00</updated>
+    <updated>2026-12-27T00:15:28.766280+00:00</updated>
     <link href="https://fincen.gov/news/remarks-statements"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996372+00:00</published>
+    <published>2026-12-27T00:15:28.766279+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/whistleblower-program</id>
     <title>Whistleblower Program</title>
-    <updated>2026-12-26T20:35:13.996369+00:00</updated>
+    <updated>2026-12-27T00:15:28.766274+00:00</updated>
     <link href="https://fincen.gov/whistleblower-program"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996368+00:00</published>
+    <published>2026-12-27T00:15:28.766273+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/resources/fincens-legal-authorities</id>
     <title>Statutes and Regulations</title>
-    <updated>2026-12-26T20:35:13.996365+00:00</updated>
+    <updated>2026-12-27T00:15:28.766268+00:00</updated>
     <link href="https://fincen.gov/resources/fincens-legal-authorities"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996364+00:00</published>
+    <published>2026-12-27T00:15:28.766267+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/resources/suspicious-activity-report-sar-advisory-key-terms</id>
     <title>Suspicious Activity Report (SAR)</title>
-    <updated>2026-12-26T20:35:13.996361+00:00</updated>
+    <updated>2026-12-27T00:15:28.766262+00:00</updated>
     <link href="https://fincen.gov/resources/suspicious-activity-report-sar-advisory-key-terms"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996360+00:00</published>
+    <published>2026-12-27T00:15:28.766261+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/rre</id>
     <title>Residential Real Estate Reporting</title>
-    <updated>2026-12-26T20:35:13.996357+00:00</updated>
+    <updated>2026-12-27T00:15:28.766255+00:00</updated>
     <link href="https://fincen.gov/rre"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996356+00:00</published>
+    <published>2026-12-27T00:15:28.766254+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/resources/financial-institutions</id>
     <title>Financial Institutions</title>
-    <updated>2026-12-26T20:35:13.996353+00:00</updated>
+    <updated>2026-12-27T00:15:28.766249+00:00</updated>
     <link href="https://fincen.gov/resources/financial-institutions"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996352+00:00</published>
+    <published>2026-12-27T00:15:28.766248+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/resources/financial-trend-analyses</id>
     <title>Financial Trend Analyses</title>
-    <updated>2026-12-26T20:35:13.996349+00:00</updated>
+    <updated>2026-12-27T00:15:28.766244+00:00</updated>
     <link href="https://fincen.gov/resources/financial-trend-analyses"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996348+00:00</published>
+    <published>2026-12-27T00:15:28.766243+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/boi</id>
     <title>Beneficial Ownership Information Reporting</title>
-    <updated>2026-12-26T20:35:13.996345+00:00</updated>
+    <updated>2026-12-27T00:15:28.766238+00:00</updated>
     <link href="https://fincen.gov/boi"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996344+00:00</published>
+    <published>2026-12-27T00:15:28.766237+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/resources/filing-information</id>
     <title>Bank Secrecy Act Filing Information</title>
-    <updated>2026-12-26T20:35:13.996341+00:00</updated>
+    <updated>2026-12-27T00:15:28.766232+00:00</updated>
     <link href="https://fincen.gov/resources/filing-information"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996341+00:00</published>
+    <published>2026-12-27T00:15:28.766230+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/resources/advisoriesbulletinsfact-sheets</id>
     <title>Alerts/Advisories/Notices/ Bulletins/Fact Sheets</title>
-    <updated>2026-12-26T20:35:13.996337+00:00</updated>
+    <updated>2026-12-27T00:15:28.766225+00:00</updated>
     <link href="https://fincen.gov/resources/advisoriesbulletinsfact-sheets"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996337+00:00</published>
+    <published>2026-12-27T00:15:28.766224+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/about-fincen/fincen-year-review</id>
     <title>FinCEN Year In Review</title>
-    <updated>2026-12-26T20:35:13.996333+00:00</updated>
+    <updated>2026-12-27T00:15:28.766215+00:00</updated>
     <link href="https://fincen.gov/about-fincen/fincen-year-review"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996332+00:00</published>
+    <published>2026-12-27T00:15:28.766214+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/about-fincen/contract-opportunities</id>
     <title>Contract Opportunities</title>
-    <updated>2026-12-26T20:35:13.996328+00:00</updated>
+    <updated>2026-12-27T00:15:28.766209+00:00</updated>
     <link href="https://fincen.gov/about-fincen/contract-opportunities"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996328+00:00</published>
+    <published>2026-12-27T00:15:28.766209+00:00</published>
   </entry>
   <entry>
     <id>https://fincen.gov/</id>
     <title>Financial Crimes Enforcement Network</title>
-    <updated>2026-12-26T20:35:13.996324+00:00</updated>
+    <updated>2026-12-27T00:15:28.766204+00:00</updated>
     <link href="https://fincen.gov/"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996322+00:00</published>
+    <published>2026-12-27T00:15:28.766203+00:00</published>
   </entry>
   <entry>
     <id>#content</id>
     <title>Skip to main content</title>
-    <updated>2026-12-26T20:35:13.996312+00:00</updated>
+    <updated>2026-12-27T00:15:28.766193+00:00</updated>
     <link href="#content"/>
     <summary>FinCEN</summary>
-    <published>2026-12-26T20:35:13.996308+00:00</published>
+    <published>2026-12-27T00:15:28.766190+00:00</published>
   </entry>
 </feed>
