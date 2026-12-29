@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:sba</id>
   <title>SBA Newsroom (scrape)</title>
-  <updated>2026-12-29T11:52:47.520284+00:00</updated>
+  <updated>2026-12-29T19:26:18.769841+00:00</updated>
   <link href="file:///feeds/sba.xml" rel="self"/>
   <link href="https://www.sba.gov/sba-newsroom/" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -10,33 +10,33 @@
   <entry>
     <id>https://www.sba.gov/sba-news-release-updates/</id>
     <title>Sign up to receive email updates about SBA news releases.</title>
-    <updated>2026-12-29T11:52:47.520318+00:00</updated>
+    <updated>2026-12-29T19:26:18.769889+00:00</updated>
     <link href="https://www.sba.gov/sba-news-release-updates/"/>
     <summary>SBA</summary>
-    <published>2026-12-29T11:52:47.520317+00:00</published>
+    <published>2026-12-29T19:26:18.769887+00:00</published>
   </entry>
   <entry>
     <id>https://legacy.sba.gov/article/2026/11/02/sba-fuels-main-street-growth-100-billion-delivered-fy26</id>
     <title>SBA Fuels Main Street Growth with $100 Billion Delivered in FY26</title>
-    <updated>2026-12-29T11:52:47.520311+00:00</updated>
+    <updated>2026-12-29T19:26:18.769881+00:00</updated>
     <link href="https://legacy.sba.gov/article/2026/11/02/sba-fuels-main-street-growth-100-billion-delivered-fy26"/>
     <summary>SBA</summary>
-    <published>2026-12-29T11:52:47.520310+00:00</published>
+    <published>2026-12-29T19:26:18.769879+00:00</published>
   </entry>
   <entry>
     <id>https://legacy.sba.gov/article/2026/12/07/sba-extends-nomination-deadline-2027-national-small-business-week-awards</id>
     <title>SBA Extends Nomination Deadline for 2027 National Small Business Week Awards</title>
-    <updated>2026-12-29T11:52:47.520304+00:00</updated>
+    <updated>2026-12-29T19:26:18.769867+00:00</updated>
     <link href="https://legacy.sba.gov/article/2026/12/07/sba-extends-nomination-deadline-2027-national-small-business-week-awards"/>
     <summary>SBA</summary>
-    <published>2026-12-29T11:52:47.520302+00:00</published>
+    <published>2026-12-29T19:26:18.769865+00:00</published>
   </entry>
   <entry>
     <id>https://legacy.sba.gov/article/2026/12/09/sba-eliminates-race-based-federal-contracting-approves-first-individually-owned-8a-firm-under-new</id>
     <title>SBA Eliminates Race-Based Federal Contracting, Approves First Individually Owned 8(a) Firm Under New Regulations</title>
-    <updated>2026-12-29T11:52:47.520291+00:00</updated>
+    <updated>2026-12-29T19:26:18.769850+00:00</updated>
     <link href="https://legacy.sba.gov/article/2026/12/09/sba-eliminates-race-based-federal-contracting-approves-first-individually-owned-8a-firm-under-new"/>
     <summary>SBA</summary>
-    <published>2026-12-29T11:52:47.520287+00:00</published>
+    <published>2026-12-29T19:26:18.769846+00:00</published>
   </entry>
 </feed>
