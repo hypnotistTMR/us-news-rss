@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:epa_news</id>
   <title>EPA News Releases (scrape)</title>
-  <updated>2026-12-29T03:49:58.905961+00:00</updated>
+  <updated>2026-12-29T11:52:41.600695+00:00</updated>
   <link href="file:///feeds/epa_news.xml" rel="self"/>
   <link href="https://www.epa.gov/newsreleases" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -10,169 +10,169 @@
   <entry>
     <id>https://www.epa.gov/newsreleases/search?f%5B0%5D=news_releases_language%3Apt</id>
     <title>Português (Portuguese)</title>
-    <updated>2026-12-29T03:49:58.906127+00:00</updated>
+    <updated>2026-12-29T11:52:41.600886+00:00</updated>
     <link href="https://www.epa.gov/newsreleases/search?f%5B0%5D=news_releases_language%3Apt"/>
     <summary>EPA News Release</summary>
-    <published>2026-12-29T03:49:58.906125+00:00</published>
+    <published>2026-12-29T11:52:41.600885+00:00</published>
   </entry>
   <entry>
     <id>https://www.epa.gov/newsreleases/search?f%5B0%5D=news_releases_language%3Aht</id>
     <title>Kreyòl ayisyen (Haitian Creole)</title>
-    <updated>2026-12-29T03:49:58.906119+00:00</updated>
+    <updated>2026-12-29T11:52:41.600881+00:00</updated>
     <link href="https://www.epa.gov/newsreleases/search?f%5B0%5D=news_releases_language%3Aht"/>
     <summary>EPA News Release</summary>
-    <published>2026-12-29T03:49:58.906117+00:00</published>
+    <published>2026-12-29T11:52:41.600880+00:00</published>
   </entry>
   <entry>
     <id>https://www.epa.gov/newsreleases/search?f%5B0%5D=news_releases_language%3Azh-hant</id>
     <title>中文: 繁體版 (Traditional Chinese)</title>
-    <updated>2026-12-29T03:49:58.906111+00:00</updated>
+    <updated>2026-12-29T11:52:41.600875+00:00</updated>
     <link href="https://www.epa.gov/newsreleases/search?f%5B0%5D=news_releases_language%3Azh-hant"/>
     <summary>EPA News Release</summary>
-    <published>2026-12-29T03:49:58.906110+00:00</published>
+    <published>2026-12-29T11:52:41.600874+00:00</published>
   </entry>
   <entry>
     <id>https://www.epa.gov/newsreleases/search?f%5B0%5D=news_releases_language%3Azh-hans</id>
     <title>中文: 简体版 (Simplified Chinese)</title>
-    <updated>2026-12-29T03:49:58.906104+00:00</updated>
+    <updated>2026-12-29T11:52:41.600869+00:00</updated>
     <link href="https://www.epa.gov/newsreleases/search?f%5B0%5D=news_releases_language%3Azh-hans"/>
     <summary>EPA News Release</summary>
-    <published>2026-12-29T03:49:58.906103+00:00</published>
+    <published>2026-12-29T11:52:41.600868+00:00</published>
   </entry>
   <entry>
     <id>https://www.epa.gov/newsreleases/search?f%5B0%5D=news_releases_language%3Avi</id>
     <title>Tiếng Việt (Vietnamese)</title>
-    <updated>2026-12-29T03:49:58.906096+00:00</updated>
+    <updated>2026-12-29T11:52:41.600863+00:00</updated>
     <link href="https://www.epa.gov/newsreleases/search?f%5B0%5D=news_releases_language%3Avi"/>
     <summary>EPA News Release</summary>
-    <published>2026-12-29T03:49:58.906095+00:00</published>
+    <published>2026-12-29T11:52:41.600862+00:00</published>
   </entry>
   <entry>
     <id>https://www.epa.gov/newsreleases/search?f%5B0%5D=press_office%3A226129</id>
     <title>All headquarters releases</title>
-    <updated>2026-12-29T03:49:58.906088+00:00</updated>
+    <updated>2026-12-29T11:52:41.600857+00:00</updated>
     <link href="https://www.epa.gov/newsreleases/search?f%5B0%5D=press_office%3A226129"/>
     <summary>EPA News Release</summary>
-    <published>2026-12-29T03:49:58.906087+00:00</published>
+    <published>2026-12-29T11:52:41.600856+00:00</published>
   </entry>
   <entry>
     <id>https://www.epa.gov/newsreleases/search?f%5B0%5D=press_office%3A226153</id>
     <title>Land and Emergency Management</title>
-    <updated>2026-12-29T03:49:58.906082+00:00</updated>
+    <updated>2026-12-29T11:52:41.600852+00:00</updated>
     <link href="https://www.epa.gov/newsreleases/search?f%5B0%5D=press_office%3A226153"/>
     <summary>EPA News Release</summary>
-    <published>2026-12-29T03:49:58.906081+00:00</published>
+    <published>2026-12-29T11:52:41.600851+00:00</published>
   </entry>
   <entry>
     <id>https://www.epa.gov/newsreleases/search?f%5B0%5D=press_office%3A226151</id>
     <title>International and Tribal Affairs</title>
-    <updated>2026-12-29T03:49:58.906076+00:00</updated>
+    <updated>2026-12-29T11:52:41.600845+00:00</updated>
     <link href="https://www.epa.gov/newsreleases/search?f%5B0%5D=press_office%3A226151"/>
     <summary>EPA News Release</summary>
-    <published>2026-12-29T03:49:58.906074+00:00</published>
+    <published>2026-12-29T11:52:41.600843+00:00</published>
   </entry>
   <entry>
     <id>https://www.epa.gov/newsreleases/search?f%5B0%5D=press_office%3A226137</id>
     <title>Enforcement and Compliance Assurance</title>
-    <updated>2026-12-29T03:49:58.906069+00:00</updated>
+    <updated>2026-12-29T11:52:41.600833+00:00</updated>
     <link href="https://www.epa.gov/newsreleases/search?f%5B0%5D=press_office%3A226137"/>
     <summary>EPA News Release</summary>
-    <published>2026-12-29T03:49:58.906068+00:00</published>
+    <published>2026-12-29T11:52:41.600831+00:00</published>
   </entry>
   <entry>
     <id>https://www.epa.gov/newsreleases/search?f%5B0%5D=press_office%3A226135</id>
     <title>Chief Financial Officer</title>
-    <updated>2026-12-29T03:49:58.906062+00:00</updated>
+    <updated>2026-12-29T11:52:41.600823+00:00</updated>
     <link href="https://www.epa.gov/newsreleases/search?f%5B0%5D=press_office%3A226135"/>
     <summary>EPA News Release</summary>
-    <published>2026-12-29T03:49:58.906061+00:00</published>
+    <published>2026-12-29T11:52:41.600822+00:00</published>
   </entry>
   <entry>
     <id>https://www.epa.gov/newsreleases/search?f%5B0%5D=press_office%3A226133</id>
     <title>Chemical Safety and Pollution Prevention</title>
-    <updated>2026-12-29T03:49:58.906056+00:00</updated>
+    <updated>2026-12-29T11:52:41.600814+00:00</updated>
     <link href="https://www.epa.gov/newsreleases/search?f%5B0%5D=press_office%3A226133"/>
     <summary>EPA News Release</summary>
-    <published>2026-12-29T03:49:58.906055+00:00</published>
+    <published>2026-12-29T11:52:41.600812+00:00</published>
   </entry>
   <entry>
     <id>https://www.epa.gov/newsreleases/search?f%5B0%5D=press_office%3A226155</id>
     <title>Office of the Administrator</title>
-    <updated>2026-12-29T03:49:58.906050+00:00</updated>
+    <updated>2026-12-29T11:52:41.600804+00:00</updated>
     <link href="https://www.epa.gov/newsreleases/search?f%5B0%5D=press_office%3A226155"/>
     <summary>EPA News Release</summary>
-    <published>2026-12-29T03:49:58.906048+00:00</published>
+    <published>2026-12-29T11:52:41.600803+00:00</published>
   </entry>
   <entry>
     <id>https://www.epa.gov/newsreleases/search</id>
     <title>news releases list page</title>
-    <updated>2026-12-29T03:49:58.906042+00:00</updated>
+    <updated>2026-12-29T11:52:41.600795+00:00</updated>
     <link href="https://www.epa.gov/newsreleases/search"/>
     <summary>EPA News Release</summary>
-    <published>2026-12-29T03:49:58.906041+00:00</published>
+    <published>2026-12-29T11:52:41.600793+00:00</published>
   </entry>
   <entry>
     <id>https://www.epa.gov/newsreleases/search?f%5B0%5D=subject%3A226217</id>
     <title>Underground Storage Tanks</title>
-    <updated>2026-12-29T03:49:58.906036+00:00</updated>
+    <updated>2026-12-29T11:52:41.600786+00:00</updated>
     <link href="https://www.epa.gov/newsreleases/search?f%5B0%5D=subject%3A226217"/>
     <summary>EPA News Release</summary>
-    <published>2026-12-29T03:49:58.906034+00:00</published>
+    <published>2026-12-29T11:52:41.600784+00:00</published>
   </entry>
   <entry>
     <id>https://www.epa.gov/newsreleases/search?f%5B0%5D=subject%3A226213</id>
     <title>Superfund and Brownfields</title>
-    <updated>2026-12-29T03:49:58.906029+00:00</updated>
+    <updated>2026-12-29T11:52:41.600776+00:00</updated>
     <link href="https://www.epa.gov/newsreleases/search?f%5B0%5D=subject%3A226213"/>
     <summary>EPA News Release</summary>
-    <published>2026-12-29T03:49:58.906027+00:00</published>
+    <published>2026-12-29T11:52:41.600774+00:00</published>
   </entry>
   <entry>
     <id>https://www.epa.gov/newsreleases/search?f%5B0%5D=subject%3A226223</id>
     <title>Pesticides and Toxic Chemicals</title>
-    <updated>2026-12-29T03:49:58.906021+00:00</updated>
+    <updated>2026-12-29T11:52:41.600766+00:00</updated>
     <link href="https://www.epa.gov/newsreleases/search?f%5B0%5D=subject%3A226223"/>
     <summary>EPA News Release</summary>
-    <published>2026-12-29T03:49:58.906019+00:00</published>
+    <published>2026-12-29T11:52:41.600764+00:00</published>
   </entry>
   <entry>
     <id>https://www.epa.gov/newsreleases/search?f%5B0%5D=subject%3A226205</id>
     <title>Partnerships and Stewardship</title>
-    <updated>2026-12-29T03:49:58.906014+00:00</updated>
+    <updated>2026-12-29T11:52:41.600756+00:00</updated>
     <link href="https://www.epa.gov/newsreleases/search?f%5B0%5D=subject%3A226205"/>
     <summary>EPA News Release</summary>
-    <published>2026-12-29T03:49:58.906013+00:00</published>
+    <published>2026-12-29T11:52:41.600754+00:00</published>
   </entry>
   <entry>
     <id>https://www.epa.gov/newsreleases/search?f%5B0%5D=subject%3A334062</id>
     <title>Infrastructure Investment and Jobs Act</title>
-    <updated>2026-12-29T03:49:58.906008+00:00</updated>
+    <updated>2026-12-29T11:52:41.600746+00:00</updated>
     <link href="https://www.epa.gov/newsreleases/search?f%5B0%5D=subject%3A334062"/>
     <summary>EPA News Release</summary>
-    <published>2026-12-29T03:49:58.906007+00:00</published>
+    <published>2026-12-29T11:52:41.600745+00:00</published>
   </entry>
   <entry>
     <id>https://www.epa.gov/newsreleases/search?f%5B0%5D=subject%3A337722</id>
     <title>Inflation Reduction Act</title>
-    <updated>2026-12-29T03:49:58.906000+00:00</updated>
+    <updated>2026-12-29T11:52:41.600736+00:00</updated>
     <link href="https://www.epa.gov/newsreleases/search?f%5B0%5D=subject%3A337722"/>
     <summary>EPA News Release</summary>
-    <published>2026-12-29T03:49:58.905999+00:00</published>
+    <published>2026-12-29T11:52:41.600734+00:00</published>
   </entry>
   <entry>
     <id>https://www.epa.gov/newsreleases/search?f%5B0%5D=subject%3A226191</id>
     <title>Compliance and Enforcement</title>
-    <updated>2026-12-29T03:49:58.905991+00:00</updated>
+    <updated>2026-12-29T11:52:41.600724+00:00</updated>
     <link href="https://www.epa.gov/newsreleases/search?f%5B0%5D=subject%3A226191"/>
     <summary>EPA News Release</summary>
-    <published>2026-12-29T03:49:58.905989+00:00</published>
+    <published>2026-12-29T11:52:41.600722+00:00</published>
   </entry>
   <entry>
     <id>https://www.epa.gov/newsreleases/search?f%5B0%5D=subject%3A226185</id>
     <title>Awards and Recognition</title>
-    <updated>2026-12-29T03:49:58.905969+00:00</updated>
+    <updated>2026-12-29T11:52:41.600702+00:00</updated>
     <link href="https://www.epa.gov/newsreleases/search?f%5B0%5D=subject%3A226185"/>
     <summary>EPA News Release</summary>
-    <published>2026-12-29T03:49:58.905964+00:00</published>
+    <published>2026-12-29T11:52:41.600698+00:00</published>
   </entry>
 </feed>
