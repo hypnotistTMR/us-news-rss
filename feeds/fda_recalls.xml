@@ -2,31 +2,31 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:fda_recalls</id>
   <title>FDA Food Safety Recalls</title>
-  <updated>2026-12-30T07:30:18.230268+00:00</updated>
+  <updated>2026-12-30T15:29:01.037751+00:00</updated>
   <link href="file:///feeds/fda_recalls.xml" rel="self"/>
   <link href="https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/food-safety-recalls/rss.xml" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: food / Mode: rss</subtitle>
   <entry>
-    <id>http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby</id>
-    <title>Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby”</title>
-    <updated>2026-12-30T07:30:18.231873+00:00</updated>
-    <link href="http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby"/>
-    <summary>Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti</summary>
-    <published>2026-12-09T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar</id>
     <title>Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar”</title>
-    <updated>2026-12-30T07:30:18.231790+00:00</updated>
+    <updated>2026-12-30T15:29:01.038775+00:00</updated>
     <link href="http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar"/>
     <summary>Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic p</summary>
     <published>2026-12-09T00:00:00+00:00</published>
   </entry>
   <entry>
+    <id>http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby</id>
+    <title>Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby”</title>
+    <updated>2026-12-30T15:29:01.038733+00:00</updated>
+    <link href="http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby"/>
+    <summary>Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti</summary>
+    <published>2026-12-09T00:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health</id>
     <title>Hanscomb &amp; Marra Inc. dba San Francisco Herb Company Recalls Yellow Dock Root Because of Possible Health Risk</title>
-    <updated>2026-12-30T07:30:18.231719+00:00</updated>
+    <updated>2026-12-30T15:29:01.038691+00:00</updated>
     <link href="http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health"/>
     <summary>Hanscomb &amp;amp; Marra Inc. DBA San Francisco Herb Company of San Francisco, California is recalling 226 one-pound packages of Yellow Dock Root, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or e</summary>
     <published>2026-12-11T16:35:00+00:00</published>
@@ -34,7 +34,7 @@
   <entry>
     <id>http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination</id>
     <title>Flowers Foods Issues Recall of Select Products Due to Possible Foreign Matter Contamination</title>
-    <updated>2026-12-30T07:30:18.231649+00:00</updated>
+    <updated>2026-12-30T15:29:01.038649+00:00</updated>
     <link href="http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"/>
     <summary>THOMASVILLE, GA., December 14, 2026 – Flowers Foods, Inc. (NYSE: FLO) is recalling multiple products produced at Lepage Bakeries – Cedar St. in Lewiston, Maine, due to the potential presence of aluminum fragments.</summary>
     <published>2026-12-14T14:58:00+00:00</published>
@@ -42,7 +42,7 @@
   <entry>
     <id>http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk</id>
     <title>Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk</title>
-    <updated>2026-12-30T07:30:18.231578+00:00</updated>
+    <updated>2026-12-30T15:29:01.038608+00:00</updated>
     <link href="http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk"/>
     <summary>December 8, 2026 — Calabasas, California — South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because the bars contain undeclared milk. People who have a milk allergy or severe sensitivity to milk run the risk of a serious or life-t</summary>
     <published>2026-12-14T19:41:00+00:00</published>
@@ -50,7 +50,7 @@
   <entry>
     <id>http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk</id>
     <title>Amy’s Kitchen, LLC Recalls Gluten Free Breakfast Tofu Scramble Wrap Due to Undeclared Milk</title>
-    <updated>2026-12-30T07:30:18.231509+00:00</updated>
+    <updated>2026-12-30T15:29:01.038567+00:00</updated>
     <link href="http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"/>
     <summary>Amy’s Kitchen, LLC of Petaluma, California is recalling 341 cases of Amy’s Kitchen brand Gluten Free Breakfast Tofu Scramble Wraps, lot code 30I1626J, because it may contain undeclared milk.  People who have a sensitivity or allergy to dairy may be at risk of a serious adverse reaction if they consu</summary>
     <published>2026-12-15T11:32:00+00:00</published>
@@ -58,7 +58,7 @@
   <entry>
     <id>http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy</id>
     <title>Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk, Wheat and Soy</title>
-    <updated>2026-12-30T07:30:18.231437+00:00</updated>
+    <updated>2026-12-30T15:29:01.038525+00:00</updated>
     <link href="http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy"/>
     <summary>December 16, 2026 — Calabasas, California — South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because all three flavors contain undeclared milk and soy. The Shortcake Dream and Cookies and Cream lots also contain undeclared wheat.</summary>
     <published>2026-12-16T17:19:00+00:00</published>
@@ -66,7 +66,7 @@
   <entry>
     <id>http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due</id>
     <title>GoMacro Voluntarily Recalls Select Lots of Cherries + Berries MacroBar and Breakfast Variety Pack Due to Potential Health Risk From Cherry Pits and Fragments</title>
-    <updated>2026-12-30T07:30:18.231369+00:00</updated>
+    <updated>2026-12-30T15:29:01.038483+00:00</updated>
     <link href="http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due"/>
     <summary>December 17, 2026 – GoMacro, Viola, WI is voluntarily recalling four lots of its Cherries + Berries MacroBar (2 oz) and five lots of its Breakfast Variety Packs because the recalled Cherries + Berries MacroBars (including those in the recalled Breakfast Variety Packs) may contain cherry pits or pit</summary>
     <published>2026-12-17T14:57:00+00:00</published>
@@ -74,7 +74,7 @@
   <entry>
     <id>http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk</id>
     <title>Raley’s Voluntarily Recalls Raley’s Fruit Cocktail in Peach and Pear Juice Because of Possible Health Risk</title>
-    <updated>2026-12-30T07:30:18.231301+00:00</updated>
+    <updated>2026-12-30T15:29:01.038441+00:00</updated>
     <link href="http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk"/>
     <summary>Raley’s is voluntarily recalling Raley’s Fruit Cocktail in Peach and Pear Juice from Concentrate, 15 oz, from one lot because it may contain elevated levels of lead.</summary>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -82,7 +82,7 @@
   <entry>
     <id>http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk</id>
     <title>organicgirl Recalls Limited Quantity of 16-ounce Baby Spring Mix due to Possible Health Risk</title>
-    <updated>2026-12-30T07:30:18.231231+00:00</updated>
+    <updated>2026-12-30T15:29:01.038401+00:00</updated>
     <link href="http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk"/>
     <summary>SALINAS, Calif., Dec. 19, 2026 /PRNewswire/ -- Out of an abundance of caution, organicgirl is recalling 400 cases of organicgirl 16 oz. Baby Spring Mix due to the potential for adulteration by Listeria monocytogenes, an organism that can cause serious and sometimes fatal infections in young children</summary>
     <published>2026-12-19T00:00:00+00:00</published>
@@ -90,7 +90,7 @@
   <entry>
     <id>http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils</id>
     <title>Klein’s Naturals Issues Allergy Alert on Traces of Milk Allergen in Non-Dairy Chocolate Lentils</title>
-    <updated>2026-12-30T07:30:18.231159+00:00</updated>
+    <updated>2026-12-30T15:29:01.038358+00:00</updated>
     <link href="http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils"/>
     <summary>Kleins Naturals in Brooklyn, NY is recalling their Chocolate Lentil Line because it may contain traces of milk. People who have an allergy or severe sensitivity to milk run the risk of serious or life-threatening allergic reaction if they consume these products.</summary>
     <published>2026-12-21T17:29:00+00:00</published>
@@ -98,7 +98,7 @@
   <entry>
     <id>http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip</id>
     <title>Superior Foods Company Issues Allergy Alert on Undeclared Egg in Hy-Vee Brand Ranch Dip</title>
-    <updated>2026-12-30T07:30:18.231088+00:00</updated>
+    <updated>2026-12-30T15:29:01.038315+00:00</updated>
     <link href="http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip"/>
     <summary>KENTWOOD, Mich. — Superior Foods Company is voluntarily recalling a specific production lot of Hy-Vee brand 11 oz. Ranch Dip because certain packages contain undeclared egg. People who have an allergy or severe sensitivity to egg run the risk of a serious or life-threatening allergic reaction if the</summary>
     <published>2026-12-22T12:20:00+00:00</published>
@@ -106,7 +106,7 @@
   <entry>
     <id>http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants</id>
     <title>Cub Foods Issues Allergy Alert on Two-Count Filled Chocolate Croissants</title>
-    <updated>2026-12-30T07:30:18.231018+00:00</updated>
+    <updated>2026-12-30T15:29:01.038272+00:00</updated>
     <link href="http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants"/>
     <summary>EDINA, Minn. (December 22, 2026) – Cub Foods recently became aware of a labeling issue involving a limited number of two-count filled chocolate croissants sold at three Cub locations. The product labels did not identify the product as two count Chocolate Hazelnut Filled Croissants and hazelnuts were</summary>
     <published>2026-12-22T13:22:00+00:00</published>
@@ -114,7 +114,7 @@
   <entry>
     <id>http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor</id>
     <title>California Snax Issues Allergy Alert on Undeclared Sesame in Raw Sprouted Organic Hummus and Flavor Variants</title>
-    <updated>2026-12-30T07:30:18.230947+00:00</updated>
+    <updated>2026-12-30T15:29:01.038229+00:00</updated>
     <link href="http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor"/>
     <summary>December 22, 2026, Calif Snax of Pacific Palisades, CA is recalling their Original Raw Sprouted Hummus, Kalamata Olive Hummus, Zattar Hummus, and Cilantro Jalapeno Hummus, because they may contain undeclared sesame. People who have an allergy or severe sensitivity to sesame run the risk of serious o</summary>
     <published>2026-12-22T14:06:00+00:00</published>
@@ -122,7 +122,7 @@
   <entry>
     <id>http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk</id>
     <title>RAWR Recalls One Lot of Chicken Eats Frozen Raw Cat Food Because of Possible Salmonella Health Risk</title>
-    <updated>2026-12-30T07:30:18.230872+00:00</updated>
+    <updated>2026-12-30T15:29:01.038186+00:00</updated>
     <link href="http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk"/>
     <summary>Like A Lion LLC DBA RAWR of Grass Valley, California, is voluntarily recalling one lot of its Chicken Eats frozen raw cat food because it has the potential to be contaminated with Salmonella, based on a test result from the U.S. Food and Drug Administration (FDA).</summary>
     <published>2026-12-22T16:14:00+00:00</published>
@@ -130,7 +130,7 @@
   <entry>
     <id>http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg</id>
     <title>Church Brothers Farms Recalls Limited Quantity of Little Gems Salad Kit, Champagne Due to Undeclared Egg</title>
-    <updated>2026-12-30T07:30:18.230780+00:00</updated>
+    <updated>2026-12-30T15:29:01.038142+00:00</updated>
     <link href="http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg"/>
     <summary>Church Brothers Farms of Salinas, California is voluntarily recalling 295 cases of Little Gems Salad Kit, Champagne because it may contain undeclared egg. People who have an allergy or severe sensitivity to eggs run the risk of serious or life-threatening allergic reaction if they consume this produ</summary>
     <published>2026-12-22T16:24:00+00:00</published>
@@ -138,7 +138,7 @@
   <entry>
     <id>http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional</id>
     <title>Abbott Voluntarily Recalls Select Therapeutic Nutrition Products Sold Predominantly in Institutional Settings Due to the Potential of Spoilage; Mass-Market Retail Product is Not Impacted</title>
-    <updated>2026-12-30T07:30:18.230708+00:00</updated>
+    <updated>2026-12-30T15:29:01.038096+00:00</updated>
     <link href="http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional"/>
     <summary>ABBOTT PARK, Ill., December 23, 2026 — Abbott is initiating a voluntary recall of fifty-two (52) lots of select therapeutic nutrition products in 8-fluid-ounce cartons due to the potential of spoilage. The recalled lots are sold predominantly to institutional customers for medical use – including ho</summary>
     <published>2026-12-23T13:23:00+00:00</published>
@@ -146,7 +146,7 @@
   <entry>
     <id>http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible</id>
     <title>Ballerina Farm Issues Voluntary Recall on Tomato Relish and Chunky Pear &amp; Apple Sauce Because of Possible Health Risk</title>
-    <updated>2026-12-30T07:30:18.230633+00:00</updated>
+    <updated>2026-12-30T15:29:01.038049+00:00</updated>
     <link href="http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible"/>
     <summary>Ballerina Farm of Kamas, Utah is voluntarily recalling all jars of Ballerina Farm Tomato Relish and Chunky Pear &amp;amp; Apple Sauce because they have the potential to be contaminated with Clostridium botulinum, a bacterium that can cause life-threatening illness or death. Consumers are warned not to use t</summary>
     <published>2026-12-24T19:23:00+00:00</published>
@@ -154,7 +154,7 @@
   <entry>
     <id>http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-expands-recalls-multiple-cake-products-because-possible-health-risk</id>
     <title>Novacab S.A.P.I. de C.V. Expands Recalls of Multiple Cake Products Because of Possible Health Risk</title>
-    <updated>2026-12-30T07:30:18.230548+00:00</updated>
+    <updated>2026-12-30T15:29:01.037999+00:00</updated>
     <link href="http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-expands-recalls-multiple-cake-products-because-possible-health-risk"/>
     <summary>Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico is expanding its previously announced recall (originally issued on December 3, 2026) of multiple cake products to include two additional lot codes: L12086 and L12096, because the products have the potential to be contaminated with Listeria monocyto</summary>
     <published>2026-12-28T12:47:00+00:00</published>
@@ -162,7 +162,7 @@
   <entry>
     <id>http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret</id>
     <title>South Asian Food Inc. Issues Alert on Uneviscerated “Dry Silver Pomfret”</title>
-    <updated>2026-12-30T07:30:18.230454+00:00</updated>
+    <updated>2026-12-30T15:29:01.037935+00:00</updated>
     <link href="http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret"/>
     <summary>South Asian Food Inc. of Maspeth, NY, is recalling its 200gm packages of “Dry Silver Pomfret” because the product was found to be uneviscerated.</summary>
     <published>2026-12-28T17:36:00+00:00</published>
