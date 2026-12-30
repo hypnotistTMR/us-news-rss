@@ -2,65 +2,89 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:fcc</id>
   <title>FCC Recent Releases (Combined)</title>
-  <updated>2026-12-29T19:26:11.740841+00:00</updated>
+  <updated>2026-12-30T00:53:47.147904+00:00</updated>
   <link href="file:///feeds/fcc.xml" rel="self"/>
   <link href="https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: telecom / Mode: rss</subtitle>
   <entry>
+    <id>428687</id>
+    <title>Section 1.767(a) Submarine Cable Landing Licenses, Modifications, and Assignments or Transfers of Control of Interests in Submarine Cable Landing Licenses (47 C.F.R. § 1.767(a)) - SCL</title>
+    <updated>2026-12-30T00:53:47.147966+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428687"/>
+    <summary>.</summary>
+    <published>2026-12-30T00:53:47.147966+00:00</published>
+  </entry>
+  <entry>
+    <id>428665</id>
+    <title>Domestic 214 Application Granted For The Transfer Of Control Of Citizens Telephone Company Of Kecksburg, Citizens Telecom Solutions, LLC, And Citizens Telecommunications Technologies, Inc. To Omni Fib</title>
+    <updated>2026-12-30T00:53:47.147962+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428665"/>
+    <summary>.</summary>
+    <published>2026-12-30T00:53:47.147961+00:00</published>
+  </entry>
+  <entry>
+    <id>428671</id>
+    <title>Second and Third Quarter 2026 Inflation Adjustment Figures for Cable Operators Using FCC Rate Regulation Form 1240 Now Available</title>
+    <updated>2026-12-30T00:53:47.147956+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428671"/>
+    <summary>This Public Notice is applicable to rate-regulated cable operators that use FCC Forms to justify their cable rates. Operators filing FCC Form 1240 may make an adjustment based on quarterly figures.</summary>
+    <published>2026-12-30T00:53:47.147955+00:00</published>
+  </entry>
+  <entry>
     <id>428641</id>
     <title>Denial of Puerto Rico Telephone Company's Confidentiality Request</title>
-    <updated>2026-12-29T19:26:11.740891+00:00</updated>
+    <updated>2026-12-30T00:53:47.147951+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428641"/>
     <summary>Denial of Puerto Rico Telephone Company's Confidentiality Request</summary>
-    <published>2026-12-29T19:26:11.740889+00:00</published>
+    <published>2026-12-30T00:53:47.147950+00:00</published>
   </entry>
   <entry>
     <id>428672</id>
     <title>Section 310(b) Petitions for Declaratory Ruling - ISP</title>
-    <updated>2026-12-29T19:26:11.740886+00:00</updated>
+    <updated>2026-12-30T00:53:47.147947+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428672"/>
     <summary>.</summary>
-    <published>2026-12-29T19:26:11.740885+00:00</published>
+    <published>2026-12-30T00:53:47.147946+00:00</published>
   </entry>
   <entry>
     <id>428591</id>
     <title>FCC Order Denying Motions to Strike - Bloosurf LLC v. T-Mobile USA</title>
-    <updated>2026-12-29T19:26:11.740880+00:00</updated>
+    <updated>2026-12-30T00:53:47.147941+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428591"/>
     <summary>EB Denies Bloosurf LLC, T-Mobile USA's, Cross-Motions to Strike their party-opponent's answer and reply pleadings,respectively.</summary>
-    <published>2026-12-29T19:26:11.740879+00:00</published>
+    <published>2026-12-30T00:53:47.147940+00:00</published>
   </entry>
   <entry>
     <id>428639</id>
     <title>Actions</title>
-    <updated>2026-12-29T19:26:11.740875+00:00</updated>
+    <updated>2026-12-30T00:53:47.147936+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428639"/>
     <summary>.</summary>
-    <published>2026-12-29T19:26:11.740874+00:00</published>
+    <published>2026-12-30T00:53:47.147935+00:00</published>
   </entry>
   <entry>
     <id>428640</id>
     <title>Applications</title>
-    <updated>2026-12-29T19:26:11.740870+00:00</updated>
+    <updated>2026-12-30T00:53:47.147931+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428640"/>
     <summary>.</summary>
-    <published>2026-12-29T19:26:11.740868+00:00</published>
+    <published>2026-12-30T00:53:47.147930+00:00</published>
   </entry>
   <entry>
     <id>428638</id>
     <title>Pleadings</title>
-    <updated>2026-12-29T19:26:11.740863+00:00</updated>
+    <updated>2026-12-30T00:53:47.147925+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428638"/>
     <summary>.</summary>
-    <published>2026-12-29T19:26:11.740861+00:00</published>
+    <published>2026-12-30T00:53:47.147924+00:00</published>
   </entry>
   <entry>
     <id>428674</id>
     <title>Non Streamlined International Applications/Petitions Accepted For Filing - ITC</title>
-    <updated>2026-12-29T19:26:11.740849+00:00</updated>
+    <updated>2026-12-30T00:53:47.147912+00:00</updated>
     <link href="https://www.fcc.gov/edoc/428674"/>
     <summary>.</summary>
-    <published>2026-12-29T19:26:11.740845+00:00</published>
+    <published>2026-12-30T00:53:47.147908+00:00</published>
   </entry>
 </feed>
