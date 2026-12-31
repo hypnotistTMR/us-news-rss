@@ -2,217 +2,73 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:fcc</id>
   <title>FCC Recent Releases (Combined)</title>
-  <updated>2026-12-31T09:40:37.412895+00:00</updated>
+  <updated>2026-12-31T17:37:54.701610+00:00</updated>
   <link href="file:///feeds/fcc.xml" rel="self"/>
   <link href="https://api2.fcc.gov/api/exp/v1.0.0/edocspublic/rss" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Category: telecom / Mode: rss</subtitle>
   <entry>
-    <id>428708</id>
-    <title>In the Matter Global Connection Inc. of America d/b/a StandUp Wireless</title>
-    <updated>2026-12-31T09:40:37.413169+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428708"/>
-    <summary>FCC proposes a forfeiture penalty of $2,905,102 against StandUp Wireless for receiving USF reimbursement for ineligible Lifeline subscribers, paying sales commissions for Lifeline enrollments, and failing to keeps its CORES current.</summary>
-    <published>2026-12-31T09:40:37.413167+00:00</published>
-  </entry>
-  <entry>
-    <id>428693</id>
-    <title>Public Safety and Homeland Security Bureau Seeks Comment on Petition for Declaratory Ruling on 911 Outage Notification Contact Information</title>
-    <updated>2026-12-31T09:40:37.413159+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428693"/>
+    <id>428714</id>
+    <title>Satellite Licensing Division and Satellite Programs and Policy Division Information - SAT - Accepted for Filing</title>
+    <updated>2026-12-31T17:37:54.701671+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428714"/>
     <summary>.</summary>
-    <published>2026-12-31T09:40:37.413157+00:00</published>
+    <published>2026-12-31T17:37:54.701670+00:00</published>
   </entry>
   <entry>
-    <id>428703</id>
-    <title>In the Matter of Assurance Wireless USA, LP</title>
-    <updated>2026-12-31T09:40:37.413149+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428703"/>
-    <summary>FCC proposes nearly $3 million penalty against Assurance Wireless for apparently claiming support for duplicate, deceased, and fraudulently enrolled subscribers.</summary>
-    <published>2026-12-31T09:40:37.413147+00:00</published>
-  </entry>
-  <entry>
-    <id>428702</id>
-    <title>Order Denying Attorneys General Request for Extension of Time for NHPA Refresh PN Comment Period</title>
-    <updated>2026-12-31T09:40:37.413136+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428702"/>
-    <summary>The Order denies the request of the Attorneys General of the States of New York and Washington for an extension of time to file comments in response to WTB's Public Notice refreshing the record on potential NHPA reforms.</summary>
-    <published>2026-12-31T09:40:37.413134+00:00</published>
-  </entry>
-  <entry>
-    <id>428651</id>
-    <title>Public Safety and Homeland Security Bureau Site Based Licenses Termination Pending Public Notice</title>
-    <updated>2026-12-31T09:40:37.413125+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428651"/>
-    <summary>.</summary>
-    <published>2026-12-31T09:40:37.413123+00:00</published>
-  </entry>
-  <entry>
-    <id>428698</id>
-    <title>Application for Consent to the transfer of control and assignment of licenses from American Spirit Media, LLC, to Gray Television Licensee, LLC</title>
-    <updated>2026-12-31T09:40:37.413115+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428698"/>
-    <summary>The Letter grants applications to transfer control and assign six broadcast television licenses from America Spirit Media to Gray and Gray subsidiaries, grants a waiver of the local television ownership rule, and denies DIRECTV's petition to deny.</summary>
-    <published>2026-12-31T09:40:37.413113+00:00</published>
-  </entry>
-  <entry>
-    <id>428696</id>
-    <title>Satellite Communications Services - SES</title>
-    <updated>2026-12-31T09:40:37.413105+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428696"/>
-    <summary>.</summary>
-    <published>2026-12-31T09:40:37.413103+00:00</published>
-  </entry>
-  <entry>
-    <id>428699</id>
-    <title>Table of FM Allotments, Frankfort, Michigan</title>
-    <updated>2026-12-31T09:40:37.413095+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428699"/>
-    <summary>Media Bureau proposes the class downgrade of vacant Channel 222C2 to Channel 222C3 at Frankfort, Michigan</summary>
-    <published>2026-12-31T09:40:37.413093+00:00</published>
-  </entry>
-  <entry>
-    <id>428670</id>
-    <title>Public Safety and Homeland Security Bureau Assignment of License Authorization Applications, Transfer of Control of Licensee Applications, and De Facto Transfer Lease Applications, and Designated Enti</title>
-    <updated>2026-12-31T09:40:37.413085+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428670"/>
-    <summary>For Filing</summary>
-    <published>2026-12-31T09:40:37.413083+00:00</published>
-  </entry>
-  <entry>
-    <id>428650</id>
-    <title>Wireless Telecommunications Bureau Market Based Licenses Termination Pending Public Notice</title>
-    <updated>2026-12-31T09:40:37.413075+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428650"/>
-    <summary>.</summary>
-    <published>2026-12-31T09:40:37.413073+00:00</published>
-  </entry>
-  <entry>
-    <id>428663</id>
-    <title>Wireless Telecommunications Bureau Site-By-Site Accepted for Filing</title>
-    <updated>2026-12-31T09:40:37.413065+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428663"/>
-    <summary>.</summary>
-    <published>2026-12-31T09:40:37.413063+00:00</published>
-  </entry>
-  <entry>
-    <id>428658</id>
-    <title>Public Safety and Homeland Security Bureau Site-By-Site Accepted for Filing</title>
-    <updated>2026-12-31T09:40:37.413055+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428658"/>
-    <summary>.</summary>
-    <published>2026-12-31T09:40:37.413053+00:00</published>
-  </entry>
-  <entry>
-    <id>428649</id>
-    <title>Public Safety and Homeland Security Bureau Market Based Licenses Termination Pending Public Notice</title>
-    <updated>2026-12-31T09:40:37.413045+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428649"/>
-    <summary>.</summary>
-    <published>2026-12-31T09:40:37.413044+00:00</published>
-  </entry>
-  <entry>
-    <id>428668</id>
-    <title>Wireless Telecommunications Bureau Site-By-Site Action</title>
-    <updated>2026-12-31T09:40:37.413036+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428668"/>
-    <summary>.</summary>
-    <published>2026-12-31T09:40:37.413034+00:00</published>
-  </entry>
-  <entry>
-    <id>428677</id>
-    <title>Wireless Telecommunications Bureau Assignment of License Authorization Applications, Transfer of Control of Licensee Applications, and De Facto Transfer Lease Applications, and Designated Entity Repor</title>
-    <updated>2026-12-31T09:40:37.413026+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428677"/>
-    <summary>Filing</summary>
-    <published>2026-12-31T09:40:37.413025+00:00</published>
-  </entry>
-  <entry>
-    <id>428648</id>
-    <title>Wireless Telecommunications Bureau Market-Based Applications Action</title>
-    <updated>2026-12-31T09:40:37.413017+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428648"/>
-    <summary>.</summary>
-    <published>2026-12-31T09:40:37.413016+00:00</published>
-  </entry>
-  <entry>
-    <id>428679</id>
-    <title>Public Safety and Homeland Security Bureau Assignment of License authorization Applications, Transfer of Control of Licensee Applications, De Facto Transfer Lease Applications and Spectrum Manager Lea</title>
-    <updated>2026-12-31T09:40:37.413007+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428679"/>
-    <summary>Eligibility Event Applications, and Designated Entity Annual Reports Action</summary>
-    <published>2026-12-31T09:40:37.413006+00:00</published>
-  </entry>
-  <entry>
-    <id>428691</id>
+    <id>428712</id>
     <title>Applications</title>
-    <updated>2026-12-31T09:40:37.412997+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428691"/>
+    <updated>2026-12-31T17:37:54.701666+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428712"/>
     <summary>.</summary>
-    <published>2026-12-31T09:40:37.412996+00:00</published>
+    <published>2026-12-31T17:37:54.701665+00:00</published>
   </entry>
   <entry>
-    <id>428690</id>
-    <title>Actions</title>
-    <updated>2026-12-31T09:40:37.412988+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428690"/>
-    <summary>.</summary>
-    <published>2026-12-31T09:40:37.412987+00:00</published>
-  </entry>
-  <entry>
-    <id>428689</id>
+    <id>428710</id>
     <title>Pleadings</title>
-    <updated>2026-12-31T09:40:37.412978+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428689"/>
+    <updated>2026-12-31T17:37:54.701661+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428710"/>
     <summary>.</summary>
-    <published>2026-12-31T09:40:37.412977+00:00</published>
+    <published>2026-12-31T17:37:54.701659+00:00</published>
   </entry>
   <entry>
-    <id>428666</id>
-    <title>Public Safety and Homeland Security Bureau Site-By-Site Action</title>
-    <updated>2026-12-31T09:40:37.412969+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428666"/>
-    <summary>.</summary>
-    <published>2026-12-31T09:40:37.412968+00:00</published>
+    <id>428722</id>
+    <title>Starcloud, Inc., Application for License for Starcloud Orbital Data Center System</title>
+    <updated>2026-12-31T17:37:54.701653+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428722"/>
+    <summary>Approves Starcloud to Operate 88,000 Orbital Data Centers — Advancing America's Leadership in Space and Super Intelligence</summary>
+    <published>2026-12-31T17:37:54.701652+00:00</published>
   </entry>
   <entry>
-    <id>428646</id>
-    <title>Wireless Telecommunications Bureau Market-Based Applications Accepted for Filing</title>
-    <updated>2026-12-31T09:40:37.412960+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428646"/>
+    <id>428707</id>
+    <title>The Public Safety and Homeland Security Bureau Announces the Removal of Certain Communications Services Provided by RETN Us LLC from the FCC's Covered List</title>
+    <updated>2026-12-31T17:37:54.701647+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428707"/>
     <summary>.</summary>
-    <published>2026-12-31T09:40:37.412958+00:00</published>
+    <published>2026-12-31T17:37:54.701646+00:00</published>
   </entry>
   <entry>
-    <id>428645</id>
-    <title>Public Safety and Homeland Security Bureau Market-Based Applications Accepted for Filing</title>
-    <updated>2026-12-31T09:40:37.412950+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428645"/>
+    <id>428711</id>
+    <title>Actions</title>
+    <updated>2026-12-31T17:37:54.701641+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428711"/>
     <summary>.</summary>
-    <published>2026-12-31T09:40:37.412949+00:00</published>
+    <published>2026-12-31T17:37:54.701640+00:00</published>
   </entry>
   <entry>
-    <id>428652</id>
-    <title>Wireless Telecommunications Bureau Site Based Licenses Termination Pending Public Notice</title>
-    <updated>2026-12-31T09:40:37.412940+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428652"/>
-    <summary>.</summary>
-    <published>2026-12-31T09:40:37.412938+00:00</published>
+    <id>428724</id>
+    <title>FCC Authorizes a Second Set of Data Centers in Space</title>
+    <updated>2026-12-31T17:37:54.701634+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428724"/>
+    <summary>Approves Starcloud to Operate 88,000 Orbital Data Centers — Advancing America's Leadership in Space and Super Intelligence</summary>
+    <published>2026-12-31T17:37:54.701632+00:00</published>
   </entry>
   <entry>
-    <id>428647</id>
-    <title>Public Safety and Homeland Security Bureau Market-Based Applications Action</title>
-    <updated>2026-12-31T09:40:37.412926+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428647"/>
+    <id>428715</id>
+    <title>Satellite Licensing Division and Satellite Programs and Policy Division Information - SAT - Actions Taken</title>
+    <updated>2026-12-31T17:37:54.701619+00:00</updated>
+    <link href="https://www.fcc.gov/edoc/428715"/>
     <summary>.</summary>
-    <published>2026-12-31T09:40:37.412924+00:00</published>
-  </entry>
-  <entry>
-    <id>428681</id>
-    <title>Wireless Telecommunications Bureau Assignment of License Authorization Applications, Transfer of Control of Licensee Applications, De Facto Transfer Lease Applications and Spectrum Manager Lease Notif</title>
-    <updated>2026-12-31T09:40:37.412907+00:00</updated>
-    <link href="https://www.fcc.gov/edoc/428681"/>
-    <summary>Event  Applications, and Designated Entity Annual Reports Action</summary>
-    <published>2026-12-31T09:40:37.412898+00:00</published>
+    <published>2026-12-31T17:37:54.701614+00:00</published>
   </entry>
 </feed>
