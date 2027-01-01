@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:sec_edgar_full</id>
   <title>SEC EDGAR - Form 8-K (full-text via API)</title>
-  <updated>2027-01-01T03:33:04.252765+00:00</updated>
+  <updated>2027-01-01T11:59:50.097744+00:00</updated>
   <link href="file:///feeds/sec_edgar_full.xml" rel="self"/>
   <link href="https://efts.sec.gov/LATEST/search-index" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -10,7 +10,7 @@
   <entry>
     <id>edgar:000162828026081534</id>
     <title>Principal Credit Real Estate Income Trust  (CIK 0002026448) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253808+00:00</updated>
+    <updated>2027-01-01T11:59:50.098329+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0002026448&amp;type=8-K"/>
     <summary>0001628280-26-081534:pcrei-20261231.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -18,7 +18,7 @@
   <entry>
     <id>edgar:000162828026081545</id>
     <title>Richmond Mutual Bancorporation, Inc.  (RMBI)  (CIK 0001767837) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253786+00:00</updated>
+    <updated>2027-01-01T11:59:50.098313+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001767837&amp;type=8-K"/>
     <summary>0001628280-26-081545:rmbi-20261229.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -26,7 +26,7 @@
   <entry>
     <id>edgar:000162828026081564</id>
     <title>Texas Roadhouse, Inc.  (TXRH)  (CIK 0001289460) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253753+00:00</updated>
+    <updated>2027-01-01T11:59:50.098297+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001289460&amp;type=8-K"/>
     <summary>0001628280-26-081564:txrh-20261230.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -34,7 +34,7 @@
   <entry>
     <id>edgar:000162828026081575</id>
     <title>IMAX CORP  (IMAX)  (CIK 0000921582) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253723+00:00</updated>
+    <updated>2027-01-01T11:59:50.098282+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000921582&amp;type=8-K"/>
     <summary>0001628280-26-081575:imax-20261228.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -42,7 +42,7 @@
   <entry>
     <id>edgar:000162828026081606</id>
     <title>Bark, Inc.  (BARK)  (CIK 0001819574) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253694+00:00</updated>
+    <updated>2027-01-01T11:59:50.098268+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001819574&amp;type=8-K"/>
     <summary>0001628280-26-081606:bark-20261229.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -50,7 +50,7 @@
   <entry>
     <id>edgar:000162828026081611</id>
     <title>GoPro, Inc.  (GPRO)  (CIK 0001500435) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253660+00:00</updated>
+    <updated>2027-01-01T11:59:50.098254+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001500435&amp;type=8-K"/>
     <summary>0001628280-26-081611:gpro-20261231.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -58,7 +58,7 @@
   <entry>
     <id>edgar:000164973926000166</id>
     <title>BayFirst Financial Corp.  (BAFN)  (CIK 0001649739) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253627+00:00</updated>
+    <updated>2027-01-01T11:59:50.098240+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001649739&amp;type=8-K"/>
     <summary>0001649739-26-000166:bafn-20261231.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -66,7 +66,7 @@
   <entry>
     <id>edgar:000165495426010916</id>
     <title>Federal Home Loan Bank of New York  (CIK 0001329842) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253595+00:00</updated>
+    <updated>2027-01-01T11:59:50.098225+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001329842&amp;type=8-K"/>
     <summary>0001654954-26-010916:fhlbny_8k.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -74,7 +74,7 @@
   <entry>
     <id>edgar:000166297226000188</id>
     <title>Blackstone Real Estate Income Trust, Inc.  (BSTT)  (CIK 0001662972) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253563+00:00</updated>
+    <updated>2027-01-01T11:59:50.098211+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001662972&amp;type=8-K"/>
     <summary>0001662972-26-000188:breit-20261230.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -82,7 +82,7 @@
   <entry>
     <id>edgar:000167770326000172</id>
     <title>CONDUENT Inc  (CNDT)  (CIK 0001677703) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253530+00:00</updated>
+    <updated>2027-01-01T11:59:50.098195+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001677703&amp;type=8-K"/>
     <summary>0001677703-26-000172:cndt-20261224.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -90,7 +90,7 @@
   <entry>
     <id>edgar:000168316826009839</id>
     <title>Palisades Venture Inc.  (PVIT)  (CIK 0002010982) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253496+00:00</updated>
+    <updated>2027-01-01T11:59:50.098179+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0002010982&amp;type=8-K"/>
     <summary>0001683168-26-009839:palisades_8k.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -98,7 +98,7 @@
   <entry>
     <id>edgar:000168316826009845</id>
     <title>Cardiff Lexington Corp  (CDIX)  (CIK 0000811222) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253463+00:00</updated>
+    <updated>2027-01-01T11:59:50.098164+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000811222&amp;type=8-K"/>
     <summary>0001683168-26-009845:cardiff_8k.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -106,7 +106,7 @@
   <entry>
     <id>edgar:000168316826009851</id>
     <title>Helio Corp /FL/  (HLEO)  (CIK 0001953988) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253428+00:00</updated>
+    <updated>2027-01-01T11:59:50.098148+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001953988&amp;type=8-K"/>
     <summary>0001683168-26-009851:helio_8k.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -114,7 +114,7 @@
   <entry>
     <id>edgar:000175392626002554</id>
     <title>CLEARONE INC  (CLRO)  (CIK 0000840715) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253394+00:00</updated>
+    <updated>2027-01-01T11:59:50.098133+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000840715&amp;type=8-K"/>
     <summary>0001753926-26-002554:clro-20261231.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -122,7 +122,7 @@
   <entry>
     <id>edgar:000175392626002556</id>
     <title>Vivani Medical, Inc.  (VANI)  (CIK 0001266806) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253364+00:00</updated>
+    <updated>2027-01-01T11:59:50.098117+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001266806&amp;type=8-K"/>
     <summary>0001753926-26-002556:vani-20261230.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -130,7 +130,7 @@
   <entry>
     <id>edgar:000175676126000172</id>
     <title>Invesco Real Estate Income Trust Inc.  (CIK 0001756761) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253333+00:00</updated>
+    <updated>2027-01-01T11:59:50.098100+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001756761&amp;type=8-K"/>
     <summary>0001756761-26-000172:inreit-20261231.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -138,7 +138,7 @@
   <entry>
     <id>edgar:000182912626014027</id>
     <title>GABELLI GLOBAL UTILITY &amp; INCOME TRUST  (GLU, GLU-PA, GLU-PB)  (CIK 0001282957) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253302+00:00</updated>
+    <updated>2027-01-01T11:59:50.098084+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001282957&amp;type=8-K"/>
     <summary>0001829126-26-014027:glu_8k.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -146,7 +146,7 @@
   <entry>
     <id>edgar:000182912626014028</id>
     <title>GAMCO Natural Resources, Gold &amp; Income Trust  (GNT, GNT-PA)  (CIK 0001438893) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253272+00:00</updated>
+    <updated>2027-01-01T11:59:50.098068+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001438893&amp;type=8-K"/>
     <summary>0001829126-26-014028:gamco_8k.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -154,7 +154,7 @@
   <entry>
     <id>edgar:000182912626014029</id>
     <title>GAMCO Global Gold, Natural Resources &amp; Income Trust  (GGN, GGN-PB)  (CIK 0001313510) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253241+00:00</updated>
+    <updated>2027-01-01T11:59:50.098052+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001313510&amp;type=8-K"/>
     <summary>0001829126-26-014029:gamco_8k.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -162,7 +162,7 @@
   <entry>
     <id>edgar:000182912626014030</id>
     <title>GDL FUND  (GDL)  (CIK 0001378701) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253208+00:00</updated>
+    <updated>2027-01-01T11:59:50.098037+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001378701&amp;type=8-K"/>
     <summary>0001829126-26-014030:gdl_8k.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -170,7 +170,7 @@
   <entry>
     <id>edgar:000182912626014031</id>
     <title>GABELLI MULTIMEDIA TRUST INC.  (GGT, GGT-PE, GGT-PG)  (CIK 0000921671) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253177+00:00</updated>
+    <updated>2027-01-01T11:59:50.098021+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000921671&amp;type=8-K"/>
     <summary>0001829126-26-014031:ggt_8k.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -178,7 +178,7 @@
   <entry>
     <id>edgar:000182912626014032</id>
     <title>Gabelli Healthcare &amp; WellnessRx Trust  (GRX)  (CIK 0001391437) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253147+00:00</updated>
+    <updated>2027-01-01T11:59:50.098005+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001391437&amp;type=8-K"/>
     <summary>0001829126-26-014032:grx_8k.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -186,7 +186,7 @@
   <entry>
     <id>edgar:000182912626014033</id>
     <title>GABELLI UTILITY TRUST  (GUT, GUT-PC)  (CIK 0001080720) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253118+00:00</updated>
+    <updated>2027-01-01T11:59:50.097988+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001080720&amp;type=8-K"/>
     <summary>0001829126-26-014033:gut_8k.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -194,7 +194,7 @@
   <entry>
     <id>edgar:000182912626014040</id>
     <title>OceanLight Acquisition Corp  (OCLT, OCLTR, OCLTU, OCLTW)  (CIK 0002137679) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253090+00:00</updated>
+    <updated>2027-01-01T11:59:50.097970+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0002137679&amp;type=8-K"/>
     <summary>0001829126-26-014040:oceanlightacq_8k.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -202,7 +202,7 @@
   <entry>
     <id>edgar:000182912626014045</id>
     <title>INFINITE GROUP INC  (CIK 0000884650) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253060+00:00</updated>
+    <updated>2027-01-01T11:59:50.097952+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000884650&amp;type=8-K"/>
     <summary>0001829126-26-014045:infinitegroup_8k.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -210,7 +210,7 @@
   <entry>
     <id>edgar:000184982026000191</id>
     <title>Nauticus Robotics, Inc.  (KITT, KITTW)  (CIK 0001849820) - 8-K</title>
-    <updated>2027-01-01T03:33:04.253029+00:00</updated>
+    <updated>2027-01-01T11:59:50.097933+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001849820&amp;type=8-K"/>
     <summary>0001849820-26-000191:nauticus8-k122926.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -218,7 +218,7 @@
   <entry>
     <id>edgar:000186520026000131</id>
     <title>Angel Studios, Inc.  (ANGX)  (CIK 0001865200) - 8-K</title>
-    <updated>2027-01-01T03:33:04.252999+00:00</updated>
+    <updated>2027-01-01T11:59:50.097914+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001865200&amp;type=8-K"/>
     <summary>0001865200-26-000131:angx-20261223x8k.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -226,7 +226,7 @@
   <entry>
     <id>edgar:000187604226000336</id>
     <title>Circle Internet Group, Inc.  (CRCL)  (CIK 0001876042) - 8-K</title>
-    <updated>2027-01-01T03:33:04.252965+00:00</updated>
+    <updated>2027-01-01T11:59:50.097888+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001876042&amp;type=8-K"/>
     <summary>0001876042-26-000336:crcl-20261231.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -234,7 +234,7 @@
   <entry>
     <id>edgar:000197692726000100</id>
     <title>Invesco Commercial Real Estate Finance Trust, Inc.  (CIK 0001976927) - 8-K</title>
-    <updated>2027-01-01T03:33:04.252909+00:00</updated>
+    <updated>2027-01-01T11:59:50.097858+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001976927&amp;type=8-K"/>
     <summary>0001976927-26-000100:incref-20261231.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>
@@ -242,7 +242,7 @@
   <entry>
     <id>edgar:000199978426000094</id>
     <title>North Haven Net REIT  (CIK 0001999784) - 8-K</title>
-    <updated>2027-01-01T03:33:04.252860+00:00</updated>
+    <updated>2027-01-01T11:59:50.097818+00:00</updated>
     <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001999784&amp;type=8-K"/>
     <summary>0001999784-26-000094:ck0001999784-20261231.htm</summary>
     <published>2026-12-31T00:00:00+00:00</published>

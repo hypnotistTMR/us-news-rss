@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:us-news-rss:occ_bulletins</id>
   <title>OCC Bulletins (scrape)</title>
-  <updated>2027-01-01T03:33:08.147725+00:00</updated>
+  <updated>2027-01-01T11:59:52.471592+00:00</updated>
   <link href="file:///feeds/occ_bulletins.xml" rel="self"/>
   <link href="https://www.occ.gov/news-events/index-news-events.html" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -10,33 +10,33 @@
   <entry>
     <id>https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html</id>
     <title>GENIUS Act: Operational Backstop Requirement</title>
-    <updated>2027-01-01T03:33:08.147756+00:00</updated>
+    <updated>2027-01-01T11:59:52.471621+00:00</updated>
     <link href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html"/>
     <summary>OCC Bulletin</summary>
-    <published>2027-01-01T03:33:08.147755+00:00</published>
+    <published>2027-01-01T11:59:52.471620+00:00</published>
   </entry>
   <entry>
     <id>https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-68.html</id>
     <title>Community Reinvestment Act: Revision of Small and Intermediate Small Bank and Savings Association Asset Thresholds</title>
-    <updated>2027-01-01T03:33:08.147751+00:00</updated>
+    <updated>2027-01-01T11:59:52.471616+00:00</updated>
     <link href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-68.html"/>
     <summary>OCC Bulletin</summary>
-    <published>2027-01-01T03:33:08.147750+00:00</published>
+    <published>2027-01-01T11:59:52.471615+00:00</published>
   </entry>
   <entry>
     <id>https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-69.html</id>
     <title>Bank Appeals Process: Final Rule</title>
-    <updated>2027-01-01T03:33:08.147745+00:00</updated>
+    <updated>2027-01-01T11:59:52.471610+00:00</updated>
     <link href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-69.html"/>
     <summary>OCC Bulletin</summary>
-    <published>2027-01-01T03:33:08.147744+00:00</published>
+    <published>2027-01-01T11:59:52.471609+00:00</published>
   </entry>
   <entry>
     <id>https://www.occ.gov/news-issuances/bulletins/2023/bulletin-2023-17.html</id>
     <title>Third-Party Relationships: Interagency Guidance on Risk Management</title>
-    <updated>2027-01-01T03:33:08.147733+00:00</updated>
+    <updated>2027-01-01T11:59:52.471599+00:00</updated>
     <link href="https://www.occ.gov/news-issuances/bulletins/2023/bulletin-2023-17.html"/>
     <summary>OCC Bulletin</summary>
-    <published>2027-01-01T03:33:08.147728+00:00</published>
+    <published>2027-01-01T11:59:52.471596+00:00</published>
   </entry>
 </feed>
